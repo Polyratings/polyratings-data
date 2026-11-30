@@ -53152,10 +53152,10 @@
     "department": "BUS",
     "firstName": "Alec",
     "lastName": "Lance",
-    "numEvals": 27,
-    "overallRating": 1.74,
-    "materialClear": 1.43,
-    "studentDifficulties": 1.81,
+    "numEvals": 28,
+    "overallRating": 1.82,
+    "materialClear": 1.52,
+    "studentDifficulties": 1.89,
     "courses": [
       "BUS 439",
       "BUS 4439"
@@ -53565,6 +53565,19 @@
           "id": "4c1234ed-37a1-423c-980e-d995a90f836b",
           "professor": "0e8aa283-e9a9-46b2-b9de-174535c78915",
           "postDate": "2026-10-23T02:29:52.896Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Professor Lance is very intelligent and made a challenging class make sense. He also structured the class to follow the learn by doing philosophy. The exams are difficult but fair and are only on material covered in class. I highly recommend taking his course.",
+          "anonymousIdentifier": "987ceca8ff87cc28",
+          "id": "2741fb2d-bc5e-4d78-b25f-49a9b49451a5",
+          "professor": "0e8aa283-e9a9-46b2-b9de-174535c78915",
+          "postDate": "2026-11-30T02:13:53.553Z"
         }
       ]
     }
@@ -199808,17 +199821,19 @@
     "department": "CE",
     "firstName": "Jennifer",
     "lastName": "Epp",
-    "numEvals": 3,
-    "overallRating": 0.67,
-    "materialClear": 0.67,
-    "studentDifficulties": 0.67,
+    "numEvals": 4,
+    "overallRating": 0.75,
+    "materialClear": 0.75,
+    "studentDifficulties": 0.75,
     "courses": [
-      "CE 1111"
+      "CE 1111",
+      "CE 5575"
     ],
     "tags": {
       "Inflexible Attendance Policy": 3,
-      "Inflexible Deadline Policy": 3,
-      "Inflexible Grading Policy": 3
+      "Inflexible Deadline Policy": 4,
+      "Inflexible Grading Policy": 4,
+      "Uploads Slides": 1
     },
     "reviews": {
       "CE 1111": [
@@ -199872,6 +199887,26 @@
           "id": "9832e315-1c73-4b65-b3a1-b8e36aa48220",
           "professor": "34e2ceb3-61a6-498f-afd7-b06c12714e17",
           "postDate": "2026-11-22T12:51:18.512Z"
+        }
+      ],
+      "CE 5575": [
+        {
+          "grade": "N/A",
+          "gradeLevel": "Grad Student",
+          "courseType": "Major (Required)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 1,
+          "rating": "I know this is kinda petty as a grad student to be making reviews like this at my age, but GAHDAM this class is a massive pain. I should also preface that this class is a requirement for the civil master's program. For a Project Management class, there is barely any project management to be done. There is no reason for this class to be 3 hours twice a week, especially with lectures being dragged out for the first 90 mins, and the activities for the second 90 minutes, each of which ends with 10-15 minutes of Epp interrogating one person from each group about each question of the activity while the rest of the class couldn't care less. Oh, and for each of the five quizzes, two midterms, and a final, you'll have to memorize EVERYTHING she yapped about in the lecture, plus some stuff from the activities and hw, and you won't get your results back unless you show up to office hours. For the project management software that was repeatedly mentioned in class, don't expect to use any of it because you won't get the chance to. I truly think the content of this class can be beneficial and practical in a professional setting, but the way this class is handled makes it feel more like an annoyingly difficult GE that you're required to take, on top of having to juggle other grad-level classes.",
+          "tags": [
+            "Uploads Slides",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "1a4201677c42607e",
+          "id": "eca1d979-4bff-4369-a8d8-040b37c182bc",
+          "professor": "34e2ceb3-61a6-498f-afd7-b06c12714e17",
+          "postDate": "2026-11-30T06:18:05.655Z"
         }
       ]
     }
@@ -225545,23 +225580,25 @@
     "department": "ENGL",
     "firstName": "Tim",
     "lastName": "Farrell",
-    "numEvals": 18,
-    "overallRating": 3.78,
-    "materialClear": 3.89,
+    "numEvals": 19,
+    "overallRating": 3.79,
+    "materialClear": 3.9,
     "studentDifficulties": 3.93,
     "courses": [
       "ENGL 134",
-      "ENGL 133"
+      "ENGL 133",
+      "ENGL 1134"
     ],
     "tags": {
       "Inflexible Attendance Policy": 2,
-      "Flexible Deadline Policy": 7,
+      "Flexible Deadline Policy": 8,
       "Class Handouts": 6,
       "Fast Response Time": 2,
       "High In-Person Availability": 2,
       "Zoom Office Hours": 1,
-      "Flexible Grading Policy": 3,
-      "No Breaks During Lecture": 1
+      "Flexible Grading Policy": 4,
+      "No Breaks During Lecture": 1,
+      "Flexible Attendance Policy": 1
     },
     "reviews": {
       "ENGL 134": [
@@ -225845,6 +225882,26 @@
           "id": "7717ba71-3e1a-4c75-b4e4-4cdedc7a136c",
           "professor": "3e4c67e4-619f-46eb-a815-28d9f26557ec",
           "postDate": "Fri Jun 12 2026 00:58:30 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "ENGL 1134": [
+        {
+          "grade": "N/A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "GOAT. Presents clearly, explains exactly what he wants on the papers, allows corrections, super easy to get an A. Cancels class whenever he feels like it. Get this class if you can.",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "54f8ef26bc748d30",
+          "id": "1e6b8fa1-e23e-47b8-b535-547f1db5f0e1",
+          "professor": "3e4c67e4-619f-46eb-a815-28d9f26557ec",
+          "postDate": "2026-11-30T00:54:06.645Z"
         }
       ]
     }

@@ -3215,10 +3215,10 @@
     "department": "BUS",
     "firstName": "Alec",
     "lastName": "Lance",
-    "numEvals": 27,
-    "overallRating": 1.74,
-    "materialClear": 1.43,
-    "studentDifficulties": 1.81,
+    "numEvals": 28,
+    "overallRating": 1.82,
+    "materialClear": 1.52,
+    "studentDifficulties": 1.89,
     "courses": [
       "BUS 439",
       "BUS 4439"
@@ -11585,17 +11585,19 @@
     "department": "CE",
     "firstName": "Jennifer",
     "lastName": "Epp",
-    "numEvals": 3,
-    "overallRating": 0.67,
-    "materialClear": 0.67,
-    "studentDifficulties": 0.67,
+    "numEvals": 4,
+    "overallRating": 0.75,
+    "materialClear": 0.75,
+    "studentDifficulties": 0.75,
     "courses": [
-      "CE 1111"
+      "CE 1111",
+      "CE 5575"
     ],
     "tags": {
       "Inflexible Attendance Policy": 3,
-      "Inflexible Deadline Policy": 3,
-      "Inflexible Grading Policy": 3
+      "Inflexible Deadline Policy": 4,
+      "Inflexible Grading Policy": 4,
+      "Uploads Slides": 1
     }
   },
   {
@@ -13293,23 +13295,25 @@
     "department": "ENGL",
     "firstName": "Tim",
     "lastName": "Farrell",
-    "numEvals": 18,
-    "overallRating": 3.78,
-    "materialClear": 3.89,
+    "numEvals": 19,
+    "overallRating": 3.79,
+    "materialClear": 3.9,
     "studentDifficulties": 3.93,
     "courses": [
       "ENGL 134",
-      "ENGL 133"
+      "ENGL 133",
+      "ENGL 1134"
     ],
     "tags": {
       "Inflexible Attendance Policy": 2,
-      "Flexible Deadline Policy": 7,
+      "Flexible Deadline Policy": 8,
       "Class Handouts": 6,
       "Fast Response Time": 2,
       "High In-Person Availability": 2,
       "Zoom Office Hours": 1,
-      "Flexible Grading Policy": 3,
-      "No Breaks During Lecture": 1
+      "Flexible Grading Policy": 4,
+      "No Breaks During Lecture": 1,
+      "Flexible Attendance Policy": 1
     }
   },
   {
