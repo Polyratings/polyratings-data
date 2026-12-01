@@ -1378,10 +1378,10 @@
     "department": "BUS",
     "firstName": "Cheryl-lyn",
     "lastName": "Ngoh",
-    "numEvals": 8,
-    "overallRating": 2.37,
-    "materialClear": 2.99,
-    "studentDifficulties": 2.63,
+    "numEvals": 9,
+    "overallRating": 2.55,
+    "materialClear": 3.1,
+    "studentDifficulties": 2.78,
     "courses": [
       "BUS 418",
       "BUS 4450"
@@ -1392,8 +1392,9 @@
       "Supplemental Study Material": 1,
       "Fast Response Time": 1,
       "Honor DRC Accommodations": 1,
-      "Uploads Slides": 2,
-      "Inflexible Attendance Policy": 1
+      "Uploads Slides": 3,
+      "Inflexible Attendance Policy": 2,
+      "High In-Person Availability": 1
     },
     "reviews": {
       "BUS 418": [
@@ -1517,6 +1518,24 @@
           "id": "19f3063f-8ae9-498e-bf7a-dfd418c34bdb",
           "professor": "0152ac87-4953-4fba-85b7-eeb0f6ac045f",
           "postDate": "2026-10-24T06:21:13.784Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "great teacher, super reasonable when it comes to expectations on assignments and projects, very knowledgeable. not sure why she has such bad ratings i really enjoyed her class!",
+          "tags": [
+            "Inflexible Attendance Policy",
+            "Uploads Slides",
+            "High In-Person Availability"
+          ],
+          "anonymousIdentifier": "182897a1ac7591ab",
+          "id": "5e289705-c821-412e-b763-b4b62aa2489f",
+          "professor": "0152ac87-4953-4fba-85b7-eeb0f6ac045f",
+          "postDate": "2026-11-30T18:28:07.333Z"
         }
       ]
     }
@@ -612597,10 +612616,10 @@
     "department": "CSC",
     "firstName": "Vanessa",
     "lastName": "Rivera",
-    "numEvals": 31,
-    "overallRating": 3.68,
-    "materialClear": 3.56,
-    "studentDifficulties": 3.71,
+    "numEvals": 32,
+    "overallRating": 3.63,
+    "materialClear": 3.51,
+    "studentDifficulties": 3.69,
     "courses": [
       "CSC 101",
       "CSC 203",
@@ -612612,14 +612631,15 @@
       "Supplemental Study Material": 9,
       "Flexible Grading Policy": 3,
       "Flexible Deadline Policy": 8,
-      "High In-Person Availability": 4,
-      "Fast Response Time": 2,
-      "Inflexible Attendance Policy": 2,
-      "Uploads Slides": 16,
+      "High In-Person Availability": 5,
+      "Fast Response Time": 3,
+      "Inflexible Attendance Policy": 3,
+      "Uploads Slides": 17,
       "Zoom Office Hours": 2,
       "Flexible Attendance Policy": 3,
       "Honor DRC Accommodations": 1,
-      "No Breaks During Lecture": 1
+      "No Breaks During Lecture": 1,
+      "Inflexible Deadline Policy": 1
     },
     "reviews": {
       "CSC 101": [
@@ -613130,6 +613150,26 @@
           "id": "ae83fc3a-1834-4aca-bcd1-ba2939846d6d",
           "professor": "a58067ee-9241-41f5-9065-29e8a03e9cd4",
           "postDate": "2026-11-23T08:15:49.019Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 3,
+          "rating": "I don't think she's a bad professor, but I personally didn't really mesh with her teaching style. This might be a consequence of the transition from quarter to semester, but lectures didn't feel like they connected well. Furthermore, if you are like me and struggle to concentrate on lectures that aren't engaging and prefer to self-study, this class is ill suited for it. \n\nHer lecture style is relatively informative, but is not particularly engaging, though she does try to encourage participation. Class materials posted online were often either posted late after the original lecture, or just not very clear relative to the exams. \n\nPractice exams and suggested exam material were also not very helpful, to the point where I think it would be more helpful to instead go back to the activities and do those instead rather than try to study practice exam material. Exam averages for my section at least generally hovered at 50 percent or lower. I generally scored above the average, but nothing noteworthy, and I took data structures in C++ and daily drive Linux, so I use bash on the daily and still struggled quite a bit on these exams.\n\nHowever, I do want to highlight that she is very available and also was receptive to feedback, and I'm pretty sure the class will improve for future sections. In the near future though, you may want to avoid taking her section or at least prepare a schedule where you are ready to dedicate a large amount of time to this class. For reference, I had a particularly crammed schedule and admittedly did not dedicate enough time for this class, and I believe the class would be much more bearable if I didn't have other difficult classes to handle at the same time.",
+          "tags": [
+            "Uploads Slides",
+            "High In-Person Availability",
+            "Fast Response Time",
+            "Inflexible Attendance Policy",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "03b63136c47998b8",
+          "id": "1e26d59d-f008-45b6-890e-1a444d7ecb13",
+          "professor": "a58067ee-9241-41f5-9065-29e8a03e9cd4",
+          "postDate": "2026-11-30T18:52:22.958Z"
         }
       ]
     }
@@ -765600,19 +765640,20 @@
     "department": "POLS",
     "firstName": "Chris",
     "lastName": "Nelson",
-    "numEvals": 5,
-    "overallRating": 3,
-    "materialClear": 2.4,
-    "studentDifficulties": 3.2,
+    "numEvals": 6,
+    "overallRating": 2.83,
+    "materialClear": 2.33,
+    "studentDifficulties": 3.33,
     "courses": [
       "POLS 351",
       "POLS 3351"
     ],
     "tags": {
-      "Uploads Slides": 3,
-      "Inflexible Attendance Policy": 1,
+      "Uploads Slides": 4,
+      "Inflexible Attendance Policy": 2,
       "Inflexible Deadline Policy": 1,
-      "No Breaks During Lecture": 2
+      "No Breaks During Lecture": 3,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "POLS 351": [
@@ -765698,6 +765739,25 @@
           "id": "51ed6b38-6bba-45e9-90f8-c70d3659d445",
           "professor": "d6944c40-4f96-4eb4-9c61-b4ae421247c8",
           "postDate": "2026-10-27T00:42:12.306Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 4,
+          "rating": "He is a very nice guy who definitely cares a lot about what he teaches, that being said this class was incredibly boring and more so a class on systems analysis and not public policy. If you want an easy A, take the class but don't expect to get too much out of it. He does take class randomly five days throughout the semester and each is a large part of the grade so you do kind of have to show up all the time. Does have readings but doesn't check, he has two midterms and a final, all fairly simple if you take a couple hours to study for it beforehand. You do a group project on a specific (and incredibly random) problem and present it at the end of the year. He does set aside days in class to work with your group and its not too hard.",
+          "tags": [
+            "Uploads Slides",
+            "Inflexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "7faf8d8609b9a75e",
+          "id": "2768cd5b-ea46-415c-a306-f2831c86859f",
+          "professor": "d6944c40-4f96-4eb4-9c61-b4ae421247c8",
+          "postDate": "2026-11-30T23:43:12.144Z"
         }
       ]
     }
@@ -775334,12 +775394,13 @@
     "department": "ASCI",
     "firstName": "Ike",
     "lastName": "Kang",
-    "numEvals": 13,
-    "overallRating": 3.46,
+    "numEvals": 14,
+    "overallRating": 3.5,
     "materialClear": 3,
-    "studentDifficulties": 3.77,
+    "studentDifficulties": 3.72,
     "courses": [
-      "ASCI 211"
+      "ASCI 211",
+      "ASCI 2210"
     ],
     "tags": {
       "Inflexible Attendance Policy": 1,
@@ -775568,6 +775629,21 @@
           "id": "81d91f93-6465-45d4-9409-40577cf18450",
           "professor": "d9236e57-b34c-4aaf-b06d-542199c27fa4",
           "postDate": "Thu Oct 08 2026 17:55:19 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "ASCI 2210": [
+        {
+          "grade": "B",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Super nice. I had his class at 7am, and everyday he thanked those who showed up because it was early. Has a passion for meat sci. Lots of work experiences in meat science which helped me understand the material more. Also gave study guides and his PowerPoints are straightfoward. Did have daily quizzes at the end of class which were typically 3 multiple choice questions so it was chill. \nFellow in n out lover too.",
+          "anonymousIdentifier": "d6aec07123454647",
+          "id": "3fe79d8f-e006-41db-9dd0-334318c215e9",
+          "professor": "d9236e57-b34c-4aaf-b06d-542199c27fa4",
+          "postDate": "2026-11-30T16:33:26.516Z"
         }
       ]
     }
@@ -871638,9 +871714,9 @@
     "department": "CSC",
     "firstName": "Lucas",
     "lastName": "Pierce",
-    "numEvals": 10,
-    "overallRating": 3.8,
-    "materialClear": 3.8,
+    "numEvals": 11,
+    "overallRating": 3.82,
+    "materialClear": 3.82,
     "studentDifficulties": 4,
     "courses": [
       "CSC 365",
@@ -871650,10 +871726,10 @@
     ],
     "tags": {
       "Fast Response Time": 3,
-      "Flexible Attendance Policy": 4,
+      "Flexible Attendance Policy": 5,
       "Uploads Slides": 3,
-      "Flexible Grading Policy": 2,
-      "Flexible Deadline Policy": 1
+      "Flexible Grading Policy": 3,
+      "Flexible Deadline Policy": 2
     },
     "reviews": {
       "CSC 365": [
@@ -871815,6 +871891,24 @@
           "id": "c282df86-3d99-4fe7-b273-d2b95c7d8d65",
           "professor": "f47c9768-f6da-4c8c-ad57-a9ba87ca5e5e",
           "postDate": "2026-10-27T20:34:38.218Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Elective",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Flexible professor with great lecture notes and very reasonable grading policies. While you can totally check out of the class and coast to get a good grade, I consistently felt motivated to keep up in the class, attend lectures, and understand quiz material. He's also fun to talk to and provides good advice outside of academics. I'm looking forward to taking another one of his classes.",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "03b63136c47998b8",
+          "id": "bb0986b0-1395-48c5-ae33-fda05f6542c5",
+          "professor": "f47c9768-f6da-4c8c-ad57-a9ba87ca5e5e",
+          "postDate": "2026-11-30T18:36:43.801Z"
         }
       ]
     }
