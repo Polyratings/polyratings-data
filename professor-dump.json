@@ -7018,24 +7018,24 @@
     "department": "BUS",
     "firstName": "Nelson",
     "lastName": "Cutter",
-    "numEvals": 10,
-    "overallRating": 2.69,
-    "materialClear": 2.8,
-    "studentDifficulties": 2.6,
+    "numEvals": 11,
+    "overallRating": 2.63,
+    "materialClear": 2.73,
+    "studentDifficulties": 2.45,
     "courses": [
       "BUS 2207"
     ],
     "tags": {
       "High In-Person Availability": 5,
-      "Inflexible Attendance Policy": 7,
+      "Inflexible Attendance Policy": 8,
       "Inflexible Deadline Policy": 5,
-      "Inflexible Grading Policy": 5,
+      "Inflexible Grading Policy": 6,
       "Pop Quizzes": 6,
-      "Fast Response Time": 4,
+      "Fast Response Time": 5,
       "Uploads Slides": 2,
       "No Breaks During Lecture": 6,
       "Flexible Attendance Policy": 2,
-      "Flexible Deadline Policy": 4,
+      "Flexible Deadline Policy": 5,
       "Flexible Grading Policy": 3
     },
     "reviews": {
@@ -7234,6 +7234,25 @@
           "id": "123044af-ebb5-4aa1-a864-209ddbdfae58",
           "professor": "02cd9269-9805-49d5-8c45-fe06b530e4ce",
           "postDate": "2026-12-04T04:09:38.392Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 1,
+          "rating": "This professor changed his policies about 5 times throughout the semester and halfway through decided we're going to have a quiz every single class that are 3 points only so everyones grades tanked over 10%. Nobody in the class knows their standing grade going into the final because he refuses to curve any of our exams till the very end of the semester. However the class itself is not too difficult if you put in the time and work yourself. Theres nothing you really get out of coming to class because his lectures are often off-topic but you are required to come to each class to take the quiz, and he will genuinely crash out. Very nice man and responds to emails quickly but I wouldn't really recommend taking him until he can figure out a syllabus and stick to it.",
+          "tags": [
+            "Inflexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Inflexible Grading Policy",
+            "Fast Response Time"
+          ],
+          "anonymousIdentifier": "0cf264c5aa6b79e6",
+          "id": "568a6df6-ee8f-4d2e-8d02-eca91f47b811",
+          "professor": "02cd9269-9805-49d5-8c45-fe06b530e4ce",
+          "postDate": "2026-12-05T19:36:32.301Z"
         }
       ]
     }
@@ -127397,10 +127416,10 @@
     "department": "ENGL",
     "firstName": "Courtney",
     "lastName": "Brogno",
-    "numEvals": 213,
-    "overallRating": 1.85,
-    "materialClear": 1.94,
-    "studentDifficulties": 1.97,
+    "numEvals": 214,
+    "overallRating": 1.84,
+    "materialClear": 1.93,
+    "studentDifficulties": 1.96,
     "courses": [
       "ENGL 134",
       "ENGL 145",
@@ -127410,14 +127429,14 @@
     "tags": {
       "Flexible Attendance Policy": 6,
       "Pop Quizzes": 20,
-      "Inflexible Grading Policy": 31,
+      "Inflexible Grading Policy": 32,
       "Zoom Office Hours": 9,
       "Fast Response Time": 9,
       "Recorded Lectures": 5,
-      "Inflexible Attendance Policy": 5,
-      "Inflexible Deadline Policy": 19,
-      "Hybrid Option": 7,
-      "Does Not Use Canvas": 10,
+      "Inflexible Attendance Policy": 6,
+      "Inflexible Deadline Policy": 20,
+      "Hybrid Option": 8,
+      "Does Not Use Canvas": 11,
       "Flexible Deadline Policy": 2,
       "Class Handouts": 1
     },
@@ -130290,6 +130309,26 @@
           "id": "cac5cafb-0673-40ec-b89b-7e4f27e7468d",
           "professor": "232418f4-56c0-40af-8c87-eecb4a104a3e",
           "postDate": "2026-11-19T03:59:27.276Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 0,
+          "presentsMaterialClearly": 0,
+          "recognizesStudentDifficulties": 0,
+          "rating": "Absolute worst and super rude. I spent hours working on my stuff just for her to decide to stop reading halfway and give me a 0. I've tried to not resort to complaining on here but it's just so horrible. She doesn't even teach just assigns incredibly and stupidly long instructions. So sick of it.",
+          "tags": [
+            "Hybrid Option",
+            "Does Not Use Canvas",
+            "Inflexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "8930c6efcb3c1e45",
+          "id": "16742df3-1813-4f4b-9bc5-940a39ee4224",
+          "professor": "232418f4-56c0-40af-8c87-eecb4a104a3e",
+          "postDate": "2026-12-05T19:11:57.088Z"
         }
       ]
     }
@@ -460225,25 +460264,28 @@
     "department": "BUS",
     "firstName": "Scott",
     "lastName": "Hoppe",
-    "numEvals": 38,
-    "overallRating": 3.23,
-    "materialClear": 2.69,
-    "studentDifficulties": 3.18,
+    "numEvals": 45,
+    "overallRating": 3.36,
+    "materialClear": 2.9,
+    "studentDifficulties": 3.32,
     "courses": [
       "BUS 214",
-      "BUS 2214"
+      "BUS 2214",
+      "BUS 5505"
     ],
     "tags": {
-      "Flexible Attendance Policy": 21,
-      "High In-Person Availability": 1,
-      "Uploads Slides": 17,
-      "Inflexible Deadline Policy": 3,
-      "Recorded Lectures": 14,
-      "Zoom Office Hours": 2,
-      "Fast Response Time": 4,
-      "Supplemental Study Material": 5,
+      "Flexible Attendance Policy": 22,
+      "High In-Person Availability": 2,
+      "Uploads Slides": 21,
+      "Inflexible Deadline Policy": 4,
+      "Recorded Lectures": 17,
+      "Zoom Office Hours": 3,
+      "Fast Response Time": 7,
+      "Supplemental Study Material": 6,
       "Honor DRC Accommodations": 2,
-      "Flexible Deadline Policy": 2
+      "Flexible Deadline Policy": 2,
+      "Class Handouts": 1,
+      "Hybrid Option": 1
     },
     "reviews": {
       "BUS 214": [
@@ -460861,6 +460903,125 @@
           "id": "56aaef67-dc58-413c-b8dc-4174c409eef8",
           "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
           "postDate": "2026-12-05T01:33:21.464Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Super chill and straightforward class. He posts every lecture online so you don\u2019t have to go if you don\u2019t want to but I would recommend going it was helpful to sit in on lecture. Tests are exactly like homework and he posts practice quiz. Canceled class a ton of times too it was awesome! Super chill dude, would recommend",
+          "tags": [
+            "Hybrid Option",
+            "Recorded Lectures",
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "84aa25c6b0849bb7",
+          "id": "46f91d08-5eb8-431b-86da-baa51c47565c",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T17:08:40.054Z"
+        },
+        {
+          "grade": "N/A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Presenations are helpful towards the material although sometimes seem a little bit long. Overall a super cool teacher, but teaches mostly in the early slots of the day. Would recommend.",
+          "tags": [
+            "Fast Response Time",
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "2c3673af3af8ee0f",
+          "id": "0ee33ffe-a114-4453-80e4-0676cc9baa9b",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T18:00:48.889Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "take him he's a baddie",
+          "anonymousIdentifier": "299d031fe710914d",
+          "id": "a77aa2c4-698e-46a2-b1e8-aaa37c8ef8a9",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T19:04:25.696Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Scott Hoppe is an excellent financial accounting professor. He makes challenging topics easier to understand by explaining the concepts clearly and breaking problems into manageable steps. His teaching helps connect the accounting rules to how they\u2019re used in practice, and he creates a supportive environment where students can ask questions and build confidence. I\u2019d highly recommend his class to anyone studying financial accounting.",
+          "tags": [],
+          "anonymousIdentifier": "6b23f682c183fd38",
+          "id": "371dcf6c-33da-4abc-91e6-5798904dad30",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T19:25:40.405Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Great Professor! Not too hard of a class and really cares about his students success and helping them learn the content. Not an Easy A by any means but defintely worth putting the work in.",
+          "anonymousIdentifier": "74d1b040031fdd0f",
+          "id": "269f6e6e-076d-4936-aaa9-a19f0a614c0f",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T20:12:05.966Z"
+        }
+      ],
+      "BUS 5505": [
+        {
+          "grade": "B",
+          "gradeLevel": "Grad Student",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Awesome class, really grateful to have taken this class with Professor Hoppe for my MBA!",
+          "tags": [
+            "Fast Response Time",
+            "Recorded Lectures",
+            "Uploads Slides",
+            "Supplemental Study Material",
+            "Class Handouts"
+          ],
+          "anonymousIdentifier": "a6cfd0f79f8fb5f4",
+          "id": "9d148b56-1aa0-47ee-a4be-b29f311c06c2",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T16:19:01.455Z"
+        },
+        {
+          "grade": "N/A",
+          "gradeLevel": "Grad Student",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Dr. Hoppe is one of my favorite professors at Cal Poly, and it's obvious he really cares about his students. His exams use real world examples, so they feel practical. He also brought in guest speakers who gave us a real look at what's happening in accounting and finance right now, and they told us about roles I didn't even know existed. I also loved the AI project, because we got to come up with AI solutions to problems we were actually facing. I really wish he taught Managerial Accounting, and I'd definitely take another class with him!",
+          "tags": [
+            "Fast Response Time",
+            "High In-Person Availability",
+            "Zoom Office Hours",
+            "Recorded Lectures",
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "1fda3297fe19cc70",
+          "id": "71e5a1e4-7f88-440d-a847-dac9f56ee071",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-05T17:42:22.027Z"
         }
       ]
     }
