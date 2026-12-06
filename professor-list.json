@@ -9364,10 +9364,10 @@
     "department": "PHIL",
     "firstName": "Keith",
     "lastName": "Abney",
-    "numEvals": 151,
-    "overallRating": 2.3,
-    "materialClear": 2.58,
-    "studentDifficulties": 2.07,
+    "numEvals": 150,
+    "overallRating": 2.29,
+    "materialClear": 2.57,
+    "studentDifficulties": 2.06,
     "courses": [
       "PHIL 124",
       "PHIL 125",
@@ -14418,10 +14418,10 @@
     "department": "AERO",
     "firstName": "Ahmed",
     "lastName": "Deif",
-    "numEvals": 13,
-    "overallRating": 2.9,
-    "materialClear": 2.81,
-    "studentDifficulties": 2.9,
+    "numEvals": 14,
+    "overallRating": 2.98,
+    "materialClear": 2.9,
+    "studentDifficulties": 2.98,
     "courses": [
       "BUS 304",
       "IT 371",
@@ -14430,12 +14430,14 @@
       "IT 415",
       "GSB 534",
       "ITP 415",
-      "ITP 403"
+      "ITP 403",
+      "ITP 4403"
     ],
     "tags": {
-      "Fast Response Time": 1,
+      "Fast Response Time": 2,
       "Inflexible Attendance Policy": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 2,
+      "Flexible Attendance Policy": 1
     }
   },
   {
@@ -26572,10 +26574,10 @@
     "department": "BUS",
     "firstName": "Scott",
     "lastName": "Hoppe",
-    "numEvals": 52,
-    "overallRating": 3.43,
-    "materialClear": 3.04,
-    "studentDifficulties": 3.39,
+    "numEvals": 54,
+    "overallRating": 3.45,
+    "materialClear": 3.08,
+    "studentDifficulties": 3.41,
     "courses": [
       "BUS 214",
       "BUS 2214",
@@ -26583,19 +26585,19 @@
       "GSB 5505"
     ],
     "tags": {
-      "Flexible Attendance Policy": 25,
+      "Flexible Attendance Policy": 27,
       "High In-Person Availability": 3,
-      "Uploads Slides": 25,
+      "Uploads Slides": 26,
       "Inflexible Deadline Policy": 6,
       "Recorded Lectures": 20,
       "Zoom Office Hours": 3,
       "Fast Response Time": 9,
-      "Supplemental Study Material": 7,
+      "Supplemental Study Material": 8,
       "Honor DRC Accommodations": 2,
-      "Flexible Deadline Policy": 3,
+      "Flexible Deadline Policy": 5,
       "Class Handouts": 1,
       "Hybrid Option": 1,
-      "Flexible Grading Policy": 1,
+      "Flexible Grading Policy": 3,
       "Inflexible Grading Policy": 1
     }
   },
@@ -31528,10 +31530,10 @@
     "department": "EE",
     "firstName": "Anu",
     "lastName": "Aggarwal",
-    "numEvals": 38,
-    "overallRating": 2.08,
-    "materialClear": 2.42,
-    "studentDifficulties": 2.58,
+    "numEvals": 36,
+    "overallRating": 1.98,
+    "materialClear": 2.34,
+    "studentDifficulties": 2.5,
     "courses": [
       "EE 251",
       "EE 307",
@@ -35150,16 +35152,22 @@
     "department": "ECON",
     "firstName": "Nicola",
     "lastName": "Rathbun",
-    "numEvals": 1,
-    "overallRating": 4,
-    "materialClear": 4,
+    "numEvals": 2,
+    "overallRating": 3.5,
+    "materialClear": 3,
     "studentDifficulties": 4,
     "courses": [
-      "ECON 221"
+      "ECON 221",
+      "ECON 3015"
     ],
     "tags": {
       "Supplemental Study Material": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 1,
+      "Class Handouts": 1,
+      "High In-Person Availability": 1,
+      "Inflexible Attendance Policy": 1,
+      "Flexible Grading Policy": 1,
+      "Pop Quizzes": 1
     }
   },
   {
@@ -46200,20 +46208,20 @@
     "department": "CSC",
     "firstName": "Alex",
     "lastName": "Bisberg",
-    "numEvals": 15,
-    "overallRating": 1.01,
-    "materialClear": 0.94,
-    "studentDifficulties": 1.61,
+    "numEvals": 11,
+    "overallRating": 1.29,
+    "materialClear": 1.19,
+    "studentDifficulties": 1.66,
     "courses": [
       "CSC 203",
       "CSC 581"
     ],
     "tags": {
-      "Does Not Use Canvas": 6,
+      "Does Not Use Canvas": 5,
       "Supplemental Study Material": 1,
-      "No Breaks During Lecture": 3,
+      "No Breaks During Lecture": 2,
       "Pop Quizzes": 2,
-      "Inflexible Deadline Policy": 2,
+      "Inflexible Deadline Policy": 1,
       "Inflexible Grading Policy": 1,
       "High In-Person Availability": 2,
       "Honor DRC Accommodations": 1,
@@ -51360,10 +51368,10 @@
     "department": "AGB",
     "firstName": "Stamatina",
     "lastName": "Kotsakou",
-    "numEvals": 20,
-    "overallRating": 1.26,
-    "materialClear": 1.26,
-    "studentDifficulties": 1.41,
+    "numEvals": 19,
+    "overallRating": 1.12,
+    "materialClear": 1.12,
+    "studentDifficulties": 1.27,
     "courses": [
       "AGB 212",
       "AGB 327",
@@ -51373,8 +51381,8 @@
     "tags": {
       "No Breaks During Lecture": 5,
       "Inflexible Attendance Policy": 2,
-      "Inflexible Grading Policy": 6,
-      "Does Not Use Canvas": 2,
+      "Inflexible Grading Policy": 5,
+      "Does Not Use Canvas": 1,
       "Inflexible Deadline Policy": 4,
       "Class Handouts": 3,
       "Uploads Slides": 4,

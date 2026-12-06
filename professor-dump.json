@@ -158737,10 +158737,10 @@
     "department": "PHIL",
     "firstName": "Keith",
     "lastName": "Abney",
-    "numEvals": 151,
-    "overallRating": 2.3,
-    "materialClear": 2.58,
-    "studentDifficulties": 2.07,
+    "numEvals": 150,
+    "overallRating": 2.29,
+    "materialClear": 2.57,
+    "studentDifficulties": 2.06,
     "courses": [
       "PHIL 124",
       "PHIL 125",
@@ -158857,19 +158857,6 @@
           "id": "e1702cd3-efb1-4e81-8053-2004f66b4367",
           "professor": "2bca8654-c149-4a7c-81af-0c620d9e67f9",
           "postDate": "Sat Jul 04 2026 01:51:23 GMT+0000 (Coordinated Universal Time)"
-        },
-        {
-          "grade": "N/A",
-          "gradeLevel": "Freshman",
-          "courseType": "Elective",
-          "overallRating": 4,
-          "presentsMaterialClearly": 4,
-          "recognizesStudentDifficulties": 4,
-          "rating": "Professor Abney is clearly an expert in his field, and he holds us to a high standard. I noticed that only a couple of my peers struggled because they didn't adjust their writing style to meet the academic rigor he requires. When I went to office hours, he was very direct about where my paper was falling short, which was exactly what I needed to hear. He isn't there to coddle you; he\u2019s there to make sure you understand the gravity of the subject matter. I\u2019ve learned more in this class than in any other I\u2019ve taken at Cal Poly.",
-          "anonymousIdentifier": "2ba53354787bc56b",
-          "id": "6f5f676b-f878-4d43-b6e3-1f6721051d18",
-          "professor": "2bca8654-c149-4a7c-81af-0c620d9e67f9",
-          "postDate": "Sat Jul 04 2026 01:52:46 GMT+0000 (Coordinated Universal Time)"
         }
       ],
       "PHIL 125": [
@@ -247850,10 +247837,10 @@
     "department": "AERO",
     "firstName": "Ahmed",
     "lastName": "Deif",
-    "numEvals": 13,
-    "overallRating": 2.9,
-    "materialClear": 2.81,
-    "studentDifficulties": 2.9,
+    "numEvals": 14,
+    "overallRating": 2.98,
+    "materialClear": 2.9,
+    "studentDifficulties": 2.98,
     "courses": [
       "BUS 304",
       "IT 371",
@@ -247862,12 +247849,14 @@
       "IT 415",
       "GSB 534",
       "ITP 415",
-      "ITP 403"
+      "ITP 403",
+      "ITP 4403"
     ],
     "tags": {
-      "Fast Response Time": 1,
+      "Fast Response Time": 2,
       "Inflexible Attendance Policy": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 2,
+      "Flexible Attendance Policy": 1
     },
     "reviews": {
       "BUS 304": [
@@ -248050,6 +248039,26 @@
           "id": "c189cda8-4f04-4dc2-8b44-8db5d04cef4b",
           "professor": "43021371-5b50-4da7-8270-b0d39381f48b",
           "postDate": "Tue Mar 17 2026 03:58:38 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "ITP 4403": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Elective",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Genuinely, one of my favorite professors at Cal Poly. Deif includes physical games in EVERY class that relates to the content of the course. Incredibly engaging. The homework is typically once a week, incredibly short, and relates exactly to what you learn in lecture. You have a semester long group project, similar to the one in ITP 3303. You have 3 exams, but the exams are incredibly representative of what you learn in class, so as long as you keep good notes in class, you're \"chillin like a villain\" - deif. For me, I just plugged the class lecture slides into chat to generate practice exams, rip a couple of those and you'll do great.",
+          "tags": [
+            "Fast Response Time",
+            "Uploads Slides",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "8ef0ef47083fe597",
+          "id": "efc5f65e-801f-4729-a976-97f0c685ea27",
+          "professor": "43021371-5b50-4da7-8270-b0d39381f48b",
+          "postDate": "2026-12-06T07:35:50.127Z"
         }
       ]
     }
@@ -460329,10 +460338,10 @@
     "department": "BUS",
     "firstName": "Scott",
     "lastName": "Hoppe",
-    "numEvals": 52,
-    "overallRating": 3.43,
-    "materialClear": 3.04,
-    "studentDifficulties": 3.39,
+    "numEvals": 54,
+    "overallRating": 3.45,
+    "materialClear": 3.08,
+    "studentDifficulties": 3.41,
     "courses": [
       "BUS 214",
       "BUS 2214",
@@ -460340,19 +460349,19 @@
       "GSB 5505"
     ],
     "tags": {
-      "Flexible Attendance Policy": 25,
+      "Flexible Attendance Policy": 27,
       "High In-Person Availability": 3,
-      "Uploads Slides": 25,
+      "Uploads Slides": 26,
       "Inflexible Deadline Policy": 6,
       "Recorded Lectures": 20,
       "Zoom Office Hours": 3,
       "Fast Response Time": 9,
-      "Supplemental Study Material": 7,
+      "Supplemental Study Material": 8,
       "Honor DRC Accommodations": 2,
-      "Flexible Deadline Policy": 3,
+      "Flexible Deadline Policy": 5,
       "Class Handouts": 1,
       "Hybrid Option": 1,
-      "Flexible Grading Policy": 1,
+      "Flexible Grading Policy": 3,
       "Inflexible Grading Policy": 1
     },
     "reviews": {
@@ -461137,6 +461146,44 @@
           "id": "f530a3d9-d528-4a2f-87f9-40c12fd6fe6c",
           "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
           "postDate": "2026-12-06T04:58:33.991Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Professor so chill, I didn't even need to go to class very often to get an easy A-- super flexible too, just put in the work and you will do fine :)",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy",
+            "Supplemental Study Material",
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "c51a3ecc09da5eda",
+          "id": "5d2e7409-7bf5-4db2-9470-afebc3773eb1",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-06T09:51:47.535Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Dr. Hoppe is extremely knowledgeable and fair. If you do the homework and rework the homework sets you\u2019ll crush the tests.",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "aeac9409571c2fb4",
+          "id": "18f53a11-c0d2-4f94-ba33-ec9566fd49db",
+          "professor": "7bec7e44-ad46-4427-902e-d6fc48a43f2e",
+          "postDate": "2026-12-06T15:07:47.723Z"
         }
       ],
       "BUS 5505": [
@@ -553070,10 +553117,10 @@
     "department": "EE",
     "firstName": "Anu",
     "lastName": "Aggarwal",
-    "numEvals": 38,
-    "overallRating": 2.08,
-    "materialClear": 2.42,
-    "studentDifficulties": 2.58,
+    "numEvals": 36,
+    "overallRating": 1.98,
+    "materialClear": 2.34,
+    "studentDifficulties": 2.5,
     "courses": [
       "EE 251",
       "EE 307",
@@ -553468,19 +553515,6 @@
           "overallRating": 4,
           "presentsMaterialClearly": 4,
           "recognizesStudentDifficulties": 4,
-          "rating": "I enjoyed being in Aggarwal's class. Her expertise of the materials is next to none. She creates fair exams and grades fairly.",
-          "anonymousIdentifier": "0b9e849f46c7f680",
-          "id": "de397f06-d6f3-4ce3-8ae8-c312e108d099",
-          "professor": "94803593-5bb7-4778-a758-a554481f6281",
-          "postDate": "Sat Jun 13 2026 02:16:43 GMT+0000 (Coordinated Universal Time)"
-        },
-        {
-          "grade": "A",
-          "gradeLevel": "Senior",
-          "courseType": "Major (Required)",
-          "overallRating": 4,
-          "presentsMaterialClearly": 4,
-          "recognizesStudentDifficulties": 4,
           "rating": "Aggarwal understands semiconductors and explains them in a way that is digestible to me.",
           "anonymousIdentifier": "32b23f6f13ba8e8c",
           "id": "4eed1341-59b2-4a81-9815-9b20306c9478",
@@ -553499,19 +553533,6 @@
           "id": "d7ebe8aa-0088-4369-af8a-131d313dfa0d",
           "professor": "94803593-5bb7-4778-a758-a554481f6281",
           "postDate": "Sat Aug 08 2026 06:05:45 GMT+0000 (Coordinated Universal Time)"
-        },
-        {
-          "grade": "A",
-          "gradeLevel": "Senior",
-          "courseType": "Major (Required)",
-          "overallRating": 4,
-          "presentsMaterialClearly": 4,
-          "recognizesStudentDifficulties": 4,
-          "rating": "Aggarwal is one of the best professor in EE; do not miss out on the opportunity to take her class.",
-          "anonymousIdentifier": "c7764effddd9af78",
-          "id": "c6bf85a8-19bf-49b0-8d8b-ad0b00ef59fa",
-          "professor": "94803593-5bb7-4778-a758-a554481f6281",
-          "postDate": "Sun Aug 23 2026 18:37:42 GMT+0000 (Coordinated Universal Time)"
         },
         {
           "grade": "N/A",
@@ -614971,16 +614992,22 @@
     "department": "ECON",
     "firstName": "Nicola",
     "lastName": "Rathbun",
-    "numEvals": 1,
-    "overallRating": 4,
-    "materialClear": 4,
+    "numEvals": 2,
+    "overallRating": 3.5,
+    "materialClear": 3,
     "studentDifficulties": 4,
     "courses": [
-      "ECON 221"
+      "ECON 221",
+      "ECON 3015"
     ],
     "tags": {
       "Supplemental Study Material": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 1,
+      "Class Handouts": 1,
+      "High In-Person Availability": 1,
+      "Inflexible Attendance Policy": 1,
+      "Flexible Grading Policy": 1,
+      "Pop Quizzes": 1
     },
     "reviews": {
       "ECON 221": [
@@ -614999,6 +615026,28 @@
           "id": "3bcaba5c-e767-4be0-96a4-1926b8820755",
           "professor": "a58ceb67-f459-4a47-8139-5a5d39cce0b3",
           "postDate": "Mon Dec 08 2025 20:29:15 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "ECON 3015": [
+        {
+          "grade": "C",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Rathbun is nice, however, her teaching is hard to follow along sometimes. Or is incredibly hard to follow along sometimes. To be fair, programming itself is kinda a really hard concept to teach. Students either get it or they don't. She does 1 quiz per week, they are generally pretty easy, but YOU NEED to study at least like 1 hour the night before. If you don't study for the quizzes, you'll otherwise miss pretty easy points that tank your grade pretty quickly. Usually 1 homework assignment a week, expect this homework to be the most painstaking coding experiences of your life. Usually, the class lecture is very vague and doesn't help much on the homework, so office hours is your best friend. Finally, expect the exams to tank your grade (it's coding but on paper with no open note policy). Rathbun's best quality is giving you a TON of extra credit assignments, and she drops 2 of your lowest quiz scores, and 1 of your lowest homework assignments.",
+          "tags": [
+            "Class Handouts",
+            "High In-Person Availability",
+            "Inflexible Attendance Policy",
+            "Flexible Grading Policy",
+            "Pop Quizzes"
+          ],
+          "anonymousIdentifier": "8ef0ef47083fe597",
+          "id": "ad6cf469-f8ca-4350-85fd-f85a74cf7e98",
+          "professor": "a58ceb67-f459-4a47-8139-5a5d39cce0b3",
+          "postDate": "2026-12-06T07:26:11.537Z"
         }
       ]
     }
@@ -796613,20 +796662,20 @@
     "department": "CSC",
     "firstName": "Alex",
     "lastName": "Bisberg",
-    "numEvals": 15,
-    "overallRating": 1.01,
-    "materialClear": 0.94,
-    "studentDifficulties": 1.61,
+    "numEvals": 11,
+    "overallRating": 1.29,
+    "materialClear": 1.19,
+    "studentDifficulties": 1.66,
     "courses": [
       "CSC 203",
       "CSC 581"
     ],
     "tags": {
-      "Does Not Use Canvas": 6,
+      "Does Not Use Canvas": 5,
       "Supplemental Study Material": 1,
-      "No Breaks During Lecture": 3,
+      "No Breaks During Lecture": 2,
       "Pop Quizzes": 2,
-      "Inflexible Deadline Policy": 2,
+      "Inflexible Deadline Policy": 1,
       "Inflexible Grading Policy": 1,
       "High In-Person Availability": 2,
       "Honor DRC Accommodations": 1,
@@ -796687,24 +796736,6 @@
         },
         {
           "grade": "N/A",
-          "gradeLevel": "Junior",
-          "courseType": "Major (Required)",
-          "overallRating": 0,
-          "presentsMaterialClearly": 0,
-          "recognizesStudentDifficulties": 4,
-          "rating": "don\u2019t take him save yourself",
-          "tags": [
-            "Inflexible Deadline Policy",
-            "Does Not Use Canvas",
-            "No Breaks During Lecture"
-          ],
-          "anonymousIdentifier": "1305956dec468ec3",
-          "id": "a327bcb7-c017-43bc-9b69-daf84fab5c72",
-          "professor": "dfacd8d9-61dd-49f0-a209-9f40501ef850",
-          "postDate": "Wed Nov 26 2025 04:30:43 GMT+0000 (Coordinated Universal Time)"
-        },
-        {
-          "grade": "N/A",
           "gradeLevel": "Freshman",
           "courseType": "Elective",
           "overallRating": 0,
@@ -796760,19 +796791,6 @@
         {
           "grade": "N/A",
           "gradeLevel": "Sophomore",
-          "courseType": "Major (Required)",
-          "overallRating": 1,
-          "presentsMaterialClearly": 1,
-          "recognizesStudentDifficulties": 2,
-          "rating": "Yeah Alex, I am sure you're reading these. Just stop with this ChatGPT BS.",
-          "anonymousIdentifier": "deeb2fbeb31973bf",
-          "id": "52b8acc8-eb18-4250-aad2-cdbeb8de041a",
-          "professor": "dfacd8d9-61dd-49f0-a209-9f40501ef850",
-          "postDate": "Mon Dec 08 2025 23:44:33 GMT+0000 (Coordinated Universal Time)"
-        },
-        {
-          "grade": "N/A",
-          "gradeLevel": "Sophomore",
           "courseType": "Elective",
           "overallRating": 0,
           "presentsMaterialClearly": 0,
@@ -796821,35 +796839,9 @@
           "id": "62f2bd7e-9a55-497f-b915-728d0d35d95d",
           "professor": "dfacd8d9-61dd-49f0-a209-9f40501ef850",
           "postDate": "Mon Aug 10 2026 17:01:20 GMT+0000 (Coordinated Universal Time)"
-        },
-        {
-          "grade": "N/A",
-          "gradeLevel": "Freshman",
-          "courseType": "Elective",
-          "overallRating": 0,
-          "presentsMaterialClearly": 0,
-          "recognizesStudentDifficulties": 0,
-          "rating": "I think the five star review is Bisberg himself, there is em dashes everywhere and reads like AI slop. Don't take this man...",
-          "anonymousIdentifier": "074baba63a589470",
-          "id": "38292988-ae81-4f17-b305-8aad8ad13bf2",
-          "professor": "dfacd8d9-61dd-49f0-a209-9f40501ef850",
-          "postDate": "Thu Aug 13 2026 18:36:04 GMT+0000 (Coordinated Universal Time)"
         }
       ],
       "CSC 581": [
-        {
-          "grade": "N/A",
-          "gradeLevel": "Grad Student",
-          "courseType": "Elective",
-          "overallRating": 0,
-          "presentsMaterialClearly": 0,
-          "recognizesStudentDifficulties": 0,
-          "rating": "Run away..... please read the other reviews he is so bad.",
-          "anonymousIdentifier": "4031e99549d89fd1",
-          "id": "85a7812f-4d39-469d-9fab-d8b4bd3db8fd",
-          "professor": "dfacd8d9-61dd-49f0-a209-9f40501ef850",
-          "postDate": "Sun Jan 25 2026 19:01:28 GMT+0000 (Coordinated Universal Time)"
-        },
         {
           "grade": "N/A",
           "gradeLevel": "Senior",
@@ -884134,10 +884126,10 @@
     "department": "AGB",
     "firstName": "Stamatina",
     "lastName": "Kotsakou",
-    "numEvals": 20,
-    "overallRating": 1.26,
-    "materialClear": 1.26,
-    "studentDifficulties": 1.41,
+    "numEvals": 19,
+    "overallRating": 1.12,
+    "materialClear": 1.12,
+    "studentDifficulties": 1.27,
     "courses": [
       "AGB 212",
       "AGB 327",
@@ -884147,8 +884139,8 @@
     "tags": {
       "No Breaks During Lecture": 5,
       "Inflexible Attendance Policy": 2,
-      "Inflexible Grading Policy": 6,
-      "Does Not Use Canvas": 2,
+      "Inflexible Grading Policy": 5,
+      "Does Not Use Canvas": 1,
       "Inflexible Deadline Policy": 4,
       "Class Handouts": 3,
       "Uploads Slides": 4,
@@ -884366,23 +884358,6 @@
         }
       ],
       "AGB 327": [
-        {
-          "grade": "C",
-          "gradeLevel": "Junior",
-          "courseType": "Major (Required)",
-          "overallRating": 4,
-          "presentsMaterialClearly": 4,
-          "recognizesStudentDifficulties": 4,
-          "rating": "I've never felt the need to write one of these before but TIna is the worst professor I've had at Cal Poly. She yells at you when you have questions and her expectations are NEVER clear. Our averages for our papers would always be around 50% or 60% and she yells at everyone for disappointing her. I was scared to ask questions because she made me feel personally targeted and stupid. She has no clue how to use Excel and just does not know the material she's teaching. She acts like college students are children and is constantly lecturing how we aren't professional enough. DO BETTER CAL POLY.",
-          "tags": [
-            "Inflexible Grading Policy",
-            "Does Not Use Canvas"
-          ],
-          "anonymousIdentifier": "98fcc9d40ce60f87",
-          "id": "8ec916cf-c914-4e68-a83b-1fdbb975c575",
-          "professor": "f7f66e1e-39ff-48f6-bf99-343ffdd537a8",
-          "postDate": "Sat Aug 10 2024 17:28:29 GMT+0000 (Coordinated Universal Time)"
-        },
         {
           "grade": "N/A",
           "gradeLevel": "Junior",
