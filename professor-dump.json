@@ -71806,10 +71806,10 @@
     "department": "STAT",
     "firstName": "Felicia",
     "lastName": "Korengel",
-    "numEvals": 37,
-    "overallRating": 2.79,
-    "materialClear": 2.72,
-    "studentDifficulties": 2.82,
+    "numEvals": 38,
+    "overallRating": 2.74,
+    "materialClear": 2.67,
+    "studentDifficulties": 2.8,
     "courses": [
       "STAT 217",
       "STAT 218",
@@ -71831,7 +71831,8 @@
       "Supplemental Study Material": 2,
       "Inflexible Attendance Policy": 3,
       "Inflexible Deadline Policy": 1,
-      "Hybrid Option": 1
+      "Hybrid Option": 1,
+      "Inflexible Grading Policy": 1
     },
     "reviews": {
       "STAT 217": [
@@ -72459,6 +72460,22 @@
           "id": "be036cc0-801e-4636-962c-781e780205a9",
           "professor": "125b8b2c-b881-4d72-8398-77f93a4c21f6",
           "postDate": "2026-12-20T04:25:42.476Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 2,
+          "rating": "If you can take the class with a different professor, I suggest doing that. She's ok, but not all that nice. Definitely strict with grading and will do you no favors. No dropping the lowest quiz score or replacing midterms with a better final grade, I don't think it would occur to her to be that generous. Her classes cover a lot of material pretty quickly and it's sometimes hard to follow her. I'm sure there are worse instructors, but I'm also sure you can find someone better to take this class with.",
+          "tags": [
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "b31a6fe8b62f39c9",
+          "id": "5fb2646b-71f1-4a4e-a099-3fea8fe15961",
+          "professor": "125b8b2c-b881-4d72-8398-77f93a4c21f6",
+          "postDate": "2026-12-20T05:27:08.171Z"
         }
       ]
     }
@@ -123796,9 +123813,9 @@
     "department": "STAT",
     "firstName": "Steve",
     "lastName": "Rein",
-    "numEvals": 99,
-    "overallRating": 2.2,
-    "materialClear": 2.01,
+    "numEvals": 100,
+    "overallRating": 2.19,
+    "materialClear": 2,
     "studentDifficulties": 2.18,
     "courses": [
       "STAT 130",
@@ -123819,15 +123836,16 @@
     ],
     "tags": {
       "Zoom Office Hours": 2,
-      "Flexible Attendance Policy": 3,
+      "Flexible Attendance Policy": 4,
       "Supplemental Study Material": 3,
       "Recorded Lectures": 3,
-      "Uploads Slides": 4,
+      "Uploads Slides": 5,
       "Flexible Deadline Policy": 1,
-      "No Breaks During Lecture": 1,
+      "No Breaks During Lecture": 2,
       "Fast Response Time": 1,
-      "Inflexible Deadline Policy": 1,
-      "Inflexible Grading Policy": 1
+      "Inflexible Deadline Policy": 2,
+      "Inflexible Grading Policy": 1,
+      "High In-Person Availability": 1
     },
     "reviews": {
       "STAT 130": [
@@ -125086,6 +125104,26 @@
           "id": "257592ad-ae4f-4123-935c-93e917ec29c9",
           "professor": "20163407-f9cf-4d2c-805c-cf3772366f97",
           "postDate": "2026-12-17T18:38:42.299Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 2,
+          "rating": "High availability in class/office hours, but is not helpful. \n\nClass consists of 1hr useless lecture (shows us how to get outputs in JMP software) and 30mins group lab (ends up being divide and conquer). \n\nLectures are impossible to follow (feels super slow and fast at the same time), and since it is all JMP you will not learn anything about actual stats.\n\nTests, labs are graded fairly, homework grader was picky and sometimes misses things. Labs and homework use JMP software. Exams are free response on JMP outputs. \n\nThe other review mentioning his personality and weird data set names are true as well.",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Uploads Slides",
+            "High In-Person Availability",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "5d427356411f4a40",
+          "id": "9ea5bc32-7712-4282-bcec-c91a209271e4",
+          "professor": "20163407-f9cf-4d2c-805c-cf3772366f97",
+          "postDate": "2026-12-20T06:42:59.619Z"
         }
       ]
     }
@@ -645061,22 +645099,24 @@
     "department": "CM",
     "firstName": "Terry",
     "lastName": "Roy",
-    "numEvals": 6,
-    "overallRating": 1.33,
-    "materialClear": 1.33,
-    "studentDifficulties": 1.33,
+    "numEvals": 7,
+    "overallRating": 1.57,
+    "materialClear": 1.57,
+    "studentDifficulties": 1.71,
     "courses": [
       "CM 310",
-      "CM 422"
+      "CM 422",
+      "CM 3310"
     ],
     "tags": {
       "High In-Person Availability": 1,
       "Class Handouts": 1,
       "Uploads Slides": 1,
-      "Inflexible Attendance Policy": 4,
+      "Inflexible Attendance Policy": 5,
       "No Breaks During Lecture": 1,
       "Supplemental Study Material": 1,
-      "Flexible Grading Policy": 1
+      "Flexible Grading Policy": 1,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "CM 310": [
@@ -645178,6 +645218,25 @@
           "id": "d8cadbd6-432c-4ff4-bfef-1a7e807e58d2",
           "professor": "aaac5d2a-6bd7-4601-81c9-034b246a1b4f",
           "postDate": "Tue Apr 28 2026 15:39:34 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "CM 3310": [
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Elective",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Chill guy clearly has experience and is a huge fan of estimating. He really takes advantage of every second he can squeeze his words into lecture time, and the class very rarely got to leave a few minutes early. Attendance is mandatory and makes up a part of your grade. The in-class activities were adequately challenging and graded for participation; it was nice having something to learn off of without the fear of losing points. Homework assignments were also straightforward. The exams were mostly off the slides and textbook, so I was still able to get decent scores despite giving up on paying attention to lecture halfway through the semester. CM3310 is an alright class.  - AUM",
+          "tags": [
+            "Inflexible Attendance Policy",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "49c0c9385155006b",
+          "id": "cc70010a-e6dd-453c-98b8-ae79983232ea",
+          "professor": "aaac5d2a-6bd7-4601-81c9-034b246a1b4f",
+          "postDate": "2026-12-20T07:09:15.345Z"
         }
       ]
     }
@@ -669933,10 +669992,10 @@
     "department": "ES",
     "firstName": "Lydia",
     "lastName": "Heberling",
-    "numEvals": 41,
-    "overallRating": 3.36,
-    "materialClear": 3.6,
-    "studentDifficulties": 3.48,
+    "numEvals": 42,
+    "overallRating": 3.38,
+    "materialClear": 3.59,
+    "studentDifficulties": 3.47,
     "courses": [
       "ES 253",
       "NR 360",
@@ -670572,6 +670631,19 @@
           "id": "59e7d4f5-3f61-4411-8980-d695d22b8f7f",
           "professor": "b2ddbf90-7477-4433-8df0-b4fc56053140",
           "postDate": "2026-12-18T23:16:25.098Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Dr. Heberling is a reasonable professor and is kind enough to offer extra credit opportunities, which is how I was able to bump my grade from a B to an A at the end of the semester. She also allows a notes page for use during the two midterms, which was really helpful. The class was interesting and I'm glad I took it. I would recommend this class with Dr. Heberling to meet the GE requirement.",
+          "anonymousIdentifier": "b31a6fe8b62f39c9",
+          "id": "453a66ce-087e-4829-9869-c698e38ab5dd",
+          "professor": "b2ddbf90-7477-4433-8df0-b4fc56053140",
+          "postDate": "2026-12-20T05:35:00.937Z"
         }
       ]
     }
@@ -703602,14 +703674,15 @@
     "department": "BUS",
     "firstName": "David",
     "lastName": "Wu",
-    "numEvals": 30,
-    "overallRating": 3.1,
+    "numEvals": 31,
+    "overallRating": 3.13,
     "materialClear": 3.11,
-    "studentDifficulties": 3.5,
+    "studentDifficulties": 3.52,
     "courses": [
       "BUS 207",
       "BUS 404",
-      "BUS 2207"
+      "BUS 2207",
+      "BUS 4404"
     ],
     "tags": {
       "Zoom Office Hours": 6,
@@ -704120,6 +704193,21 @@
           "id": "156f5fe5-5c2f-4eb8-bb93-2969967aa836",
           "professor": "bd5c2f7b-5fa6-44b6-a8e3-14c8ec449c59",
           "postDate": "2026-12-18T01:23:11.465Z"
+        }
+      ],
+      "BUS 4404": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I\u2019ve had Professor Wu for both 207 and now 4404. He has a very different teaching style that doesn\u2019t necessarily make you an expert on the material but does prepare you for what you might be doing in a future career in business law. His exams have almost nothing to do with the lectures but he curves them heavily and the final was done with a group and cheat sheets so it\u2019s pretty much impossible to do bad. The other main grades are in class simulations twice a semester that are much more casual than they might seem, and they are a great look into what real world negotiations might be like. I highly recommend this course, and it is very different from his Bus Law course, so don\u2019t let that class scare you off from this one",
+          "anonymousIdentifier": "06197fb739833988",
+          "id": "8cb975a2-89db-471c-b108-4bc760ef5e97",
+          "professor": "bd5c2f7b-5fa6-44b6-a8e3-14c8ec449c59",
+          "postDate": "2026-12-20T06:52:51.875Z"
         }
       ]
     }
@@ -764074,15 +764162,16 @@
     "department": "CM",
     "firstName": "Thomas",
     "lastName": "Kommer",
-    "numEvals": 5,
-    "overallRating": 4,
-    "materialClear": 4,
+    "numEvals": 6,
+    "overallRating": 3.83,
+    "materialClear": 3.83,
     "studentDifficulties": 4,
     "courses": [
       "CM 102",
       "CM 334",
       "CM 113",
-      "CM 1413"
+      "CM 1413",
+      "CM 3334"
     ],
     "tags": {
       "Fast Response Time": 3,
@@ -764177,6 +764266,22 @@
           "id": "ebf3e554-0eac-4bb6-915b-fa86131762f7",
           "professor": "cea267da-8467-4a72-a6a3-cdf6a899fe81",
           "postDate": "Thu Oct 15 2026 03:11:03 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "CM 3334": [
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Elective",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Tom is a literal Juris Doctor. He is qualified to teach this class! He sometimes would tell us stories about cases he worked on, and it was cool to see how they related back to the learned material. Greg Starzyk is technically the OG when it comes to the course material, and Tom will recommend you rent his course bundle. It is an investment, but Starzyk's videos and textbook make sense. I treated Tom's lectures as supplementary material, and it was nice to be able to come into class already knowing the material he was going to lecture on. One thing I did wish we did was focus in on the weekly case study assignments we did. They felt like a box to check off, and I think I would have taken more interest if we had discussed them more during lecture. - AUM",
+          "tags": [],
+          "anonymousIdentifier": "49c0c9385155006b",
+          "id": "da78f9b4-7ce2-4b3a-b9b8-e0d77402901e",
+          "professor": "cea267da-8467-4a72-a6a3-cdf6a899fe81",
+          "postDate": "2026-12-20T07:32:45.656Z"
         }
       ]
     }
@@ -845706,10 +845811,10 @@
     "department": "CE",
     "firstName": "Hani",
     "lastName": "Alzraiee",
-    "numEvals": 7,
-    "overallRating": 3.43,
-    "materialClear": 3.43,
-    "studentDifficulties": 2.86,
+    "numEvals": 8,
+    "overallRating": 3.5,
+    "materialClear": 3.38,
+    "studentDifficulties": 3,
     "courses": [
       "CE 371",
       "CE 3371",
@@ -845718,10 +845823,10 @@
       "CE 3375"
     ],
     "tags": {
-      "Recorded Lectures": 3,
+      "Recorded Lectures": 4,
       "Inflexible Grading Policy": 1,
-      "Fast Response Time": 3,
-      "Uploads Slides": 6,
+      "Fast Response Time": 4,
+      "Uploads Slides": 7,
       "Supplemental Study Material": 4,
       "Flexible Attendance Policy": 4,
       "Hybrid Option": 1,
@@ -845808,6 +845913,24 @@
           "id": "0fb82385-7342-4198-acbc-c79b641edb17",
           "professor": "e680acfe-77af-487b-a432-e8f2930bf637",
           "postDate": "2026-10-29T19:38:36.253Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Elective",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "From the last time I had Hani (for CE371), he's learned to adapt the way he runs his courses based on the feedback from his past classes. He still has to work on not giving us too much to work on lol. When he sent out a feedback form about halfway through this course, I said that the first homework assignment he gave us (developing a report) was very time-consuming and suggested he cut it down to answering questions instead. From this, subsequent homework on case studies followed this format which was a lot better; I'm glad he took the feedback into account. He is pretty understanding if you have difficulties and is okay with granting extensions as long as you clearly communicate with him about it. Exams were a bit lengthy but doable if you carefully review his slideshows. Lectures were good - he made learning about both the software and conceptual sides to BIM/VDC very interesting. We learned a lot with Revit, Navisworks, Assemble, Forma, and Faro SCENE. - AUM",
+          "tags": [
+            "Recorded Lectures",
+            "Fast Response Time",
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "49c0c9385155006b",
+          "id": "8e808dc9-1b7b-4990-8a92-4078358131ad",
+          "professor": "e680acfe-77af-487b-a432-e8f2930bf637",
+          "postDate": "2026-12-20T07:51:14.961Z"
         }
       ],
       "CE 5575": [
