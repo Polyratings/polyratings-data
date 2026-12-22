@@ -722,18 +722,21 @@
     "department": "ME",
     "firstName": "Carlos",
     "lastName": "Soto",
-    "numEvals": 3,
-    "overallRating": 2.33,
-    "materialClear": 2.33,
-    "studentDifficulties": 2.67,
+    "numEvals": 4,
+    "overallRating": 2,
+    "materialClear": 2.25,
+    "studentDifficulties": 2.5,
     "courses": [
       "ME 228",
-      "ME 129"
+      "ME 129",
+      "ME 1148"
     ],
     "tags": {
       "Inflexible Deadline Policy": 1,
       "Uploads Slides": 1,
-      "No Breaks During Lecture": 1
+      "No Breaks During Lecture": 1,
+      "Inflexible Attendance Policy": 1,
+      "Inflexible Grading Policy": 1
     }
   },
   {
@@ -2334,20 +2337,21 @@
     "department": "MATH",
     "firstName": "Kyle",
     "lastName": "Dahlin",
-    "numEvals": 3,
-    "overallRating": 2.67,
-    "materialClear": 3.33,
-    "studentDifficulties": 2.67,
+    "numEvals": 4,
+    "overallRating": 2.5,
+    "materialClear": 2.75,
+    "studentDifficulties": 2.25,
     "courses": [
       "MATH 2341"
     ],
     "tags": {
-      "Flexible Attendance Policy": 3,
+      "Flexible Attendance Policy": 4,
       "Class Handouts": 3,
-      "Inflexible Deadline Policy": 2,
+      "Inflexible Deadline Policy": 3,
       "Flexible Deadline Policy": 1,
       "Flexible Grading Policy": 1,
-      "Inflexible Grading Policy": 1
+      "Inflexible Grading Policy": 2,
+      "No Breaks During Lecture": 1
     }
   },
   {
@@ -2625,10 +2629,10 @@
     "department": "BIO",
     "firstName": "Nathaniel",
     "lastName": "Martinez",
-    "numEvals": 21,
-    "overallRating": 3.5,
-    "materialClear": 3.27,
-    "studentDifficulties": 3.64,
+    "numEvals": 22,
+    "overallRating": 3.52,
+    "materialClear": 3.3,
+    "studentDifficulties": 3.66,
     "courses": [
       "BIO 221",
       "MCRO 221",
@@ -2641,14 +2645,15 @@
       "MCRO 2221"
     ],
     "tags": {
-      "Uploads Slides": 7,
+      "Uploads Slides": 8,
       "Flexible Grading Policy": 1,
       "No Breaks During Lecture": 2,
-      "High In-Person Availability": 4,
-      "Fast Response Time": 2,
+      "High In-Person Availability": 5,
+      "Fast Response Time": 3,
       "Recorded Lectures": 4,
-      "Flexible Attendance Policy": 2,
-      "Inflexible Deadline Policy": 1
+      "Flexible Attendance Policy": 3,
+      "Inflexible Deadline Policy": 1,
+      "Supplemental Study Material": 1
     }
   },
   {
@@ -4238,10 +4243,10 @@
     "department": "STAT",
     "firstName": "Felicia",
     "lastName": "Korengel",
-    "numEvals": 40,
-    "overallRating": 2.66,
-    "materialClear": 2.61,
-    "studentDifficulties": 2.68,
+    "numEvals": 41,
+    "overallRating": 2.69,
+    "materialClear": 2.64,
+    "studentDifficulties": 2.69,
     "courses": [
       "STAT 217",
       "STAT 218",
@@ -4251,15 +4256,15 @@
     "tags": {
       "High In-Person Availability": 9,
       "Honor DRC Accommodations": 5,
-      "Uploads Slides": 24,
+      "Uploads Slides": 25,
       "Recorded Lectures": 2,
       "Fast Response Time": 3,
-      "Flexible Attendance Policy": 10,
+      "Flexible Attendance Policy": 11,
       "Zoom Office Hours": 8,
-      "Class Handouts": 8,
+      "Class Handouts": 9,
       "No Breaks During Lecture": 3,
-      "Flexible Grading Policy": 2,
-      "Flexible Deadline Policy": 5,
+      "Flexible Grading Policy": 3,
+      "Flexible Deadline Policy": 6,
       "Supplemental Study Material": 2,
       "Inflexible Attendance Policy": 3,
       "Inflexible Deadline Policy": 2,
@@ -4336,10 +4341,10 @@
     "department": "MATH",
     "firstName": "Kathryn",
     "lastName": "Voltmer",
-    "numEvals": 75,
-    "overallRating": 1.37,
-    "materialClear": 1.9,
-    "studentDifficulties": 2.41,
+    "numEvals": 76,
+    "overallRating": 1.35,
+    "materialClear": 1.88,
+    "studentDifficulties": 2.38,
     "courses": [
       "MATH 141",
       "MATH 119",
@@ -4351,7 +4356,7 @@
     ],
     "tags": {
       "Flexible Attendance Policy": 19,
-      "Class Handouts": 31,
+      "Class Handouts": 32,
       "Inflexible Grading Policy": 21,
       "Zoom Office Hours": 6,
       "Supplemental Study Material": 11,
@@ -4359,7 +4364,7 @@
       "Flexible Grading Policy": 1,
       "Honor DRC Accommodations": 2,
       "Inflexible Deadline Policy": 16,
-      "No Breaks During Lecture": 7,
+      "No Breaks During Lecture": 8,
       "High In-Person Availability": 5,
       "Inflexible Attendance Policy": 2,
       "Uploads Slides": 1
@@ -6169,14 +6174,20 @@
     "department": "ARCE",
     "firstName": "Dan",
     "lastName": "Carney",
-    "numEvals": 1,
+    "numEvals": 2,
     "overallRating": 4,
     "materialClear": 4,
-    "studentDifficulties": 4,
+    "studentDifficulties": 3.5,
     "courses": [
-      "ARCE 211"
+      "ARCE 211",
+      "ARCE 1101"
     ],
-    "tags": {}
+    "tags": {
+      "Uploads Slides": 1,
+      "Inflexible Attendance Policy": 1,
+      "Inflexible Deadline Policy": 1,
+      "Inflexible Grading Policy": 1
+    }
   },
   {
     "id": "1a71c4de-f9ad-40c0-a2aa-78433e23580d",
@@ -8585,10 +8596,10 @@
     "department": "MATH",
     "firstName": "Lukas",
     "lastName": "Dakhlia",
-    "numEvals": 25,
+    "numEvals": 26,
     "overallRating": 4,
     "materialClear": 3.96,
-    "studentDifficulties": 3.87,
+    "studentDifficulties": 3.84,
     "courses": [
       "MATH 118",
       "MATH 161",
@@ -8601,14 +8612,14 @@
     ],
     "tags": {
       "High In-Person Availability": 8,
-      "Fast Response Time": 9,
-      "Flexible Attendance Policy": 9,
+      "Fast Response Time": 10,
+      "Flexible Attendance Policy": 10,
       "Flexible Deadline Policy": 1,
-      "Flexible Grading Policy": 3,
+      "Flexible Grading Policy": 4,
       "Honor DRC Accommodations": 2,
       "Class Handouts": 1,
       "Supplemental Study Material": 1,
-      "Inflexible Deadline Policy": 1,
+      "Inflexible Deadline Policy": 2,
       "Inflexible Grading Policy": 1
     }
   },
@@ -9154,10 +9165,10 @@
     "department": "BIO",
     "firstName": "Skylar",
     "lastName": "Stevenson",
-    "numEvals": 2,
-    "overallRating": 1.5,
-    "materialClear": 0.5,
-    "studentDifficulties": 1.5,
+    "numEvals": 3,
+    "overallRating": 2.33,
+    "materialClear": 1,
+    "studentDifficulties": 2,
     "courses": [
       "BIO 1151"
     ],
@@ -9468,10 +9479,10 @@
     "department": "MATE",
     "firstName": "David",
     "lastName": "Niebuhr",
-    "numEvals": 105,
-    "overallRating": 2.34,
-    "materialClear": 2.25,
-    "studentDifficulties": 2.31,
+    "numEvals": 106,
+    "overallRating": 2.36,
+    "materialClear": 2.26,
+    "studentDifficulties": 2.32,
     "courses": [
       "CHEM 110",
       "CHEM 111",
@@ -9492,10 +9503,10 @@
       "ENGR 2211"
     ],
     "tags": {
-      "Flexible Attendance Policy": 7,
+      "Flexible Attendance Policy": 8,
       "Uploads Slides": 10,
       "Class Handouts": 7,
-      "Inflexible Deadline Policy": 8,
+      "Inflexible Deadline Policy": 9,
       "Recorded Lectures": 8,
       "Flexible Grading Policy": 2,
       "Inflexible Grading Policy": 5,
@@ -10286,7 +10297,7 @@
     "department": "PHIL",
     "firstName": "Alex",
     "lastName": "Lebrun",
-    "numEvals": 27,
+    "numEvals": 28,
     "overallRating": 4,
     "materialClear": 4,
     "studentDifficulties": 4,
@@ -10295,7 +10306,8 @@
       "PHIL 231",
       "PHIL 323",
       "PHIL 321",
-      "PHIL 1126"
+      "PHIL 1126",
+      "PHIL 3323"
     ],
     "tags": {
       "Recorded Lectures": 4,
@@ -10306,12 +10318,13 @@
       "Flexible Attendance Policy": 5,
       "Supplemental Study Material": 2,
       "Pop Quizzes": 2,
-      "Flexible Grading Policy": 5,
+      "Flexible Grading Policy": 6,
       "Inflexible Grading Policy": 2,
       "Honor DRC Accommodations": 1,
-      "Inflexible Attendance Policy": 0,
+      "Inflexible Attendance Policy": 1,
       "High In-Person Availability": 2,
-      "Hybrid Option": 1
+      "Hybrid Option": 1,
+      "Inflexible Deadline Policy": 1
     }
   },
   {
@@ -11545,21 +11558,22 @@
     "department": "MATH",
     "firstName": "Jake",
     "lastName": "Varga",
-    "numEvals": 2,
-    "overallRating": 3.5,
-    "materialClear": 3.5,
-    "studentDifficulties": 2.5,
+    "numEvals": 3,
+    "overallRating": 3.33,
+    "materialClear": 3.67,
+    "studentDifficulties": 2.67,
     "courses": [
       "MATH 1004"
     ],
     "tags": {
-      "Flexible Attendance Policy": 2,
-      "Flexible Deadline Policy": 1,
+      "Flexible Attendance Policy": 3,
+      "Flexible Deadline Policy": 2,
       "Inflexible Grading Policy": 1,
       "High In-Person Availability": 1,
-      "Class Handouts": 1,
-      "Supplemental Study Material": 1,
-      "Fast Response Time": 1
+      "Class Handouts": 2,
+      "Supplemental Study Material": 2,
+      "Fast Response Time": 1,
+      "Flexible Grading Policy": 1
     }
   },
   {
@@ -12901,10 +12915,10 @@
     "department": "ARCE",
     "firstName": "Edmond",
     "lastName": "Saliklis",
-    "numEvals": 36,
-    "overallRating": 2.64,
-    "materialClear": 2.53,
-    "studentDifficulties": 2.47,
+    "numEvals": 37,
+    "overallRating": 2.68,
+    "materialClear": 2.57,
+    "studentDifficulties": 2.51,
     "courses": [
       "ARCH 131",
       "ARCE 133",
@@ -12924,11 +12938,11 @@
     ],
     "tags": {
       "Fast Response Time": 4,
-      "Flexible Deadline Policy": 3,
+      "Flexible Deadline Policy": 4,
       "Flexible Attendance Policy": 2,
       "Class Handouts": 1,
-      "Uploads Slides": 5,
-      "Inflexible Attendance Policy": 1,
+      "Uploads Slides": 6,
+      "Inflexible Attendance Policy": 2,
       "Flexible Grading Policy": 3,
       "High In-Person Availability": 1,
       "No Breaks During Lecture": 1
@@ -16735,25 +16749,28 @@
     "department": "ENGL",
     "firstName": "Rebekah",
     "lastName": "Maples",
-    "numEvals": 33,
-    "overallRating": 3.79,
+    "numEvals": 34,
+    "overallRating": 3.8,
     "materialClear": 3.88,
     "studentDifficulties": 3.87,
     "courses": [
       "ENGL 134",
       "ENGL 145",
       "ENGL 147",
-      "ENGL 310"
+      "ENGL 310",
+      "ENGL 1148"
     ],
     "tags": {
       "Fast Response Time": 5,
       "Honor DRC Accommodations": 2,
-      "Recorded Lectures": 2,
+      "Recorded Lectures": 3,
       "Flexible Grading Policy": 4,
       "Zoom Office Hours": 1,
       "Flexible Deadline Policy": 1,
       "Hybrid Option": 1,
-      "Inflexible Deadline Policy": 1
+      "Inflexible Deadline Policy": 1,
+      "Uploads Slides": 1,
+      "Inflexible Grading Policy": 1
     }
   },
   {
@@ -19019,10 +19036,10 @@
     "department": "BIO",
     "firstName": "Weston",
     "lastName": "Gonor",
-    "numEvals": 22,
-    "overallRating": 3.88,
-    "materialClear": 3.73,
-    "studentDifficulties": 3.88,
+    "numEvals": 23,
+    "overallRating": 3.89,
+    "materialClear": 3.74,
+    "studentDifficulties": 3.84,
     "courses": [
       "BIO 161",
       "BIO 111",
@@ -19032,11 +19049,11 @@
       "High In-Person Availability": 3,
       "Fast Response Time": 7,
       "Class Handouts": 4,
-      "Recorded Lectures": 12,
-      "Uploads Slides": 10,
+      "Recorded Lectures": 13,
+      "Uploads Slides": 11,
       "Honor DRC Accommodations": 2,
-      "Flexible Attendance Policy": 7,
-      "Flexible Deadline Policy": 3,
+      "Flexible Attendance Policy": 8,
+      "Flexible Deadline Policy": 4,
       "Supplemental Study Material": 3,
       "Hybrid Option": 1,
       "No Breaks During Lecture": 1
@@ -21333,7 +21350,7 @@
     "department": "STAT",
     "firstName": "Matt",
     "lastName": "Carlton",
-    "numEvals": 120,
+    "numEvals": 121,
     "overallRating": 3.68,
     "materialClear": 3.74,
     "studentDifficulties": 3.64,
@@ -21356,16 +21373,19 @@
       "STAT 427",
       "STAT 305",
       "STAT 302",
-      "STAT 4594"
+      "STAT 4594",
+      "STAT 4610"
     ],
     "tags": {
       "Fast Response Time": 3,
-      "Inflexible Deadline Policy": 1,
+      "Inflexible Deadline Policy": 2,
       "Inflexible Grading Policy": 2,
       "High In-Person Availability": 2,
       "Class Handouts": 2,
       "Supplemental Study Material": 1,
-      "Zoom Office Hours": 1
+      "Zoom Office Hours": 1,
+      "Flexible Attendance Policy": 1,
+      "Flexible Grading Policy": 1
     }
   },
   {
@@ -22304,10 +22324,10 @@
     "department": "ECON",
     "firstName": "Steve",
     "lastName": "Hamilton",
-    "numEvals": 22,
-    "overallRating": 1.77,
-    "materialClear": 1.71,
-    "studentDifficulties": 1.94,
+    "numEvals": 23,
+    "overallRating": 1.74,
+    "materialClear": 1.68,
+    "studentDifficulties": 2.03,
     "courses": [
       "ECON 201",
       "ECON 311",
@@ -22319,13 +22339,13 @@
     "tags": {
       "Fast Response Time": 2,
       "Does Not Use Canvas": 3,
-      "Flexible Attendance Policy": 5,
-      "Inflexible Deadline Policy": 3,
+      "Flexible Attendance Policy": 6,
+      "Inflexible Deadline Policy": 4,
       "Supplemental Study Material": 2,
       "Flexible Deadline Policy": 1,
       "Uploads Slides": 1,
-      "Inflexible Grading Policy": 2,
-      "No Breaks During Lecture": 2
+      "Inflexible Grading Policy": 3,
+      "No Breaks During Lecture": 3
     }
   },
   {
@@ -24297,10 +24317,10 @@
     "department": "BIO",
     "firstName": "Alexandra",
     "lastName": "Neitz",
-    "numEvals": 4,
-    "overallRating": 3.25,
-    "materialClear": 3,
-    "studentDifficulties": 3,
+    "numEvals": 5,
+    "overallRating": 2.8,
+    "materialClear": 2.6,
+    "studentDifficulties": 2.6,
     "courses": [
       "BIO 3351"
     ],
@@ -26037,28 +26057,31 @@
     "department": "STAT",
     "firstName": "James",
     "lastName": "Oksanish",
-    "numEvals": 34,
-    "overallRating": 2.96,
-    "materialClear": 3.27,
-    "studentDifficulties": 3.3,
+    "numEvals": 35,
+    "overallRating": 2.99,
+    "materialClear": 3.26,
+    "studentDifficulties": 3.32,
     "courses": [
       "STAT 312",
       "STAT 251",
       "STAT 252",
-      "STAT 1220"
+      "STAT 1220",
+      "STAT 3210"
     ],
     "tags": {
       "Zoom Office Hours": 5,
       "Fast Response Time": 9,
-      "Supplemental Study Material": 10,
+      "Supplemental Study Material": 11,
       "High In-Person Availability": 2,
       "Inflexible Grading Policy": 2,
-      "Uploads Slides": 6,
-      "Inflexible Attendance Policy": 2,
+      "Uploads Slides": 7,
+      "Inflexible Attendance Policy": 3,
       "Flexible Deadline Policy": 1,
       "Honor DRC Accommodations": 3,
       "Flexible Attendance Policy": 3,
-      "Inflexible Deadline Policy": 1
+      "Inflexible Deadline Policy": 1,
+      "Class Handouts": 1,
+      "No Breaks During Lecture": 1
     }
   },
   {
@@ -26670,21 +26693,25 @@
     "department": "CSC",
     "firstName": "Andrew",
     "lastName": "Migler",
-    "numEvals": 13,
-    "overallRating": 3.77,
-    "materialClear": 3.3,
-    "studentDifficulties": 3.38,
+    "numEvals": 14,
+    "overallRating": 3.79,
+    "materialClear": 3.28,
+    "studentDifficulties": 3.42,
     "courses": [
       "CSC 365",
       "CSC 357",
-      "CSC 369"
+      "CSC 369",
+      "CSC 3665"
     ],
     "tags": {
       "Zoom Office Hours": 4,
       "High In-Person Availability": 1,
-      "Uploads Slides": 4,
+      "Uploads Slides": 5,
       "Recorded Lectures": 2,
-      "Fast Response Time": 1
+      "Fast Response Time": 2,
+      "Flexible Attendance Policy": 1,
+      "Flexible Deadline Policy": 1,
+      "Flexible Grading Policy": 1
     }
   },
   {
@@ -27031,10 +27058,10 @@
     "department": "CHEM",
     "firstName": "Javin",
     "lastName": "Oza",
-    "numEvals": 15,
-    "overallRating": 1.8,
-    "materialClear": 1.8,
-    "studentDifficulties": 2.67,
+    "numEvals": 16,
+    "overallRating": 1.69,
+    "materialClear": 1.69,
+    "studentDifficulties": 2.5,
     "courses": [
       "CHEM 124",
       "CHEM 127",
@@ -27043,19 +27070,20 @@
     ],
     "tags": {
       "Fast Response Time": 4,
-      "Flexible Attendance Policy": 3,
+      "Flexible Attendance Policy": 4,
       "Supplemental Study Material": 3,
       "Inflexible Attendance Policy": 2,
-      "Pop Quizzes": 2,
+      "Pop Quizzes": 3,
       "Inflexible Grading Policy": 6,
       "Inflexible Deadline Policy": 2,
-      "No Breaks During Lecture": 4,
+      "No Breaks During Lecture": 5,
       "Zoom Office Hours": 1,
       "High In-Person Availability": 2,
-      "Flexible Deadline Policy": 5,
+      "Flexible Deadline Policy": 6,
       "Class Handouts": 7,
       "Does Not Use Canvas": 1,
-      "Recorded Lectures": 1
+      "Recorded Lectures": 1,
+      "Flexible Grading Policy": 1
     }
   },
   {
@@ -29587,10 +29615,10 @@
     "department": "CE",
     "firstName": "Jiun-Yao",
     "lastName": "Cheng",
-    "numEvals": 2,
-    "overallRating": 2,
+    "numEvals": 3,
+    "overallRating": 1.33,
     "materialClear": 2,
-    "studentDifficulties": 2,
+    "studentDifficulties": 1.33,
     "courses": [
       "CE 3375"
     ],
@@ -29598,9 +29626,10 @@
       "Fast Response Time": 1,
       "Class Handouts": 1,
       "Inflexible Attendance Policy": 1,
-      "Inflexible Deadline Policy": 1,
-      "Inflexible Grading Policy": 1,
-      "No Breaks During Lecture": 1
+      "Inflexible Deadline Policy": 2,
+      "Inflexible Grading Policy": 2,
+      "No Breaks During Lecture": 2,
+      "Flexible Attendance Policy": 1
     }
   },
   {
@@ -30993,17 +31022,20 @@
     "department": "ME",
     "firstName": "Arturo",
     "lastName": "Cajal",
-    "numEvals": 4,
-    "overallRating": 3.75,
-    "materialClear": 3.5,
-    "studentDifficulties": 4,
+    "numEvals": 6,
+    "overallRating": 3.33,
+    "materialClear": 3.17,
+    "studentDifficulties": 3.5,
     "courses": [
       "ME 347",
-      "ME 236"
+      "ME 236",
+      "ME 3302"
     ],
     "tags": {
-      "Fast Response Time": 1,
-      "Flexible Grading Policy": 1
+      "Fast Response Time": 2,
+      "Flexible Grading Policy": 1,
+      "High In-Person Availability": 1,
+      "Flexible Attendance Policy": 1
     }
   },
   {
@@ -34696,10 +34728,10 @@
     "department": "CHEM",
     "firstName": "Michael",
     "lastName": "Heying",
-    "numEvals": 72,
+    "numEvals": 73,
     "overallRating": 2.19,
-    "materialClear": 2.48,
-    "studentDifficulties": 2.22,
+    "materialClear": 2.47,
+    "studentDifficulties": 2.23,
     "courses": [
       "CHEM 124",
       "CHEM 125",
@@ -34708,19 +34740,22 @@
       "CHEM 129",
       "CHEM 352",
       "FSN 444",
-      "CHEM 126"
+      "CHEM 126",
+      "CHEM 1120"
     ],
     "tags": {
       "Fast Response Time": 3,
-      "Inflexible Grading Policy": 9,
+      "Inflexible Grading Policy": 10,
       "Supplemental Study Material": 4,
       "Does Not Use Canvas": 6,
       "High In-Person Availability": 6,
-      "Inflexible Deadline Policy": 4,
+      "Inflexible Deadline Policy": 5,
       "Class Handouts": 3,
       "No Breaks During Lecture": 7,
-      "Uploads Slides": 2,
-      "Flexible Attendance Policy": 1
+      "Uploads Slides": 3,
+      "Flexible Attendance Policy": 1,
+      "Honor DRC Accommodations": 1,
+      "Inflexible Attendance Policy": 1
     }
   },
   {
@@ -36864,10 +36899,10 @@
     "department": "CSC",
     "firstName": "Vanessa",
     "lastName": "Rivera",
-    "numEvals": 35,
-    "overallRating": 3.57,
-    "materialClear": 3.44,
-    "studentDifficulties": 3.72,
+    "numEvals": 37,
+    "overallRating": 3.56,
+    "materialClear": 3.45,
+    "studentDifficulties": 3.74,
     "courses": [
       "CSC 101",
       "CSC 203",
@@ -36878,14 +36913,14 @@
     "tags": {
       "Class Handouts": 3,
       "Supplemental Study Material": 9,
-      "Flexible Grading Policy": 5,
-      "Flexible Deadline Policy": 11,
+      "Flexible Grading Policy": 6,
+      "Flexible Deadline Policy": 12,
       "High In-Person Availability": 7,
       "Fast Response Time": 4,
       "Inflexible Attendance Policy": 4,
-      "Uploads Slides": 19,
-      "Zoom Office Hours": 3,
-      "Flexible Attendance Policy": 4,
+      "Uploads Slides": 20,
+      "Zoom Office Hours": 4,
+      "Flexible Attendance Policy": 5,
       "Honor DRC Accommodations": 1,
       "No Breaks During Lecture": 1,
       "Inflexible Deadline Policy": 1,
@@ -39918,10 +39953,10 @@
     "department": "ME",
     "firstName": "Ashley",
     "lastName": "Leitzell",
-    "numEvals": 88,
-    "overallRating": 2.8,
-    "materialClear": 2.82,
-    "studentDifficulties": 2.71,
+    "numEvals": 90,
+    "overallRating": 2.75,
+    "materialClear": 2.76,
+    "studentDifficulties": 2.66,
     "courses": [
       "ME 129",
       "ME 130",
@@ -39936,11 +39971,11 @@
     ],
     "tags": {
       "High In-Person Availability": 8,
-      "Class Handouts": 4,
+      "Class Handouts": 5,
       "Fast Response Time": 3,
-      "Uploads Slides": 18,
+      "Uploads Slides": 19,
       "Supplemental Study Material": 9,
-      "No Breaks During Lecture": 4,
+      "No Breaks During Lecture": 5,
       "Recorded Lectures": 4,
       "Zoom Office Hours": 2,
       "Pop Quizzes": 1,
@@ -39948,8 +39983,9 @@
       "Honor DRC Accommodations": 1,
       "Inflexible Deadline Policy": 6,
       "Flexible Attendance Policy": 3,
-      "Inflexible Grading Policy": 4,
-      "Inflexible Attendance Policy": 2
+      "Inflexible Grading Policy": 6,
+      "Inflexible Attendance Policy": 4,
+      "Flexible Deadline Policy": 1
     }
   },
   {
@@ -41899,7 +41935,7 @@
     "department": "CHEM",
     "firstName": "Jay",
     "lastName": "Erker",
-    "numEvals": 134,
+    "numEvals": 135,
     "overallRating": 1.64,
     "materialClear": 1.52,
     "studentDifficulties": 1.73,
@@ -41913,12 +41949,12 @@
       "CHEM 1120"
     ],
     "tags": {
-      "Flexible Deadline Policy": 2,
+      "Flexible Deadline Policy": 3,
       "Uploads Slides": 13,
       "Flexible Grading Policy": 6,
       "No Breaks During Lecture": 12,
       "Class Handouts": 3,
-      "Does Not Use Canvas": 13,
+      "Does Not Use Canvas": 14,
       "Honor DRC Accommodations": 4,
       "Fast Response Time": 1,
       "Supplemental Study Material": 7,
@@ -41926,7 +41962,8 @@
       "Inflexible Deadline Policy": 3,
       "High In-Person Availability": 7,
       "Inflexible Grading Policy": 4,
-      "Flexible Attendance Policy": 3
+      "Flexible Attendance Policy": 3,
+      "Zoom Office Hours": 1
     }
   },
   {
@@ -43325,8 +43362,8 @@
     "department": "MATH",
     "firstName": "Lawrence",
     "lastName": "Sze",
-    "numEvals": 183,
-    "overallRating": 2.49,
+    "numEvals": 184,
+    "overallRating": 2.48,
     "materialClear": 2.31,
     "studentDifficulties": 2.61,
     "courses": [
@@ -43348,13 +43385,14 @@
     ],
     "tags": {
       "High In-Person Availability": 6,
-      "Flexible Attendance Policy": 8,
+      "Flexible Attendance Policy": 9,
       "No Breaks During Lecture": 4,
       "Flexible Deadline Policy": 2,
       "Pop Quizzes": 4,
-      "Flexible Grading Policy": 5,
-      "Supplemental Study Material": 4,
-      "Zoom Office Hours": 1
+      "Flexible Grading Policy": 6,
+      "Supplemental Study Material": 5,
+      "Zoom Office Hours": 1,
+      "Inflexible Deadline Policy": 1
     }
   },
   {
@@ -48806,10 +48844,10 @@
     "department": "BIO",
     "firstName": "Charles",
     "lastName": "Knight",
-    "numEvals": 148,
-    "overallRating": 1.45,
-    "materialClear": 1.45,
-    "studentDifficulties": 1.52,
+    "numEvals": 149,
+    "overallRating": 1.44,
+    "materialClear": 1.44,
+    "studentDifficulties": 1.51,
     "courses": [
       "BIO 101",
       "BIO 111",
@@ -52765,10 +52803,10 @@
     "department": "COMS",
     "firstName": "Maria",
     "lastName": "Subert",
-    "numEvals": 54,
-    "overallRating": 2.59,
-    "materialClear": 2.25,
-    "studentDifficulties": 2.81,
+    "numEvals": 55,
+    "overallRating": 2.62,
+    "materialClear": 2.26,
+    "studentDifficulties": 2.83,
     "courses": [
       "COMS 100",
       "COMS 316",
@@ -52781,17 +52819,18 @@
     "tags": {
       "Inflexible Attendance Policy": 15,
       "Flexible Deadline Policy": 6,
-      "Uploads Slides": 3,
+      "Uploads Slides": 4,
       "No Breaks During Lecture": 1,
       "Flexible Grading Policy": 8,
-      "Fast Response Time": 13,
-      "Honor DRC Accommodations": 3,
+      "Fast Response Time": 14,
+      "Honor DRC Accommodations": 4,
       "High In-Person Availability": 4,
       "Flexible Attendance Policy": 1,
       "Class Handouts": 1,
       "Zoom Office Hours": 1,
       "Inflexible Grading Policy": 1,
-      "Inflexible Deadline Policy": 1
+      "Inflexible Deadline Policy": 1,
+      "Supplemental Study Material": 1
     }
   },
   {
@@ -54023,10 +54062,10 @@
     "department": "AGB",
     "firstName": "Stamatina",
     "lastName": "Kotsakou",
-    "numEvals": 24,
-    "overallRating": 1.02,
-    "materialClear": 1.05,
-    "studentDifficulties": 1.13,
+    "numEvals": 25,
+    "overallRating": 0.98,
+    "materialClear": 1.01,
+    "studentDifficulties": 1.08,
     "courses": [
       "AGB 212",
       "AGB 327",
@@ -56013,10 +56052,10 @@
     "department": "BIO",
     "firstName": "Emily",
     "lastName": "Neal",
-    "numEvals": 86,
-    "overallRating": 2.17,
+    "numEvals": 88,
+    "overallRating": 2.19,
     "materialClear": 2.32,
-    "studentDifficulties": 2.31,
+    "studentDifficulties": 2.3,
     "courses": [
       "BIO 161",
       "BIO 221",
@@ -56026,16 +56065,16 @@
     ],
     "tags": {
       "Fast Response Time": 8,
-      "Inflexible Attendance Policy": 16,
-      "Inflexible Deadline Policy": 10,
-      "Uploads Slides": 19,
-      "No Breaks During Lecture": 17,
+      "Inflexible Attendance Policy": 18,
+      "Inflexible Deadline Policy": 12,
+      "Uploads Slides": 21,
+      "No Breaks During Lecture": 19,
       "High In-Person Availability": 4,
       "Honor DRC Accommodations": 3,
       "Supplemental Study Material": 3,
       "Class Handouts": 5,
       "Flexible Grading Policy": 2,
-      "Inflexible Grading Policy": 6,
+      "Inflexible Grading Policy": 7,
       "Flexible Attendance Policy": 3,
       "Flexible Deadline Policy": 1
     }
