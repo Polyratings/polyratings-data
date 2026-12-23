@@ -101997,10 +101997,10 @@
     "department": "BUS",
     "firstName": "Ziemowit",
     "lastName": "Bednarek",
-    "numEvals": 53,
-    "overallRating": 2.02,
-    "materialClear": 1.79,
-    "studentDifficulties": 2.06,
+    "numEvals": 54,
+    "overallRating": 2.04,
+    "materialClear": 1.83,
+    "studentDifficulties": 2.08,
     "courses": [
       "BUS 342",
       "BUS 431",
@@ -102017,10 +102017,12 @@
       "Inflexible Attendance Policy": 6,
       "Inflexible Deadline Policy": 5,
       "Pop Quizzes": 3,
-      "Uploads Slides": 6,
+      "Uploads Slides": 7,
       "Flexible Attendance Policy": 1,
-      "High In-Person Availability": 1,
-      "Supplemental Study Material": 1
+      "High In-Person Availability": 2,
+      "Supplemental Study Material": 2,
+      "Honor DRC Accommodations": 1,
+      "Flexible Grading Policy": 1
     },
     "reviews": {
       "BUS 342": [
@@ -102746,6 +102748,26 @@
           "id": "7b247f8d-7add-4548-a62c-298ea9f3b9e1",
           "professor": "19f36a36-669d-4c41-abfb-abdeccf68ae6",
           "postDate": "2026-12-11T00:42:44.308Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 3,
+          "rating": "This class was difficult, but if you show up to class on time, and show up to office hours showing you are trying to understand at the beginning of the course instead of the very end he will give you grace. The midterm was pretty similar to the given practice exam but the final was a little bit more difficult than the practice one. He gave a few homework assignments throughout the year, one that was solving a problem and making a video about it, and three other Canvas quizzes. He posted a lot of the Excel problems he went over in class on canvas but it is important to follow along in class. He grades heavily on a curve at the end of the semester, so as long as you stay around the class average you will be fine. Be prepared in class and be ready to talk about what is happening in the markets at the beginning of each class. His office hours are early in the morning but it is worth going so he knows you are trying.",
+          "tags": [
+            "Honor DRC Accommodations",
+            "High In-Person Availability",
+            "Uploads Slides",
+            "Supplemental Study Material",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "babe9b59601f86bf",
+          "id": "0094404a-11d6-4c69-b537-222f91525894",
+          "professor": "19f36a36-669d-4c41-abfb-abdeccf68ae6",
+          "postDate": "2026-12-23T01:33:01.427Z"
         }
       ],
       "BUS 3431": [
@@ -104448,22 +104470,23 @@
     "department": "PSY",
     "firstName": "Jasna",
     "lastName": "Jovanovic",
-    "numEvals": 6,
-    "overallRating": 3.17,
-    "materialClear": 3.17,
-    "studentDifficulties": 3.33,
+    "numEvals": 7,
+    "overallRating": 3,
+    "materialClear": 3.29,
+    "studentDifficulties": 3.28,
     "courses": [
       "HNRS 100",
       "HNRS 1000"
     ],
     "tags": {
       "High In-Person Availability": 1,
-      "Fast Response Time": 1,
+      "Fast Response Time": 2,
       "Flexible Deadline Policy": 2,
       "Flexible Attendance Policy": 2,
       "Inflexible Deadline Policy": 1,
-      "No Breaks During Lecture": 1,
-      "Flexible Grading Policy": 1
+      "No Breaks During Lecture": 2,
+      "Flexible Grading Policy": 1,
+      "Inflexible Attendance Policy": 1
     },
     "reviews": {
       "HNRS 100": [
@@ -104560,6 +104583,24 @@
           "id": "ab35e663-b604-4102-8695-bbfc3ae6d209",
           "professor": "1a9b9706-8d8b-4b66-94c1-dd39eb995b6f",
           "postDate": "2026-12-22T09:36:18.007Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Holy nap time. I\u2019m not sure anyone actually enjoyed this class other than for it being a free A. Sometimes the guest lectures were truly interesting, but looking around, most people were either scrolling or sleeping. Dr J is nice and tries to get to know students but clearly has favorites who she\u2019s besties with. She tries to encourage student participation but with 130 kids in the class, it\u2019s really only the same 5 on repeat, especially since many of the questions are awkward about things like romance or hook-up culture on campus. The whole class is a big group project, so you get to know three other honors students pretty well, but never really socialize with anyone else so I don\u2019t feel like I even met many honors people like the class intended. Not sure I really gained anything from this class.",
+          "tags": [
+            "Fast Response Time",
+            "Inflexible Attendance Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "a530b79eaedc47a7",
+          "id": "ec57a5ed-a614-4a38-9aa9-3a6eb5d07367",
+          "professor": "1a9b9706-8d8b-4b66-94c1-dd39eb995b6f",
+          "postDate": "2026-12-23T04:47:51.320Z"
         }
       ]
     }
@@ -111077,8 +111118,8 @@
     "department": "ENGL",
     "firstName": "Evan",
     "lastName": "Doi",
-    "numEvals": 2,
-    "overallRating": 3.5,
+    "numEvals": 3,
+    "overallRating": 3.67,
     "materialClear": 4,
     "studentDifficulties": 4,
     "courses": [
@@ -111086,12 +111127,13 @@
     ],
     "tags": {
       "Zoom Office Hours": 2,
-      "Flexible Attendance Policy": 1,
-      "Flexible Deadline Policy": 2,
-      "Flexible Grading Policy": 1,
+      "Flexible Attendance Policy": 2,
+      "Flexible Deadline Policy": 3,
+      "Flexible Grading Policy": 2,
       "No Breaks During Lecture": 1,
-      "Fast Response Time": 1,
-      "Class Handouts": 1
+      "Fast Response Time": 2,
+      "Class Handouts": 1,
+      "Honor DRC Accommodations": 1
     },
     "reviews": {
       "ENGL 1134": [
@@ -111132,6 +111174,26 @@
           "id": "d35fac9b-f28c-44bb-a386-e5ba0959fb80",
           "professor": "1c8c9230-d93d-4c1d-8324-4e1710c4f3f0",
           "postDate": "2026-12-18T02:22:57.504Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Genuinely the best teacher ever. Take his class I\u2019m so serious. Kind, understanding and always responds timely to emails, assignments are simple if you know English and yeah. TAKE THE CLASS!!!!!",
+          "tags": [
+            "Fast Response Time",
+            "Honor DRC Accommodations",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "73da5e8308fbd68e",
+          "id": "c9edb2bf-9831-41bf-b7b0-0a6306694ca5",
+          "professor": "1c8c9230-d93d-4c1d-8324-4e1710c4f3f0",
+          "postDate": "2026-12-23T05:10:58.561Z"
         }
       ]
     }
@@ -139868,20 +139930,22 @@
     "department": "CSC",
     "firstName": "Christian",
     "lastName": "Eckhardt",
-    "numEvals": 10,
-    "overallRating": 3.8,
-    "materialClear": 3.51,
-    "studentDifficulties": 3.8,
+    "numEvals": 12,
+    "overallRating": 3.59,
+    "materialClear": 3.26,
+    "studentDifficulties": 3.67,
     "courses": [
       "CPE 357",
       "CSC 453",
-      "CSC 364"
+      "CSC 364",
+      "CSC 2050"
     ],
     "tags": {
-      "Zoom Office Hours": 4,
-      "Fast Response Time": 3,
+      "Zoom Office Hours": 6,
+      "Fast Response Time": 4,
       "Recorded Lectures": 1,
-      "Flexible Attendance Policy": 1
+      "Flexible Attendance Policy": 1,
+      "Honor DRC Accommodations": 1
     },
     "reviews": {
       "CPE 357": [
@@ -140033,6 +140097,42 @@
           "id": "099f499d-abef-42ac-9bdc-a6547fa84429",
           "professor": "24f82516-14fe-4893-955e-7963d5292f14",
           "postDate": "Thu Jun 04 2026 21:31:48 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "CSC 2050": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 2,
+          "rating": "Content-wise, this course was not as bad as people make it out to be. However, if I could give my past self some advice, it would be to avoid this professor. The reviews here are a bit misleading and flat, which is why I feel I need to give a fair and detailed assessment. I regret making a decision off of these ratings. To start with the positives, Christian is a really intelligent and knowledgeable professor, and it shows. He cares a lot about academic integrity and practical learning through labs. He also very often makes himself available for office hours on Zoom or Piazza (though sometimes unresponsive). However, this course was honestly a mess from the following: (1) Even though Christian is really intelligent, I (and many others) found it intimidating and difficult to approach him. He oftentimes makes students feel (even if it's not his intent) that the questions they asked were \"dumb\", which is not conducive to an encouraging learning environment. (2) Grades are released VERY inconsistently and there would often be large gaps of waiting between grade releases. (3) For context, he has either a quiz or a written code assessment EVERY class. The written, in-class code assessment is his response to students using AI to write code for labs, but in reality, it doesn't prevent or prove anything. I've done poorly on multiple assessments despite doing the lab work myself. (4) Don't even get me started on PLTL (Peer-Led Team Learning) which felt like (even MORE) rushed group assessments than actual learning, which the ISA is in charge of. Many times, the ISA would say the code we wrote was correct, just to find out later that the grade we get back on Canvas had points deducted. Now, this could be an honest mistake and also not necessarily Christian's mistake, but I'm just giving my experience so that you may know what to expect by choosing to take this class. (5) He teaches at a very fast pace (he doesn't ever use the whole class period) and has an accent, making it difficult to understand at times. To be honest, I learned more from outside resources than in his actual lectures, but since we had an assessment every class, we were forced to sit through every grueling lecture. (6) To add on, he would often cancel class, completely change midterm/final/PLTL plans, randomly change the specific period (lecture or lab period) when we would take our assessments, and move the class location ALL either on short notice or without notice at all. If it concerns you, he's also not an \"easy A\" (at least, not anymore) according to the shared class grade distribution that he sent when final grades were released. Would not recommend overall.",
+          "tags": [
+            "Zoom Office Hours"
+          ],
+          "anonymousIdentifier": "23653f0d1160d1f2",
+          "id": "542cb355-2fa4-4714-aff8-8b3758f3f231",
+          "professor": "24f82516-14fe-4893-955e-7963d5292f14",
+          "postDate": "2026-12-23T04:31:29.586Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Christian Eckhardt is a pretty good professor. I would take him again if I could. The other review is a little bit dramatic in it's presentation, at least according to my experience. The lab assessments were actually really easy if you did the assignments and like looked it over the day before or something, and the quizzes that you had were doable in literally less than 20 seconds a lot of the time, then you get to leave. The lectures were not \"grueling\". They always followed the same format: introducing the new thing on Tuesday, showing how to use it on the lab on Thursday. It really wasn't that bad. I will agree that I disliked how unorganized the class felt at times, with classes being pushed or moved or plans changing on really short notice. But otherwise, it was a pretty easy A, and I feel like I learned a lot of C/CPP which I will use in the future. That is just my experience though.",
+          "tags": [
+            "Zoom Office Hours",
+            "Honor DRC Accommodations",
+            "Fast Response Time"
+          ],
+          "anonymousIdentifier": "257a322b1449f143",
+          "id": "f32c2fb9-6c6f-4101-9333-6b581d6d1303",
+          "professor": "24f82516-14fe-4893-955e-7963d5292f14",
+          "postDate": "2026-12-23T05:23:42.959Z"
         }
       ]
     }
@@ -148707,10 +148807,10 @@
     "department": "BIO",
     "firstName": "Elizabeth",
     "lastName": "Sharpe",
-    "numEvals": 6,
-    "overallRating": 2.67,
-    "materialClear": 2.83,
-    "studentDifficulties": 2.5,
+    "numEvals": 8,
+    "overallRating": 3,
+    "materialClear": 3.13,
+    "studentDifficulties": 2.87,
     "courses": [
       "BIO 1151",
       "BIO 1161"
@@ -148718,12 +148818,12 @@
     "tags": {
       "Zoom Office Hours": 4,
       "Honor DRC Accommodations": 2,
-      "Uploads Slides": 4,
+      "Uploads Slides": 5,
       "Fast Response Time": 2,
-      "Class Handouts": 2,
-      "No Breaks During Lecture": 4,
-      "High In-Person Availability": 1,
-      "Supplemental Study Material": 1,
+      "Class Handouts": 3,
+      "No Breaks During Lecture": 5,
+      "High In-Person Availability": 2,
+      "Supplemental Study Material": 2,
       "Hybrid Option": 1
     },
     "reviews": {
@@ -148822,6 +148922,39 @@
           "id": "d9546601-59d4-4dc7-9621-e73dca2af2b9",
           "professor": "273ef58a-8c72-4494-9a0e-c5dcef265517",
           "postDate": "2026-12-16T02:51:18.368Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Dr. Sharpe is a good professor. She\u2019s knowledgeable, straight to the point, and instructs very clearly. She\u2019s also kind, communicative, and seems to genuinely care about the success of her students. For example, she experimented with different office hour times to make herself as available to students as possible and curved the final class grade. She did have some issues with pacing her lectures early on, but she\u2019s a new professor, and by the middle of the semester she was pretty dialed in. \nThat being said, her lectures can be pretty heavy so I highly recommend reviewing the lecture slides before class and printing them out to take notes on, or taking notes on them with a tablet. She actually provided a number of students with printed out lecture slides every lecture if they emailed her at the start of the year. \nOne thing I\u2019d like to stress: this class is not easy. You have to dedicate a good amount of time outside of class to studying if you want a good grade. This is not so much a reflection of Dr. Sharpe\u2019s teaching as it is the difficulty and volume of the material. I highly recommend attending workshops and going to office hours.",
+          "tags": [
+            "Uploads Slides",
+            "Class Handouts",
+            "Supplemental Study Material",
+            "High In-Person Availability",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "cd370dd7cbeec4a4",
+          "id": "6b4e00a8-b693-4e94-8765-972a6abd17fa",
+          "professor": "273ef58a-8c72-4494-9a0e-c5dcef265517",
+          "postDate": "2026-12-22T23:53:44.780Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "This is not an easy class, as some people may have expected, which is why I think our class averages were so low. I actually think that Dr. Sharpe did a good job explaining concepts and was pretty clear about what would and would not be on the exam if you asked her or came to office hours.",
+          "anonymousIdentifier": "9dab8046ce5af840",
+          "id": "4c7f593a-08ee-4f74-a634-1bb5e05d5386",
+          "professor": "273ef58a-8c72-4494-9a0e-c5dcef265517",
+          "postDate": "2026-12-23T02:14:25.477Z"
         }
       ],
       "BIO 1161": [
@@ -155523,20 +155656,21 @@
     "department": "AGB",
     "firstName": "Bryan",
     "lastName": "Lohmar",
-    "numEvals": 10,
-    "overallRating": 2.6,
-    "materialClear": 2.7,
-    "studentDifficulties": 3.31,
+    "numEvals": 11,
+    "overallRating": 2.55,
+    "materialClear": 2.55,
+    "studentDifficulties": 3.19,
     "courses": [
       "AGB 318",
-      "AGB 212"
+      "AGB 212",
+      "AG 2212"
     ],
     "tags": {
       "Inflexible Deadline Policy": 3,
       "Inflexible Grading Policy": 4,
       "No Breaks During Lecture": 4,
       "Fast Response Time": 2,
-      "Flexible Attendance Policy": 6,
+      "Flexible Attendance Policy": 7,
       "Supplemental Study Material": 1,
       "Uploads Slides": 5,
       "Class Handouts": 2,
@@ -155722,6 +155856,24 @@
           "id": "ac277ea8-46eb-400f-98f7-264370ec0f99",
           "professor": "28b3cab1-0a5f-4881-a12b-3f7bd0785bd8",
           "postDate": "Fri Apr 10 2026 16:13:31 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "AG 2212": [
+        {
+          "grade": "B",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 2,
+          "rating": "I struggle with economics but the only thing that saved me was the fact that he gave one point just for answering each question on an exam. Without that, I don't think I could have passed this class since the exams (specifically the final) is a HUGE part of your grade. Not to mention that the final was extremely difficult. I do remember him saying he may take the one point given just for answering policy away after this semester was completed so I would definitely study a lot for exams if that is the case next semester. Dr. Lohmar is a pretty bad presenter, he often second guessed the things he said, or struggled to explain some concepts which was frustrating. It sort of seemed like lectures were pointless to attend which is probably why most people didn't.",
+          "tags": [
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "fae9d2b99b38b2bf",
+          "id": "ab631639-6f55-498a-9530-b5d6c4783939",
+          "professor": "28b3cab1-0a5f-4881-a12b-3f7bd0785bd8",
+          "postDate": "2026-12-23T00:39:36.953Z"
         }
       ]
     }
@@ -209268,10 +209420,10 @@
     "department": "STAT",
     "firstName": "Frank",
     "lastName": "Giron",
-    "numEvals": 50,
-    "overallRating": 1.41,
-    "materialClear": 1.07,
-    "studentDifficulties": 2.1,
+    "numEvals": 51,
+    "overallRating": 1.46,
+    "materialClear": 1.13,
+    "studentDifficulties": 2.14,
     "courses": [
       "STAT 217",
       "STAT 312",
@@ -209280,7 +209432,7 @@
       "STAT 3210"
     ],
     "tags": {
-      "Flexible Attendance Policy": 14,
+      "Flexible Attendance Policy": 15,
       "Recorded Lectures": 2,
       "Flexible Grading Policy": 4,
       "Uploads Slides": 6,
@@ -210046,6 +210198,22 @@
           "id": "0fca6346-e9bb-4024-92db-ce8ded9769d6",
           "professor": "359f3007-aa22-40a4-be9a-42b3e9a990b2",
           "postDate": "2026-12-15T23:25:20.498Z"
+        },
+        {
+          "grade": "N/A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I loved this class! I never thought that I would like stats but I liked this class a lot. The professor doesn't require attendance which is really nice. The homework is very clear and the midterms are so similar to the homework. I found it very easy to keep up with the class and I felt I learned a lot too. And the professor is very understanding as well.",
+          "tags": [
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "99d20188c3950ce3",
+          "id": "0f6333af-77e3-46b3-813b-573298640cc7",
+          "professor": "359f3007-aa22-40a4-be9a-42b3e9a990b2",
+          "postDate": "2026-12-23T04:58:22.246Z"
         }
       ]
     }
@@ -227390,7 +227558,7 @@
     "department": "IME",
     "firstName": "Kyle",
     "lastName": "Debernardi",
-    "numEvals": 15,
+    "numEvals": 16,
     "overallRating": 4,
     "materialClear": 4,
     "studentDifficulties": 4,
@@ -227407,7 +227575,10 @@
       "Fast Response Time": 3,
       "Inflexible Attendance Policy": 3,
       "Inflexible Deadline Policy": 1,
-      "Flexible Grading Policy": 1
+      "Flexible Grading Policy": 2,
+      "High In-Person Availability": 1,
+      "Uploads Slides": 1,
+      "Flexible Attendance Policy": 1
     },
     "reviews": {
       "IME 146": [
@@ -227634,6 +227805,25 @@
           "id": "83e31957-5e0c-4ea2-b2eb-34a2a6c1b4c5",
           "professor": "3bdb607e-286d-4bc7-a0b6-0c323bda89f3",
           "postDate": "2026-12-11T04:40:22.262Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "This is one of the best professors I have ever had. He teaches the material very well, helps out whenever you have a question, and is very understanding. You also get your CSWA SOLIDWORKS certification if you get like 160/240 on the final exam.",
+          "tags": [
+            "High In-Person Availability",
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "08e7c88397ceb493",
+          "id": "5a10004d-704a-4810-9928-96a5f162529e",
+          "professor": "3bdb607e-286d-4bc7-a0b6-0c323bda89f3",
+          "postDate": "2026-12-22T23:18:14.462Z"
         }
       ]
     }
@@ -249780,10 +249970,10 @@
     "department": "ENGL",
     "firstName": "Sean",
     "lastName": "Green",
-    "numEvals": 51,
-    "overallRating": 3.44,
-    "materialClear": 3.73,
-    "studentDifficulties": 3.39,
+    "numEvals": 52,
+    "overallRating": 3.41,
+    "materialClear": 3.72,
+    "studentDifficulties": 3.38,
     "courses": [
       "ENGL 134",
       "ENGL 145",
@@ -249804,7 +249994,7 @@
       "Inflexible Attendance Policy": 1,
       "Uploads Slides": 2,
       "Inflexible Deadline Policy": 1,
-      "Flexible Grading Policy": 1
+      "Flexible Grading Policy": 2
     },
     "reviews": {
       "ENGL 134": [
@@ -250494,6 +250684,22 @@
           "id": "c6a71caf-5367-4a56-a3b5-7504fdb72c91",
           "professor": "41651929-d98d-4d7f-9271-ca439b2dfa4e",
           "postDate": "2026-12-16T20:34:59.175Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Sophomore",
+          "courseType": "General Ed",
+          "overallRating": 2,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Mr. Green's class was a lot more work than I thought, plus I thought that the fact that he started all his students off with an 84% was ridiculous. I did not do any extra assignments to get my grade up, but I did complete every mandatory assignment so I ended up with a B. I took another general education english class last year which was way less work. Mr. Green was not very good at responding to emails which I found frustrating. He was an easy grader which was nice, but other wise I did not enjoy him as an instructor.",
+          "tags": [
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "fae9d2b99b38b2bf",
+          "id": "0b1b30d7-98ee-4a4e-9f3f-691f517226d8",
+          "professor": "41651929-d98d-4d7f-9271-ca439b2dfa4e",
+          "postDate": "2026-12-23T00:31:19.840Z"
         }
       ]
     }
@@ -285775,10 +285981,10 @@
     "department": "ENGL",
     "firstName": "Maura",
     "lastName": "Krause",
-    "numEvals": 21,
-    "overallRating": 3.13,
-    "materialClear": 3.29,
-    "studentDifficulties": 3.37,
+    "numEvals": 22,
+    "overallRating": 3.17,
+    "materialClear": 3.32,
+    "studentDifficulties": 3.4,
     "courses": [
       "ENGL 134",
       "ENGL 145",
@@ -285788,16 +285994,16 @@
     "tags": {
       "Fast Response Time": 8,
       "Inflexible Attendance Policy": 3,
-      "Inflexible Deadline Policy": 2,
+      "Inflexible Deadline Policy": 3,
       "Pop Quizzes": 1,
       "Flexible Grading Policy": 1,
-      "Uploads Slides": 4,
+      "Uploads Slides": 5,
       "Supplemental Study Material": 2,
       "Hybrid Option": 2,
-      "Recorded Lectures": 2,
+      "Recorded Lectures": 3,
       "Flexible Deadline Policy": 1,
-      "Zoom Office Hours": 3,
-      "High In-Person Availability": 2,
+      "Zoom Office Hours": 4,
+      "High In-Person Availability": 3,
       "Honor DRC Accommodations": 2,
       "Inflexible Grading Policy": 2
     },
@@ -286142,6 +286348,26 @@
           "id": "34d5f7e1-26cb-448f-abde-1dbe59ae6e7e",
           "professor": "4a0cbbe7-507f-4d15-a9ab-a635d4f20cb8",
           "postDate": "2026-12-16T23:48:40.454Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "MAURA IS THE BEST. I took this as a half-term virtual class, but they were very upfront about the expected workload. It started off rough but the work definitely lightened throughout the semester so you just have to push through. Maura is very caring about students and wants to help you succeed; they are super nice when you reach out via email or attend office/accountability hours, and they really try to get familiar with students despite class being asynchronous. There were two big projects throughout the semester (2-4 page Claim of Definition and 6+ page Claim of Policy). There are assignments leading up to the big papers to encourage progress, along with about 2-3 video lectures and quizzes (even Maura says to just split screen them since the videos give the answers as you go through) due every Wednesday and Saturday. As someone who enjoys writing, this class wasn\u2019t particularly difficult, it\u2019s just time-consuming. There\u2019s a lot of delving through peer-reviewed studies to find evidence for the big projects, but Maura lets students choose their own STEM-related topics to write about, which makes it interesting at least. They are very clear about their unusual grading policy in the syllabus, which is that everyone gets a base 85% in the class, but there are things you can do (going above and beyond on the big projects, attending office hours, writing extra credit rhetorical analyses at the end of the semester, etc.) to bring it up. I got a 97% without even doing all the extra credit so don\u2019t get discouraged. That being said, you can predict your grade, but you will not know it for sure until the last second. Maura is good about providing feedback while we are writing the big projects, but nothing is officially graded, so it\u2019s hard to know if you went \u2018above and beyond\u2019 according to their standards. When we approached the end of the semester, Maura shared that they experienced a concussion, which led to later-than-usual grading since it hurt to look at screens, so I expect grading would be more punctual otherwise. As long as you have the time to commit to trying in this class, you should be fine.",
+          "tags": [
+            "Recorded Lectures",
+            "Zoom Office Hours",
+            "Uploads Slides",
+            "High In-Person Availability",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "a530b79eaedc47a7",
+          "id": "a25e5c0c-1a32-4fbb-b4ad-4fde9e56f9d7",
+          "professor": "4a0cbbe7-507f-4d15-a9ab-a635d4f20cb8",
+          "postDate": "2026-12-23T04:12:24.495Z"
         }
       ]
     }
@@ -319256,10 +319482,10 @@
     "department": "CE",
     "firstName": "Ann",
     "lastName": "Goodell",
-    "numEvals": 17,
-    "overallRating": 2.3,
-    "materialClear": 2.65,
-    "studentDifficulties": 2.3,
+    "numEvals": 18,
+    "overallRating": 2.23,
+    "materialClear": 2.61,
+    "studentDifficulties": 2.23,
     "courses": [
       "CE 204",
       "CE 2204"
@@ -319269,11 +319495,11 @@
       "Class Handouts": 5,
       "Flexible Grading Policy": 1,
       "Zoom Office Hours": 1,
-      "Inflexible Attendance Policy": 3,
-      "Flexible Deadline Policy": 2,
+      "Inflexible Attendance Policy": 4,
+      "Flexible Deadline Policy": 3,
       "High In-Person Availability": 2,
       "Supplemental Study Material": 1,
-      "Inflexible Grading Policy": 2,
+      "Inflexible Grading Policy": 3,
       "Inflexible Deadline Policy": 1,
       "No Breaks During Lecture": 1
     },
@@ -319539,6 +319765,24 @@
           "id": "26646aeb-524f-48f0-97ca-6099d5c7603c",
           "professor": "52a119e1-ef13-469a-93c1-2fd3e3817a88",
           "postDate": "2026-11-09T23:50:30.308Z"
+        },
+        {
+          "grade": "D",
+          "gradeLevel": "Senior",
+          "courseType": "Major (Required)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 1,
+          "rating": "I say this whole heartily I\u2019ve never had a professor who was more full of themselves than this professor. If you find yourself confused or lost then kiss yourself goodbye because she\u2019ll either one explain it in a way where you find yourself more confused or she\u2019ll legit won\u2019t help. She truly believes the only way to do the class is HER way and if you try to say use the internet during lab to better explain she\u2019ll make you feel like a crap. Also she has a clear favoritism within the class so yea avoid her",
+          "tags": [
+            "Inflexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "bb3d6bb4e0673a63",
+          "id": "47e3ac84-f1cb-41c2-afff-f7fa303d00e3",
+          "professor": "52a119e1-ef13-469a-93c1-2fd3e3817a88",
+          "postDate": "2026-12-23T02:45:32.613Z"
         }
       ]
     }
@@ -335109,14 +335353,15 @@
     "department": "CE",
     "firstName": "Safwan",
     "lastName": "Al-Subaihawi",
-    "numEvals": 34,
-    "overallRating": 2.42,
-    "materialClear": 2.16,
-    "studentDifficulties": 2.75,
+    "numEvals": 35,
+    "overallRating": 2.47,
+    "materialClear": 2.21,
+    "studentDifficulties": 2.79,
     "courses": [
       "CE 204",
       "CE 259",
-      "CE 207"
+      "CE 207",
+      "CE 2246"
     ],
     "tags": {
       "Does Not Use Canvas": 4,
@@ -335126,8 +335371,10 @@
       "Zoom Office Hours": 1,
       "Inflexible Deadline Policy": 1,
       "Fast Response Time": 1,
-      "Flexible Attendance Policy": 2,
-      "Supplemental Study Material": 1
+      "Flexible Attendance Policy": 3,
+      "Supplemental Study Material": 1,
+      "Flexible Deadline Policy": 1,
+      "Flexible Grading Policy": 1
     },
     "reviews": {
       "CE 204": [
@@ -335615,6 +335862,26 @@
           "id": "1a5a9974-a1f4-4233-b1db-512240a11a67",
           "professor": "57d08e81-803f-46e1-a741-4e5c04be3a1f",
           "postDate": "Fri Mar 13 2026 02:27:17 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "CE 2246": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "My one and only true goat, you will forever be the goat of the CE department",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "23e98fbfac3856c7",
+          "id": "88dfe83f-2f75-49ef-b970-0600f46c17c0",
+          "professor": "57d08e81-803f-46e1-a741-4e5c04be3a1f",
+          "postDate": "2026-12-23T00:13:06.550Z"
         }
       ]
     }
@@ -344556,23 +344823,25 @@
     "department": "GSA",
     "firstName": "Rodney",
     "lastName": "Mock",
-    "numEvals": 51,
+    "numEvals": 52,
     "overallRating": 2.98,
     "materialClear": 2.88,
-    "studentDifficulties": 2.82,
+    "studentDifficulties": 2.8,
     "courses": [
       "BUS 320",
       "BUS 417",
       "BUS 540",
       "GSA 540",
       "GSA 541",
-      "GSA 549"
+      "GSA 549",
+      "BUS 4426"
     ],
     "tags": {
       "Zoom Office Hours": 1,
-      "No Breaks During Lecture": 2,
-      "Fast Response Time": 1,
-      "Inflexible Attendance Policy": 1
+      "No Breaks During Lecture": 3,
+      "Fast Response Time": 2,
+      "Inflexible Attendance Policy": 2,
+      "Pop Quizzes": 1
     },
     "reviews": {
       "BUS 320": [
@@ -345209,6 +345478,27 @@
           "id": "8dec7a40-7b10-4dd4-86d3-9c5cbff56c6b",
           "professor": "5a06a8e3-f8b7-4c93-bf0f-a880042f64f0",
           "postDate": "2008-05-01T07:00:00.000Z"
+        }
+      ],
+      "BUS 4426": [
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Elective",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 2,
+          "rating": "Mock is an extremely interesting guy and simultaneously the hardest professor I have had at Cal Poly. His teaching style includes lecturing/yelling at you for the entire period with little to no help from slides, constant cold calling, pen and paper only, and scribbling gibberish on the board for you to attempt to copy in your notes. However, I think I learned more in this class than any other class I've taken at Cal Poly. While you will probably be extremely intimidated by this class at first, once you realize that he is actually a fun guy who just wants his students to succeed, you might even find it kind of enjoyable. The most unfortunate things are the giant hardcover textbook you have to lug around campus, and the pop quizzes that will significantly impact your grade. If you study hard for the tests, you will be okay. He is also extremely generous with the curve on the exams. I would only recommend this class to the type of people who will actually read the textbook and show up and pay attention in every class. If you miss a single class, you will absolutely miss important things that will be on the tests and quizzes and there are no resources to go to besides the extremely dense textbook. Take at your own risk, but overall I think this class is worth the experience of getting to learn from an incredibly intelligent professor!",
+          "tags": [
+            "Fast Response Time",
+            "Inflexible Attendance Policy",
+            "Pop Quizzes",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "18267b944a61bb56",
+          "id": "8b30b431-dc26-4017-9d20-edb75de6d435",
+          "professor": "5a06a8e3-f8b7-4c93-bf0f-a880042f64f0",
+          "postDate": "2026-12-23T04:50:57.014Z"
         }
       ]
     }
@@ -351926,17 +352216,18 @@
     "department": "BUS",
     "firstName": "Jack",
     "lastName": "Wroldsen",
-    "numEvals": 8,
+    "numEvals": 9,
     "overallRating": 4,
     "materialClear": 4,
-    "studentDifficulties": 3.76,
+    "studentDifficulties": 3.79,
     "courses": [
       "BUS 404",
       "BUS 4404"
     ],
     "tags": {
       "Flexible Attendance Policy": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 2,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "BUS 404": [
@@ -352048,6 +352339,23 @@
           "id": "038b793c-e19b-44d8-9448-d8568b663504",
           "professor": "5bb0d371-a4bb-4b7b-85e9-411e09dc2706",
           "postDate": "2026-12-10T20:38:26.395Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "The kindest and most genuine professor I have ever had. He really makes the time and effort to learn the names of every single student in class and makes you feel so encouraged to participate. He will constantly remind you that you are not defined by your grades and created the most calm and welcoming environment. The material was very interesting, but honestly a little bit more confusing than I was expecting at first. Once you learn the best way to study for his exams, you will do just fine in the class overall. Take him just to have the chance to spend time with this awesome guy!",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "18267b944a61bb56",
+          "id": "94154cdb-f978-4cd7-82a1-c15e4a59fdd3",
+          "professor": "5bb0d371-a4bb-4b7b-85e9-411e09dc2706",
+          "postDate": "2026-12-23T05:03:36.000Z"
         }
       ]
     }
@@ -417817,20 +418125,21 @@
     "department": "CPE",
     "firstName": "Maria",
     "lastName": "Pantoja",
-    "numEvals": 9,
-    "overallRating": 3.33,
-    "materialClear": 3.01,
-    "studentDifficulties": 3.68,
+    "numEvals": 10,
+    "overallRating": 3.4,
+    "materialClear": 3.11,
+    "studentDifficulties": 3.71,
     "courses": [
       "CPE 333",
-      "CPE 419"
+      "CPE 419",
+      "CPE 3300"
     ],
     "tags": {
-      "Flexible Attendance Policy": 1,
-      "Flexible Grading Policy": 2,
-      "Uploads Slides": 3,
+      "Flexible Attendance Policy": 2,
+      "Flexible Grading Policy": 3,
+      "Uploads Slides": 4,
       "Class Handouts": 2,
-      "Flexible Deadline Policy": 1,
+      "Flexible Deadline Policy": 2,
       "Fast Response Time": 1,
       "Recorded Lectures": 1
     },
@@ -417974,6 +418283,27 @@
           "id": "9a99cadc-084d-4462-96bb-fa33a016b4c5",
           "professor": "6b3f7582-b9e8-4547-8487-95735d5f1ee5",
           "postDate": "Thu Dec 11 2025 08:12:04 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "CPE 3300": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Goated professor. She is very passionate about computer architecture, and it rubs off on you. My class was at 8am and was very small, but she made the most of it anyway. Super enjoyable class because the subject matter is so cool. She is very flexible with due dates and very accessible if you need help. Her quizzes aren't too hard, and the midterm and final were pretty easy if you studied. Overall, take Pantoja if you can, she's a great professor.",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "257a322b1449f143",
+          "id": "d53379aa-001c-4975-971c-5b5c6435cd37",
+          "professor": "6b3f7582-b9e8-4547-8487-95735d5f1ee5",
+          "postDate": "2026-12-23T05:05:50.305Z"
         }
       ]
     }
@@ -472449,10 +472779,10 @@
     "department": "AERO",
     "firstName": "Eric",
     "lastName": "Mehiel",
-    "numEvals": 22,
-    "overallRating": 2.74,
-    "materialClear": 2.53,
-    "studentDifficulties": 2.83,
+    "numEvals": 23,
+    "overallRating": 2.79,
+    "materialClear": 2.59,
+    "studentDifficulties": 2.88,
     "courses": [
       "AERO 121",
       "AERO 215",
@@ -472461,11 +472791,13 @@
       "AERO 320",
       "AERO 340",
       "AERO 421",
-      "AERO 451"
+      "AERO 451",
+      "AERO 3460"
     ],
     "tags": {
       "Flexible Deadline Policy": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 1,
+      "Flexible Attendance Policy": 1
     },
     "reviews": {
       "AERO 121": [
@@ -472752,6 +473084,24 @@
           "id": "7456f079-8e0f-4daf-a1c8-0daf2693dc3f",
           "professor": "7b9051cc-b9ae-4b42-ab08-5a840ce7df11",
           "postDate": "2005-12-01T08:00:00.000Z"
+        }
+      ],
+      "AERO 3460": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Easy class. If you don't get an A, you skipped all the lectures. The assignments are very easy; the final was a small poster walking presentation. Dr. Mehiel is very chill.",
+          "tags": [
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "08e7c88397ceb493",
+          "id": "8806cc1a-f4e3-46b6-9052-0861c132a205",
+          "professor": "7b9051cc-b9ae-4b42-ab08-5a840ce7df11",
+          "postDate": "2026-12-22T23:13:50.395Z"
         }
       ]
     }
@@ -478839,19 +479189,20 @@
     "department": "STAT",
     "firstName": "Yi-Hui",
     "lastName": "Wang",
-    "numEvals": 10,
-    "overallRating": 1.5,
-    "materialClear": 0.9,
-    "studentDifficulties": 1.8,
+    "numEvals": 11,
+    "overallRating": 1.45,
+    "materialClear": 0.91,
+    "studentDifficulties": 1.73,
     "courses": [
       "STAT 218",
-      "MATH 1110"
+      "MATH 1110",
+      "STAT 1110"
     ],
     "tags": {
       "Inflexible Attendance Policy": 2,
       "Uploads Slides": 4,
-      "Inflexible Deadline Policy": 4,
-      "Inflexible Grading Policy": 2,
+      "Inflexible Deadline Policy": 5,
+      "Inflexible Grading Policy": 3,
       "Flexible Attendance Policy": 2,
       "Supplemental Study Material": 2,
       "Fast Response Time": 3,
@@ -479026,6 +479377,25 @@
           "id": "bf9352d5-2e75-4fd0-8ef2-4b6b7308a6ca",
           "professor": "7c94e5e0-f97c-4fcb-a7c6-509230492590",
           "postDate": "2026-10-19T08:05:54.147Z"
+        }
+      ],
+      "STAT 1110": [
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 1,
+          "rating": "As a first time freshman, she made the last 1/4 of my semester a disaster. First of all for the whole semester I had to teach myself everything as every class was strictly the same as we would just do assignments on our own and she never explained or taught any of our classes, she would just fly through answers and that was pretty much it. Towards the end of the semester our final was 4 days after our midterm exam and she had promised to give everyone back all of our cheat sheets. In my case, I realized I didn\u2019t get mine back and she hardly responded to my emails in the first place so I had followed up with her and she responded the day before our final to say she lost mine telling me to make a new one THE DAY OF OUR FINAL. I was pissed it took me 4+ hrs to make that. Two words for this woman: Dismissive and irresponsible. She should NOT be a teacher, she\u2019s super hard to understand too.",
+          "tags": [
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "ccc408ab2e79c655",
+          "id": "ebafec79-bec5-4ed4-88af-4e6c7cf1f0c5",
+          "professor": "7c94e5e0-f97c-4fcb-a7c6-509230492590",
+          "postDate": "2026-12-23T03:23:00.546Z"
         }
       ]
     }
@@ -484706,20 +485076,20 @@
     "department": "BUS",
     "firstName": "Adam",
     "lastName": "Bordeman",
-    "numEvals": 30,
-    "overallRating": 3.17,
-    "materialClear": 3.04,
-    "studentDifficulties": 2.96,
+    "numEvals": 31,
+    "overallRating": 3.2,
+    "materialClear": 3.07,
+    "studentDifficulties": 2.99,
     "courses": [
       "BUS 214",
       "BUS 321",
       "BUS 3322"
     ],
     "tags": {
-      "Flexible Attendance Policy": 8,
+      "Flexible Attendance Policy": 9,
       "Recorded Lectures": 3,
       "Fast Response Time": 3,
-      "Uploads Slides": 9,
+      "Uploads Slides": 10,
       "High In-Person Availability": 3,
       "Supplemental Study Material": 1,
       "Flexible Deadline Policy": 1,
@@ -485158,6 +485528,23 @@
           "id": "eeb41c6f-efd6-45f1-9122-1c1045213126",
           "professor": "7debfe67-43d8-41c1-88db-b24fb16dfdb1",
           "postDate": "2026-12-10T05:01:10.732Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I would 100% recommend anyone take Bordeman! He understands that the content in this class is challenging but is able to present it in a very digestible way. He is so nice and will make you feel very comfortable asking questions in class. The tests are not easy, but if you study hard they are pretty fair. I also appreciate how predictable the structure of this class is. Homework is always on McGraw and you have a very long time period to complete each assignment and the slides are always posted so it is not a big deal if you miss a class. If you study and ask for help when needed, you will do totally fine in this class!",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "18267b944a61bb56",
+          "id": "eee47b22-553a-49cb-89c5-3fdb35578f15",
+          "professor": "7debfe67-43d8-41c1-88db-b24fb16dfdb1",
+          "postDate": "2026-12-23T04:24:28.974Z"
         }
       ]
     }
@@ -504320,10 +504707,10 @@
     "department": "MATH",
     "firstName": "Mike",
     "lastName": "Robertson",
-    "numEvals": 245,
-    "overallRating": 2.63,
-    "materialClear": 2.51,
-    "studentDifficulties": 2.36,
+    "numEvals": 247,
+    "overallRating": 2.62,
+    "materialClear": 2.49,
+    "studentDifficulties": 2.34,
     "courses": [
       "MATH 112",
       "MATH 118",
@@ -504342,14 +504729,14 @@
     ],
     "tags": {
       "Flexible Grading Policy": 6,
-      "Inflexible Deadline Policy": 9,
-      "Inflexible Grading Policy": 7,
+      "Inflexible Deadline Policy": 11,
+      "Inflexible Grading Policy": 9,
       "Supplemental Study Material": 12,
       "Inflexible Attendance Policy": 2,
       "Does Not Use Canvas": 2,
-      "High In-Person Availability": 12,
-      "Fast Response Time": 12,
-      "Flexible Attendance Policy": 13,
+      "High In-Person Availability": 14,
+      "Fast Response Time": 14,
+      "Flexible Attendance Policy": 15,
       "Class Handouts": 1,
       "No Breaks During Lecture": 4,
       "Flexible Deadline Policy": 3
@@ -507518,6 +507905,46 @@
           "id": "e7029639-e939-4fac-a22a-1a7a8e57a4d8",
           "professor": "82a5be11-a8a4-4790-94ab-90a13231443a",
           "postDate": "2026-12-17T05:16:08.338Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 1,
+          "rating": "Im not really one to write polyratings but dang. what a guy. For one, the dude looks like a cracked out santa clause. If you have a degrading kink and wanna be ragebaited from the crack of dawn, this class is for you. Half the time I wouldn't even bother to ask him a question because he can't really hear you. I feel that many of his explanations are vague and jump to conclusions leaving you more confused than ever, so unless you have some sort of prior knowledge to the subject its gonna be a struggle. However, his quizzes are easy and aren't there to trick you. Theres four midterms and a final. These on the other hand are pretty difficult because he personally grades them unlike the quizzes. He seems to care more about writing things in his way or you risk losing half the points on a single question. He's even mentioned for some things that showing your work is a weakness?? He provides many office hours if you value those. Then again I didn't go to a single one because he would most likely dog on you for asking a \"stupid\" question, ultimately lowering your self esteem. He responds to emails quickly, and you can even ask him to review your work over email to avoid being shamed in person. Overall, its an experience. Probably one i would've avoided though.",
+          "tags": [
+            "Fast Response Time",
+            "High In-Person Availability",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "da752b4dfc6dc1a7",
+          "id": "2d779cd2-4b27-487a-a37b-b69f88276b7f",
+          "professor": "82a5be11-a8a4-4790-94ab-90a13231443a",
+          "postDate": "2026-12-22T23:37:05.970Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 0,
+          "recognizesStudentDifficulties": 0,
+          "rating": "Is torture even enough to describe Mike's class? Every SINGLE morning I got slimed out. (this is for math 1262) Stupidly I\u2019d drag my own ass into the abyss of hell that was his classroom. But wait, hold on, whys Santa Claus standing before me? Ah, of course. The miserable old hag (Mike) mistook his classroom for a kingdom and himself for a god. No matter how much strength I prepared to go thru this class\u2019s single hour each day, it\u2019s like the guy came more prepared than Victor Von Doom to slime everyones confidence in the classroom. The constant verbal humiliation made asking a simple question feel like a gamble with my dignity. He would shame you in front of everyone without a second thought as to how you might feel. And god forbid you speak at a normal volume, because you\u2019ll have to scream your question louder than u ever have on any rollercoaster at 7 fuckin am, only to risk being humiliated for not understanding the very material you came here to learn. On my midterm, I lost a ridiculous amount of points despite having mathematically correct answers, simply because I didn\u2019t do things his way. Apparently, understanding the math isn\u2019t enough. You have to think exactly as he does. I genuinely began questioning my own intelligence before realizing that I wasn\u2019t actually stupid, but was in an environment that made me feel stupid for trying to learn. He would tell students to go back to elementary school for not understanding basic math. Ironically, he literally said writing out certain steps was a waste of time, only to make mistakes himself because he didn\u2019t show his work. Imagine having an ego of that level just to fall victim to your own stupidity. Maybe before sending his students back to elementary school, he should pay a visit himself and learn how to treat another human being. The only pro is his quizzes aren\u2019t bad.",
+          "tags": [
+            "High In-Person Availability",
+            "Fast Response Time",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "da752b4dfc6dc1a7",
+          "id": "92b51697-7373-42e1-a72c-589ede3d5a5d",
+          "professor": "82a5be11-a8a4-4790-94ab-90a13231443a",
+          "postDate": "2026-12-23T04:38:09.187Z"
         }
       ]
     }
@@ -570236,10 +570663,10 @@
     "department": "ECON",
     "firstName": "Joseph",
     "lastName": "Kuehn",
-    "numEvals": 20,
-    "overallRating": 3.75,
-    "materialClear": 3.4,
-    "studentDifficulties": 3.61,
+    "numEvals": 21,
+    "overallRating": 3.76,
+    "materialClear": 3.43,
+    "studentDifficulties": 3.63,
     "courses": [
       "ECON 221",
       "ECON 339",
@@ -570597,6 +571024,20 @@
           "id": "26f51ad7-eb0e-4db8-a42a-992a7874dec9",
           "professor": "9426f0cb-0740-43c2-a873-8e957ff54873",
           "postDate": "2026-12-11T03:47:18.504Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Going to lecture is really helpful, he makes things easier to understand and uses real life examples to make lecture more interesting.  Exams are hella hard but review session before is clutch.  Easy to get an A if you do homework and study for tests.  It was my first semester at college and Kuehn was my favorite teacher.",
+          "tags": [],
+          "anonymousIdentifier": "574f6a5b87895d10",
+          "id": "a61894f9-94d9-460d-a82d-79096f4660ad",
+          "professor": "9426f0cb-0740-43c2-a873-8e957ff54873",
+          "postDate": "2026-12-23T00:22:31.805Z"
         }
       ]
     }
@@ -585602,28 +586043,29 @@
     "department": "BRAE",
     "firstName": "Eshetu",
     "lastName": "Erkihune",
-    "numEvals": 27,
-    "overallRating": 3.26,
-    "materialClear": 2.58,
-    "studentDifficulties": 3.51,
+    "numEvals": 28,
+    "overallRating": 3.29,
+    "materialClear": 2.63,
+    "studentDifficulties": 3.53,
     "courses": [
       "BRAE 239",
       "BRAE 237",
-      "BRAE 1225"
+      "BRAE 1225",
+      "BRAE 1239"
     ],
     "tags": {
-      "Fast Response Time": 10,
-      "Flexible Grading Policy": 6,
+      "Fast Response Time": 11,
+      "Flexible Grading Policy": 7,
       "No Breaks During Lecture": 3,
       "Pop Quizzes": 0,
-      "Flexible Deadline Policy": 7,
+      "Flexible Deadline Policy": 8,
       "Supplemental Study Material": 3,
       "Honor DRC Accommodations": 1,
       "Class Handouts": 7,
-      "Uploads Slides": 11,
+      "Uploads Slides": 12,
       "Inflexible Attendance Policy": 2,
       "High In-Person Availability": 4,
-      "Flexible Attendance Policy": 1
+      "Flexible Attendance Policy": 2
     },
     "reviews": {
       "BRAE 239": [
@@ -586072,6 +586514,28 @@
           "id": "a94be924-51b5-4c93-874e-4bf3f3d3e1bf",
           "professor": "98f44bce-82e3-4354-9cc4-8ecf906828a6",
           "postDate": "2026-12-11T05:47:36.562Z"
+        }
+      ],
+      "BRAE 1239": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Honestly one of my favorite teachers. Knows everyone by their name. Straight forward teaching but also straight forward test and labs. Helpful and very nice. Only thing bad to say is lecture often goes into lab so if you don\u2019t have lab directly after u might stay for like 10 minutes more.",
+          "tags": [
+            "Fast Response Time",
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "9e264a3b5117f488",
+          "id": "705b11f8-4ede-414c-a5cb-d68708ee0a90",
+          "professor": "98f44bce-82e3-4354-9cc4-8ecf906828a6",
+          "postDate": "2026-12-23T03:42:26.977Z"
         }
       ]
     }
@@ -603337,10 +603801,10 @@
     "department": "COMS",
     "firstName": "Vincent",
     "lastName": "Meserko",
-    "numEvals": 42,
-    "overallRating": 3.18,
-    "materialClear": 3.48,
-    "studentDifficulties": 3.21,
+    "numEvals": 43,
+    "overallRating": 3.15,
+    "materialClear": 3.49,
+    "studentDifficulties": 3.16,
     "courses": [
       "COMS 101",
       "COMS 322",
@@ -603349,8 +603813,8 @@
       "COMS 1101"
     ],
     "tags": {
-      "Inflexible Attendance Policy": 11,
-      "Inflexible Deadline Policy": 9,
+      "Inflexible Attendance Policy": 12,
+      "Inflexible Deadline Policy": 10,
       "No Breaks During Lecture": 6,
       "Zoom Office Hours": 3,
       "Fast Response Time": 13,
@@ -603359,7 +603823,7 @@
       "Honor DRC Accommodations": 2,
       "Uploads Slides": 11,
       "Flexible Deadline Policy": 4,
-      "Inflexible Grading Policy": 3,
+      "Inflexible Grading Policy": 4,
       "Flexible Grading Policy": 2
     },
     "reviews": {
@@ -604039,6 +604503,24 @@
           "id": "d5933a11-6356-4d15-aa09-f0f04d7dbb2c",
           "professor": "9cd9758e-ed10-4da1-838f-74ca603fc4a3",
           "postDate": "2026-12-21T05:38:43.915Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 2,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 1,
+          "rating": "Oh boy was this guy interesting. His emotional roller coaster had us caught off guard every class, unsure if he would be nice and engaging or super condescending and unforgiving. In the 7:30 class, students skipped frequently, but he would always annoyedly lecture to the present students about needing to show up more\u2014 yes, the reminder seems needed but not by the ones there in class so pls just chill on it bro. He does give very clear feedback on speeches that helps you improve a lot, but he does not gaf about unexpected circumstances. During our persuasive speeches, a student fainted and he let her walk alone into the hallway where they collapsed and hit their head. Obviously, everyone else was shocked and worried, but he just resumed class like nothing happened, not giving any lenience to the students speaking afterwards who seemed more stressed and nervous than usual due to paramedics just having to come and class being paused for 15 minutes or so. Also, he sometimes seemed to take away points for the same thing multiple times, like if your speech was too fast for him, he would mark you down in every rubric section, not just delivery. He was NOT open to questions and spoke in a tone that felt like he was calling us all stupid for not understanding something the first time. We did get let out early almost every speech day, which was nice, by omg this guy gave me whiplash, be careful with him.",
+          "tags": [
+            "Inflexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "a530b79eaedc47a7",
+          "id": "1409efae-429f-4788-a663-a816be8ba875",
+          "professor": "9cd9758e-ed10-4da1-838f-74ca603fc4a3",
+          "postDate": "2026-12-23T04:28:11.600Z"
         }
       ]
     }
@@ -638924,10 +639406,10 @@
     "department": "HIST",
     "firstName": "Gregory",
     "lastName": "Domber",
-    "numEvals": 29,
-    "overallRating": 3.31,
-    "materialClear": 3.59,
-    "studentDifficulties": 3.12,
+    "numEvals": 30,
+    "overallRating": 3.33,
+    "materialClear": 3.6,
+    "studentDifficulties": 3.15,
     "courses": [
       "HIST 202",
       "HIST 213",
@@ -638935,19 +639417,20 @@
       "HIST 2202"
     ],
     "tags": {
-      "Inflexible Attendance Policy": 16,
+      "Inflexible Attendance Policy": 17,
       "Does Not Use Canvas": 2,
-      "Uploads Slides": 4,
+      "Uploads Slides": 5,
       "Supplemental Study Material": 3,
-      "No Breaks During Lecture": 6,
+      "No Breaks During Lecture": 7,
       "Fast Response Time": 3,
-      "Inflexible Grading Policy": 4,
+      "Inflexible Grading Policy": 5,
       "Zoom Office Hours": 2,
       "High In-Person Availability": 2,
       "Pop Quizzes": 1,
       "Recorded Lectures": 1,
       "Inflexible Deadline Policy": 3,
-      "Honor DRC Accommodations": 1
+      "Honor DRC Accommodations": 1,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "HIST 202": [
@@ -639418,6 +639901,26 @@
           "id": "c4d1bdfb-a5d8-4e76-8762-e38b5fe6677a",
           "professor": "a6f9071e-d37e-40c8-a20c-577380633a3a",
           "postDate": "2026-12-21T05:47:16.881Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Professor Domber is an amazing teacher who is very knowledgeable about U.S. history. His class is super easy, only one midterm and a final that are both 35 mcq questions and 3 free responses about a primary source that you are given in advance. Both the final and midterm are open note, so if you print your notes or take handwritten notes you can use them. There is weekly take-home quiz about the textbook reading which is usually one chapter a week. For each class there are primary source readings that he usually goes over in class so it is good to do before hand but not mandatory to understand, they can sometimes be very long. Attendance is mandatory but if your friend is in class they can send you the attendance code.",
+          "tags": [
+            "Uploads Slides",
+            "Inflexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Inflexible Grading Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "a372583cd9753e05",
+          "id": "f586da76-8b6e-4caa-966a-dd7e5c1d663e",
+          "professor": "a6f9071e-d37e-40c8-a20c-577380633a3a",
+          "postDate": "2026-12-23T05:38:42.104Z"
         }
       ]
     }
@@ -646644,10 +647147,10 @@
     "department": "IME",
     "firstName": "Jack",
     "lastName": "Maughan",
-    "numEvals": 15,
-    "overallRating": 3.86,
+    "numEvals": 16,
+    "overallRating": 3.87,
     "materialClear": 4,
-    "studentDifficulties": 3.86,
+    "studentDifficulties": 3.87,
     "courses": [
       "IME 142",
       "IME 146",
@@ -646660,13 +647163,14 @@
     "tags": {
       "Class Handouts": 2,
       "Inflexible Attendance Policy": 6,
-      "Flexible Grading Policy": 3,
-      "Flexible Attendance Policy": 2,
+      "Flexible Grading Policy": 4,
+      "Flexible Attendance Policy": 3,
       "Inflexible Deadline Policy": 4,
-      "Flexible Deadline Policy": 2,
-      "High In-Person Availability": 4,
+      "Flexible Deadline Policy": 3,
+      "High In-Person Availability": 5,
       "Supplemental Study Material": 2,
-      "Uploads Slides": 1
+      "Uploads Slides": 1,
+      "Fast Response Time": 1
     },
     "reviews": {
       "IME 142": [
@@ -646900,6 +647404,26 @@
           "id": "4384b1f7-10cc-45be-9f1d-e0f363228432",
           "professor": "a962b367-2616-48e5-ac6b-127f2e9eed11",
           "postDate": "2026-12-08T23:16:42.280Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Pretty fun and easy lab. Quizzes are open-note and have unlimited retries, although some of them average your scores, so do your best on the first one. Professor Jack explains things very well and helps whenever you are confused. Always ask for help instead of attempting something dangerous and stupid.",
+          "tags": [
+            "High In-Person Availability",
+            "Fast Response Time",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "08e7c88397ceb493",
+          "id": "84c3c870-291c-4333-8975-658dd260705e",
+          "professor": "a962b367-2616-48e5-ac6b-127f2e9eed11",
+          "postDate": "2026-12-22T23:05:55.722Z"
         }
       ],
       "IME 1141": [
@@ -668690,10 +669214,10 @@
     "department": "CE",
     "firstName": "Nirupam",
     "lastName": "Pal",
-    "numEvals": 68,
-    "overallRating": 1.19,
-    "materialClear": 1.22,
-    "studentDifficulties": 1.19,
+    "numEvals": 69,
+    "overallRating": 1.17,
+    "materialClear": 1.2,
+    "studentDifficulties": 1.17,
     "courses": [
       "ENGR 213",
       "ENVE 216",
@@ -668705,7 +669229,8 @@
       "ENVE 331",
       "ENVE 455",
       "ENGR 581",
-      "ENGR 582"
+      "ENGR 582",
+      "ENVE 3331"
     ],
     "tags": {
       "Inflexible Grading Policy": 1
@@ -669550,6 +670075,21 @@
           "id": "74250da8-d0d5-4e6b-8212-5eeff9df8267",
           "professor": "b0ed8e28-3600-4f5a-989e-a2469e300ff4",
           "postDate": "2006-03-01T08:00:00.000Z"
+        }
+      ],
+      "ENVE 3331": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 0,
+          "presentsMaterialClearly": 0,
+          "recognizesStudentDifficulties": 0,
+          "rating": "Took this class last year but was recently reminded of the absolute HELL that it was so taking the time to write this review. basically yeah the hype is fucking real he sucks so bad genuinely didn't learn a single thing which is super frustrating because as an ENVE all of the concepts do continue to come up. I think my class spent genuinely two weeks solving one integral for a mass balance problem. Looking back every single concept in this class should be absurdly easy and straightforward and somehow i have never felt so confused or lost in an ENVE class. Grading was incredibly inconsistent and favorites were pretty blatantly obvious. Also he would genuinely grade things out right wrong like I had to fight him on multiple grades where he entered a zero for an assignment that was turned in on time and he just missed it. On the last day of class he gave our last midterm back with our final grade in the class written on it and i think genuinely 60% of the class's grades were wrong like there was a line out the door after class to argue grades being inputted incorrectly. I can confidently say that this class was a waste of time and actually may have been counter productive because it just confused me on topics that are crystal clear in every other class i've seen them in. avoid at all costs. it is genuinely a shame to the enve department that this is how our content is taught and the impression that civils get.",
+          "anonymousIdentifier": "1fb0e98252e5e8e3",
+          "id": "bd7749e3-43c8-474d-b09a-470499a6617c",
+          "professor": "b0ed8e28-3600-4f5a-989e-a2469e300ff4",
+          "postDate": "2026-12-23T01:23:46.284Z"
         }
       ]
     }
@@ -683333,7 +683873,7 @@
     "department": "CE",
     "firstName": "Chase",
     "lastName": "Hemming",
-    "numEvals": 8,
+    "numEvals": 9,
     "overallRating": 4,
     "materialClear": 4,
     "studentDifficulties": 4,
@@ -683341,11 +683881,11 @@
       "CE 3336"
     ],
     "tags": {
-      "High In-Person Availability": 6,
-      "Fast Response Time": 7,
-      "Uploads Slides": 8,
-      "Supplemental Study Material": 5,
-      "Flexible Attendance Policy": 1,
+      "High In-Person Availability": 7,
+      "Fast Response Time": 8,
+      "Uploads Slides": 9,
+      "Supplemental Study Material": 6,
+      "Flexible Attendance Policy": 2,
       "Flexible Deadline Policy": 1,
       "Honor DRC Accommodations": 3,
       "Class Handouts": 1,
@@ -683498,6 +684038,26 @@
           "id": "3614c95c-e3f8-4ec9-aeef-279899fb23f7",
           "professor": "b4a11c57-4aba-4c3f-ac37-a10beddc2934",
           "postDate": "2026-12-22T07:45:42.515Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I have experienced a lot of different professors and different teaching styles throughout my time at cal poly. I can confidently say that no one has been able to teach difficult material as effectively and engagingly as Chase. He is genuinely passionate about fluids and teaching and he cares so deeply for his students. He doesn't care just want you to pass his class, he wants you to succeed in it, find deeper meaning from it, and succeed outside of his class. He is very accommodating and truly does everything in his power to help you. If you are lucky enough to be able to take a class with Chase, do it, and enjoy every class because you'll miss it when the course ends.",
+          "tags": [
+            "High In-Person Availability",
+            "Fast Response Time",
+            "Uploads Slides",
+            "Supplemental Study Material",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "6120ac2a54728e9a",
+          "id": "f7543fe1-9eb4-40d6-84ff-5b441761a77f",
+          "professor": "b4a11c57-4aba-4c3f-ac37-a10beddc2934",
+          "postDate": "2026-12-23T00:53:49.206Z"
         }
       ]
     }
@@ -705950,10 +706510,10 @@
     "department": "PHYS",
     "firstName": "Ian",
     "lastName": "Powell",
-    "numEvals": 39,
-    "overallRating": 3.72,
-    "materialClear": 3.74,
-    "studentDifficulties": 3.84,
+    "numEvals": 40,
+    "overallRating": 3.7,
+    "materialClear": 3.75,
+    "studentDifficulties": 3.82,
     "courses": [
       "PHYS 143",
       "PHYS 142",
@@ -705966,15 +706526,15 @@
     "tags": {
       "Fast Response Time": 6,
       "Does Not Use Canvas": 2,
-      "Uploads Slides": 23,
+      "Uploads Slides": 24,
       "High In-Person Availability": 9,
       "Recorded Lectures": 1,
-      "Flexible Attendance Policy": 17,
-      "No Breaks During Lecture": 5,
+      "Flexible Attendance Policy": 18,
+      "No Breaks During Lecture": 6,
       "Flexible Grading Policy": 4,
       "Inflexible Attendance Policy": 2,
-      "Honor DRC Accommodations": 1,
-      "Supplemental Study Material": 9,
+      "Honor DRC Accommodations": 2,
+      "Supplemental Study Material": 10,
       "Inflexible Grading Policy": 3,
       "Inflexible Deadline Policy": 2
     },
@@ -706634,6 +707194,26 @@
           "id": "00e1719e-b9fb-4554-80b8-6a80d1fd40e7",
           "professor": "bc6cf593-6ab0-4730-8a03-170e89a52af5",
           "postDate": "2026-12-13T06:51:28.669Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 3,
+          "rating": "He's a chill guy, and his lectures are long and very dense. The lectures were clear to me, but I've already taken physics in high school, so I could see how it could be tough for someone who hasn't. But to be fair, the course itself is pretty fast-paced, so there's not much he can do about slowing it down. Attendance for the lectures is completely optional, but mandatory for labs. The homework is pretty long, but I'd say it's very necessary to legitimately do it if you want to do well in the class.",
+          "tags": [
+            "Honor DRC Accommodations",
+            "Uploads Slides",
+            "Supplemental Study Material",
+            "Flexible Attendance Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "b64dce218a887703",
+          "id": "cb53ba22-85b1-44a2-99c1-cde6f6782485",
+          "professor": "bc6cf593-6ab0-4730-8a03-170e89a52af5",
+          "postDate": "2026-12-23T01:50:44.026Z"
         }
       ]
     }
@@ -710194,10 +710774,10 @@
     "department": "ITP",
     "firstName": "Jagjit",
     "lastName": "Singh",
-    "numEvals": 21,
-    "overallRating": 2.86,
-    "materialClear": 3.24,
-    "studentDifficulties": 2.67,
+    "numEvals": 22,
+    "overallRating": 2.91,
+    "materialClear": 3.27,
+    "studentDifficulties": 2.69,
     "courses": [
       "IT 303",
       "IT 330",
@@ -710211,8 +710791,8 @@
     "tags": {
       "Recorded Lectures": 1,
       "Inflexible Grading Policy": 2,
-      "Uploads Slides": 2,
-      "Flexible Attendance Policy": 1,
+      "Uploads Slides": 3,
+      "Flexible Attendance Policy": 2,
       "Inflexible Deadline Policy": 1,
       "No Breaks During Lecture": 1
     },
@@ -710496,6 +711076,23 @@
           "id": "d62d2e6c-8e1a-4ee8-b472-06bc83760992",
           "professor": "be70dc23-af2a-4167-ac81-88672ab8109e",
           "postDate": "2026-12-13T21:07:41.755Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 3,
+          "rating": "I really liked this professor! This class was for my major requirement for ITP and honestly he was super sweet. There is both a lecture and lab component to this class. For the lecture, I did pretty bad on my exams. You only have three exams (no homeworks or finals) and well hence the grade. In his defense, attendance isn\u2019t mandatory and I had a 9am lecture\u2026 (aka I never went to class) but I know many people who went to class and always did amazing on the exams. The content is a little challenging but not super hard to understand. The labs are pretty easy, once you do the first one you get the hang of what he expects and you find it easier to do. You also have to present your lab findings but those are also really easy. I recommend you take this professor since he really knows what he is talking about, and just go to class trust me.",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "04823ec3800d8e32",
+          "id": "f74ba580-59cd-47ec-8343-94c4e20017d1",
+          "professor": "be70dc23-af2a-4167-ac81-88672ab8109e",
+          "postDate": "2026-12-22T23:57:00.656Z"
         }
       ]
     }
@@ -731255,10 +731852,10 @@
     "department": "POLS",
     "firstName": "Bobby",
     "lastName": "Olsen",
-    "numEvals": 27,
-    "overallRating": 2.96,
-    "materialClear": 3.15,
-    "studentDifficulties": 3.05,
+    "numEvals": 28,
+    "overallRating": 3,
+    "materialClear": 3.18,
+    "studentDifficulties": 3.08,
     "courses": [
       "POLS 112",
       "POLS 343",
@@ -731269,8 +731866,8 @@
     "tags": {
       "Fast Response Time": 4,
       "Flexible Attendance Policy": 7,
-      "Honor DRC Accommodations": 3,
-      "High In-Person Availability": 9,
+      "Honor DRC Accommodations": 4,
+      "High In-Person Availability": 10,
       "Supplemental Study Material": 4,
       "Flexible Grading Policy": 1,
       "Class Handouts": 1,
@@ -731722,6 +732319,23 @@
           "id": "e038e29c-83b2-44ff-a84e-cf2b37f495c0",
           "professor": "c3fa0565-50da-43fc-b540-7c7257e192c2",
           "postDate": "2026-12-22T01:34:19.254Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Sophomore",
+          "courseType": "Elective",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Bobby! Bobby. Bob. Honestly, I am so confused why people have low ratings for him. I really fw Bobby. Firstly, he makes class actually enjoyable. Instead of just sitting there while you watch your professor read some slides, he is very engaging. He had such an interesting personality that it\u2019s hard to not like him. He is also very understanding. In my case, I had gone through something in the middle of the semester and had to miss a few weeks of class, nonetheless I communicated and he was really understanding! The material is a bit difficult to remember but honestly so interesting. I really enjoyed this class. This class was for my minor so if you guys are looking for someone I totally recommend him!! He\u2019s also like the smartest person in the world? Not even trying to glaze but this man is pretty damn smart I wonder why he\u2019s at Cal Poly knowing the administration obviously doesn\u2019t care about their staff or students.",
+          "tags": [
+            "High In-Person Availability",
+            "Honor DRC Accommodations"
+          ],
+          "anonymousIdentifier": "04823ec3800d8e32",
+          "id": "22ca8437-65c1-44ba-b378-3ca34c24160a",
+          "professor": "c3fa0565-50da-43fc-b540-7c7257e192c2",
+          "postDate": "2026-12-22T23:51:20.518Z"
         }
       ]
     }
@@ -768387,9 +769001,9 @@
     "department": "IME",
     "firstName": "Bryan",
     "lastName": "Lutz",
-    "numEvals": 10,
+    "numEvals": 11,
     "overallRating": 4,
-    "materialClear": 3.9,
+    "materialClear": 3.91,
     "studentDifficulties": 4,
     "courses": [
       "IME 144",
@@ -768403,9 +769017,10 @@
       "Fast Response Time": 2,
       "Flexible Deadline Policy": 3,
       "Flexible Grading Policy": 2,
-      "Flexible Attendance Policy": 1,
+      "Flexible Attendance Policy": 2,
       "Inflexible Attendance Policy": 1,
-      "Inflexible Deadline Policy": 1
+      "Inflexible Deadline Policy": 2,
+      "Class Handouts": 1
     },
     "reviews": {
       "IME 144": [
@@ -768553,6 +769168,24 @@
           "id": "8c8a4e14-63cb-49cf-af83-11eb22a57f95",
           "professor": "ce650533-6d2d-45e9-abe4-8a46c18a1bf9",
           "postDate": "2026-12-14T04:06:34.944Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Lutz is a cool dude. He\u2019s really approachable and I hope to have another class with him. He doesn\u2019t particularly try to figure out who anyone is, but is eager to answer questions nonetheless. The in-class lectures felt fast and kinda impromptu but we learned enough to get the homework assignments done. The hw is done in class anyways, so he\u2019s there to answer questions and help with anything. He knows what he\u2019s doing and shows shortcuts where he can to make life easier and explain how it would be done in the industry. He also connects this class to the machining class IME 1143 to help relate ideas across courses and help students gain a better understanding. This class is overall easy, especially if you\u2019ve had CAD experience before in another software. If you finish early, he\u2019s cool with students just walking out, no need to stay the full 3 hours if you don\u2019t need to. Also he doesn\u2019t care if you show up late, he\u2019s late half the time and will just leave for a little bit to help other professors or shop techs mid-class.",
+          "tags": [
+            "Class Handouts",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "a530b79eaedc47a7",
+          "id": "e8123079-09b0-44b1-98db-063640939034",
+          "professor": "ce650533-6d2d-45e9-abe4-8a46c18a1bf9",
+          "postDate": "2026-12-23T04:37:36.426Z"
         }
       ],
       "IME 1141": [
@@ -771735,10 +772368,10 @@
     "department": "IME",
     "firstName": "Trian",
     "lastName": "Georgeou",
-    "numEvals": 34,
-    "overallRating": 3.65,
-    "materialClear": 3.76,
-    "studentDifficulties": 3.72,
+    "numEvals": 35,
+    "overallRating": 3.66,
+    "materialClear": 3.77,
+    "studentDifficulties": 3.73,
     "courses": [
       "IME 140",
       "IME 142",
@@ -771753,12 +772386,13 @@
       "Inflexible Attendance Policy": 6,
       "High In-Person Availability": 2,
       "Inflexible Deadline Policy": 4,
-      "Uploads Slides": 6,
+      "Uploads Slides": 7,
       "Fast Response Time": 2,
-      "Flexible Attendance Policy": 1,
+      "Flexible Attendance Policy": 2,
       "Inflexible Grading Policy": 1,
       "No Breaks During Lecture": 2,
-      "Supplemental Study Material": 1
+      "Supplemental Study Material": 1,
+      "Class Handouts": 1
     },
     "reviews": {
       "IME 140": [
@@ -772241,6 +772875,24 @@
           "id": "6638475e-1b82-4e4d-b6a7-737d8d978426",
           "professor": "cf9327f9-d768-40d7-8408-9beed4ece604",
           "postDate": "2026-12-22T13:47:19.380Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Very cool professor. This was a fairly easy class: take-home quizzes, a 50-minute lecture every week, and multiple-choice exams. The midterm and final were 50-question multiple-choice, and he gave many of the answers explicitly in the lectures. Also, you can study the quizzes because many of those questions pop up on the exam almost word for word.",
+          "tags": [
+            "Uploads Slides",
+            "Class Handouts",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "08e7c88397ceb493",
+          "id": "d2803bc2-093f-4b03-99aa-eecedfb9e0a7",
+          "professor": "cf9327f9-d768-40d7-8408-9beed4ece604",
+          "postDate": "2026-12-22T23:09:45.581Z"
         }
       ]
     }
@@ -772304,10 +772956,10 @@
     "department": "CHEM",
     "firstName": "Francesco",
     "lastName": "Contu",
-    "numEvals": 176,
-    "overallRating": 2.86,
+    "numEvals": 177,
+    "overallRating": 2.87,
     "materialClear": 2.73,
-    "studentDifficulties": 2.82,
+    "studentDifficulties": 2.83,
     "courses": [
       "CHEM 111",
       "CHEM 124",
@@ -772321,12 +772973,12 @@
       "CHEM 1120"
     ],
     "tags": {
-      "High In-Person Availability": 26,
-      "Fast Response Time": 18,
-      "Uploads Slides": 15,
-      "Flexible Deadline Policy": 8,
+      "High In-Person Availability": 27,
+      "Fast Response Time": 19,
+      "Uploads Slides": 16,
+      "Flexible Deadline Policy": 9,
       "Class Handouts": 30,
-      "Supplemental Study Material": 19,
+      "Supplemental Study Material": 20,
       "Flexible Grading Policy": 3,
       "Honor DRC Accommodations": 3,
       "Inflexible Grading Policy": 4,
@@ -774769,6 +775421,26 @@
           "id": "a71b03ab-b1fd-4502-b7da-40f2d45321dc",
           "professor": "cfe1c763-58a1-42e9-b0bc-b5b521d520b8",
           "postDate": "2026-12-19T20:33:23.929Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Dr. Contu has his ups and downs but he is overall a really great professor who is funny and truly does want to get to know you and succeed in his class. This is how he gives you the best opportunities to pass his class and get an A:\n\n1. He is always available and has 3-5 office hours a week where you can talk to him. \n2. He gives plenty of worksheets for each lecture that are exactly with what we just talked about for more practice.\n3. He always asks after each thing he explains if you have any questions or if you need anything explained.\n4. He gives extra credit a couple times in the semester.\n5. His weekly quizzes are online and you get 2 attempts to take it. You can go to his office hours while you take it in there too and ask questions.\n6. He extends deadlines whenever you ask or need an extension\n7. He responds extremely quick to any emails or questions you have.\n\nWhere people go wrong is they don't ask questions and stay silent. Many honestly don't pay attention in his class and it clearly shows in a lot of the student's scores or when they can't explain what anything means and can only tell you the answer. I never took AP CHEM in high school and hadn't taken chem in 4 years and this class was not difficult at all but I still needed to study a lot, ask questions, and go to office hours. Some make fun of his accent and ignore the content that he is actually trying to articulate. His accent is not bad at all compared to what people say and you just need to listen. I understand he can be scary and will yell and can be very intimidating, but if you don't ask and don't actually learn who he is and he doesn't know who you are, then you are set up to not do as well as you can. He likes people that participate, ask questions, and work hard because if you aren't there to take the class seriously, he will not take you seriously either.",
+          "tags": [
+            "High In-Person Availability",
+            "Fast Response Time",
+            "Flexible Deadline Policy",
+            "Uploads Slides",
+            "Supplemental Study Material"
+          ],
+          "anonymousIdentifier": "12763722dfcf2c13",
+          "id": "844f2187-fcb3-4681-ab8b-0b3e5b6d5c19",
+          "professor": "cfe1c763-58a1-42e9-b0bc-b5b521d520b8",
+          "postDate": "2026-12-23T05:40:43.794Z"
         }
       ]
     }
@@ -788727,10 +789399,10 @@
     "department": "ME",
     "firstName": "Melinda",
     "lastName": "Keller",
-    "numEvals": 188,
-    "overallRating": 1.77,
-    "materialClear": 2.02,
-    "studentDifficulties": 1.73,
+    "numEvals": 189,
+    "overallRating": 1.78,
+    "materialClear": 2.03,
+    "studentDifficulties": 1.74,
     "courses": [
       "ME 347",
       "CE 204",
@@ -788745,24 +789417,25 @@
       "ME 341",
       "AERO 540",
       "ME 448",
-      "ME 2211"
+      "ME 2211",
+      "ME 2204"
     ],
     "tags": {
       "Fast Response Time": 7,
-      "Class Handouts": 7,
+      "Class Handouts": 8,
       "Honor DRC Accommodations": 2,
       "Inflexible Attendance Policy": 5,
       "Inflexible Deadline Policy": 5,
       "Inflexible Grading Policy": 8,
-      "Flexible Attendance Policy": 2,
+      "Flexible Attendance Policy": 3,
       "Does Not Use Canvas": 6,
       "Pop Quizzes": 6,
       "Uploads Slides": 2,
       "No Breaks During Lecture": 2,
-      "Flexible Grading Policy": 1,
-      "High In-Person Availability": 8,
+      "Flexible Grading Policy": 2,
+      "High In-Person Availability": 9,
       "Supplemental Study Material": 2,
-      "Flexible Deadline Policy": 1,
+      "Flexible Deadline Policy": 2,
       "Recorded Lectures": 1
     },
     "reviews": {
@@ -791227,6 +791900,28 @@
           "id": "5f9ac66a-b8bb-49eb-8f66-148a817ab8db",
           "professor": "d5a1a1b7-e9a7-4a71-8b26-5d2ad486b415",
           "postDate": "2026-12-08T01:37:20.768Z"
+        }
+      ],
+      "ME 2204": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Her class is very easy; her tests are very hard. There's always an unexpected twist on a problem that you didn't prepare for, and it messes up your flow, especially when you're already stressed during a test. However, she gives an insane amount of partial credit and grades on a curve. So if you use the correct formulas, correct process, but get the wrong number somwhere, you still might get like a 3/5 or 4/5 on a problem. She explained things very well in class, and her office hours were very helpful.",
+          "tags": [
+            "High In-Person Availability",
+            "Class Handouts",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "08e7c88397ceb493",
+          "id": "668d42eb-420e-40c7-a039-fa6efa66f2f3",
+          "professor": "d5a1a1b7-e9a7-4a71-8b26-5d2ad486b415",
+          "postDate": "2026-12-22T22:58:51.735Z"
         }
       ]
     }
@@ -825813,7 +826508,7 @@
     "department": "MATH",
     "firstName": "Sean",
     "lastName": "Gasiorek",
-    "numEvals": 61,
+    "numEvals": 62,
     "overallRating": 3.78,
     "materialClear": 3.84,
     "studentDifficulties": 3.79,
@@ -825825,17 +826520,19 @@
       "MATH 241",
       "MATH 244",
       "MATH 1262",
-      "MATH 3680"
+      "MATH 3680",
+      "MATH 2031"
     ],
     "tags": {
-      "High In-Person Availability": 15,
+      "High In-Person Availability": 16,
       "Fast Response Time": 13,
       "No Breaks During Lecture": 5,
-      "Flexible Attendance Policy": 3,
+      "Flexible Attendance Policy": 4,
       "Supplemental Study Material": 3,
       "Flexible Deadline Policy": 1,
       "Class Handouts": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 1,
+      "Inflexible Deadline Policy": 1
     },
     "reviews": {
       "MATH 112": [
@@ -826687,6 +827384,26 @@
           "id": "37855ef8-1941-4be2-b885-95bdc1e1ba0c",
           "professor": "e0175751-ca70-45f8-bfbe-0dc73549597a",
           "postDate": "2026-12-08T02:23:40.713Z"
+        }
+      ],
+      "MATH 2031": [
+        {
+          "grade": "B",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Gasiorek is the best math professor I have had here in my time here at Cal Poly. This is a hard class, you have to learn a whole new way of thinking about math, and switching from procedural work to having to be creative with math to prove a conjecture. He makes it easy though. He presents very clearly in class, everything is laid out precisely from the beginning so that there are no surprises, he's a very enthusiastic lecturer and makes your questions feel valuable when you ask them. His quizzes aren't too hard, but the second midterm and final were pretty tricky for me. If you have the ability to take a class with Sean Gasiorek, take it. He is the goat.",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "High In-Person Availability"
+          ],
+          "anonymousIdentifier": "257a322b1449f143",
+          "id": "fd8e3e02-b858-4270-a637-b259cecf7339",
+          "professor": "e0175751-ca70-45f8-bfbe-0dc73549597a",
+          "postDate": "2026-12-23T05:09:55.334Z"
         }
       ]
     }
@@ -832849,28 +833566,29 @@
     "department": "PHIL",
     "firstName": "Francisco",
     "lastName": "Fernflores",
-    "numEvals": 30,
-    "overallRating": 3.25,
-    "materialClear": 3.36,
-    "studentDifficulties": 3.25,
+    "numEvals": 31,
+    "overallRating": 3.27,
+    "materialClear": 3.38,
+    "studentDifficulties": 3.27,
     "courses": [
       "PHIL 230",
       "PHIL 231",
       "PHIL 321",
       "PHIL 241",
-      "PHIL 421"
+      "PHIL 421",
+      "PHIL 3321"
     ],
     "tags": {
       "Inflexible Attendance Policy": 3,
       "Honor DRC Accommodations": 4,
       "Uploads Slides": 1,
-      "Class Handouts": 2,
+      "Class Handouts": 3,
       "Supplemental Study Material": 1,
       "Recorded Lectures": 1,
       "Zoom Office Hours": 1,
       "Fast Response Time": 1,
       "High In-Person Availability": 1,
-      "Flexible Grading Policy": 1
+      "Flexible Grading Policy": 2
     },
     "reviews": {
       "PHIL 230": [
@@ -833273,6 +833991,25 @@
           "id": "f6a827a3-03ae-46d6-9c4c-2c8941dfd02e",
           "professor": "e1cd6c19-e228-46dc-86b1-16b4ba747eba",
           "postDate": "Fri Sep 15 2023 04:22:50 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "PHIL 3321": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Before taking this class, I wasn't super excited about it since it's required for my major and wasn't a class I would've signed up for otherwise. I was pleasantly suprised that this ended up being my favorite class of the whole semester, as I found it incredibly interesting and I was able to do really well in it. This is the second class I've taken with Professor Fernflores, and it's like he has this magical ability to take topics that would otherwise be boring and difficult and make them interesting and comprehensible. I really appreciated that he implemented lots of feminist perspectives to the philosophy of science, and that I could understand everything without having much of a background in STEM.",
+          "tags": [
+            "Class Handouts",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "dd6007c65f9cbc44",
+          "id": "96907dd5-939b-48c3-87c3-ef11f5b6bbb3",
+          "professor": "e1cd6c19-e228-46dc-86b1-16b4ba747eba",
+          "postDate": "2026-12-22T23:57:21.419Z"
         }
       ]
     }
@@ -838167,7 +838904,7 @@
     "department": "PHYS",
     "firstName": "Mark",
     "lastName": "Brazier",
-    "numEvals": 20,
+    "numEvals": 21,
     "overallRating": 3.91,
     "materialClear": 3.94,
     "studentDifficulties": 3.91,
@@ -838547,6 +839284,19 @@
           "id": "8af79a0f-d09c-487c-bad8-dc7c7bdd74f4",
           "professor": "e2cb7660-4480-40ae-a033-d7d74ab164b3",
           "postDate": "2026-12-19T19:15:01.042Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Very good in lecture at explaining concepts while also being fun to listen to. Weekly hws are very manageable and doing them will prepare you very well for the weekly quiz. Midterms and final are all related to content covered in lecture, difficult but very achievable. Also had him for lab where he was great, would also put in the effort to go over the labs beforehand and edit them as they were new and not great with the semester switch. If I was taking physics 2 I would absolutely take it with him.",
+          "anonymousIdentifier": "670d0cfa10f4339e",
+          "id": "81129702-9833-4380-a803-30dd9887ab8a",
+          "professor": "e2cb7660-4480-40ae-a033-d7d74ab164b3",
+          "postDate": "2026-12-22T23:34:19.305Z"
         }
       ]
     }
@@ -852973,18 +853723,20 @@
     "department": "CE",
     "firstName": "Radhavi",
     "lastName": "Samarakoon",
-    "numEvals": 2,
-    "overallRating": 2,
-    "materialClear": 1,
-    "studentDifficulties": 2.5,
+    "numEvals": 3,
+    "overallRating": 2.33,
+    "materialClear": 1.67,
+    "studentDifficulties": 2.67,
     "courses": [
       "CE 3381",
       "CE 4481"
     ],
     "tags": {
       "Honor DRC Accommodations": 1,
-      "Uploads Slides": 1,
-      "No Breaks During Lecture": 1
+      "Uploads Slides": 2,
+      "No Breaks During Lecture": 1,
+      "Class Handouts": 1,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "CE 3381": [
@@ -853019,6 +853771,24 @@
           "id": "36f24996-96f7-4304-a9b9-9f0a8e1df79a",
           "professor": "e7048c08-5bb7-4601-91bb-43ff4844b705",
           "postDate": "2026-12-17T21:06:33.047Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Elective",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Decent for being a new prof to the department. I felt that I understood what was being taught most of the time. She is very helpful in office hours and responds to emails in a timely manner. She also loves Polytime because she was lowkey late to class a good number of times. Breaks of 5-10 minutes were always provided at the halfway mark for the ~2 hour lectures. Homework was graded on completion. I think there is a high expectation to memorize the content off the slides. She puts conceptual questions on the quizzes and exams, and there was always a few I didn't know because I didn't study that corner of the room. It was a bit rough because they were worth a lot on the midterm. The final was cumulative with emphasis on the second half of the semester, but because of the dilemma with conceptual assessment, it was pretty tough gauging what would most likely be on the exam. I ended up studying bullet points that ended up being wasted space in my brain. I sacrificed math for concepts, and it made the final a lot harder than the midterm. Everyone was basically in the same boat. There was likely a curve, a redistribution of weighting, or a low grade drop at the end. - AUM",
+          "tags": [
+            "Uploads Slides",
+            "Class Handouts",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "49c0c9385155006b",
+          "id": "5585995d-8a1e-42f3-832c-db68f8f8f762",
+          "professor": "e7048c08-5bb7-4601-91bb-43ff4844b705",
+          "postDate": "2026-12-23T00:22:42.363Z"
         }
       ]
     }
@@ -856093,20 +856863,22 @@
     "department": "TH",
     "firstName": "Maddie",
     "lastName": "Williams",
-    "numEvals": 3,
+    "numEvals": 4,
     "overallRating": 4,
-    "materialClear": 3.67,
+    "materialClear": 3.75,
     "studentDifficulties": 4,
     "courses": [
       "TH 305",
-      "TH 210"
+      "TH 210",
+      "TH 3305"
     ],
     "tags": {
       "Zoom Office Hours": 1,
-      "Flexible Attendance Policy": 1,
+      "Flexible Attendance Policy": 2,
       "Recorded Lectures": 1,
       "Honor DRC Accommodations": 1,
-      "Uploads Slides": 1
+      "Uploads Slides": 2,
+      "High In-Person Availability": 1
     },
     "reviews": {
       "TH 305": [
@@ -856158,6 +856930,26 @@
           "id": "ad20a40f-165e-4618-b330-128dd8da641a",
           "professor": "e79b36c4-b214-4fa0-b50f-1585374b1944",
           "postDate": "Tue Jul 21 2026 20:49:19 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "TH 3305": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "One discussion a week. Very chill professor. She grades very kindly. Easy and fun course. There is a midterm and a final 12-page paper.",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "High In-Person Availability"
+          ],
+          "anonymousIdentifier": "08e7c88397ceb493",
+          "id": "23c71dea-21c9-4ab7-8db0-5f36cf1fbdcd",
+          "professor": "e79b36c4-b214-4fa0-b50f-1585374b1944",
+          "postDate": "2026-12-22T23:02:29.481Z"
         }
       ]
     }
@@ -873401,13 +874193,14 @@
     "department": "CSC",
     "firstName": "Ka Yaw",
     "lastName": "Teo",
-    "numEvals": 27,
-    "overallRating": 2.56,
-    "materialClear": 2.33,
-    "studentDifficulties": 2.85,
+    "numEvals": 28,
+    "overallRating": 2.61,
+    "materialClear": 2.39,
+    "studentDifficulties": 2.89,
     "courses": [
       "CSC 248",
-      "CSC 349"
+      "CSC 349",
+      "CSC 3449"
     ],
     "tags": {
       "Flexible Attendance Policy": 8,
@@ -873857,6 +874650,21 @@
           "id": "d9538525-4b5f-4ea0-86ff-dd28da623c5b",
           "professor": "ed20ddc9-60f2-4852-a509-97a410e67413",
           "postDate": "Fri Jun 05 2026 06:48:54 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "CSC 3449": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Loved KYT and this class. You can tell he really loves teaching and algorithms and gets very excited in lecture. Assigns labs and hws roughly every week which you have a week to do and are good at making sure you understand and can apply the content from lecture. There aren't any quizzes, just the two midterms and final which is kind of nice but also means that I didn't really have any idea of what to expect going into the first midterm which was scary. Very helpful in office hours and fun to talk to, had multiple chats with him about theory.",
+          "anonymousIdentifier": "670d0cfa10f4339e",
+          "id": "c9fb90a3-a0a5-4f9f-beaa-f963a9d40919",
+          "professor": "ed20ddc9-60f2-4852-a509-97a410e67413",
+          "postDate": "2026-12-22T23:24:23.586Z"
         }
       ]
     }
@@ -922181,20 +922989,21 @@
     "department": "ENVE",
     "firstName": "Kris",
     "lastName": "Isaacson",
-    "numEvals": 6,
-    "overallRating": 3.83,
-    "materialClear": 4,
-    "studentDifficulties": 3.83,
+    "numEvals": 7,
+    "overallRating": 3.71,
+    "materialClear": 3.71,
+    "studentDifficulties": 3.71,
     "courses": [
       "ENVE 331",
       "CE 331",
-      "ENVE 2331"
+      "ENVE 2331",
+      "ENVE 3434"
     ],
     "tags": {
       "Recorded Lectures": 3,
-      "Fast Response Time": 1,
+      "Fast Response Time": 2,
       "Flexible Deadline Policy": 1,
-      "Uploads Slides": 2,
+      "Uploads Slides": 3,
       "Flexible Attendance Policy": 1,
       "High In-Person Availability": 1,
       "Supplemental Study Material": 1
@@ -922299,6 +923108,25 @@
           "id": "c3923213-e2b2-4116-bd48-5b5af7573459",
           "professor": "f96d9470-2f04-4a5c-863c-ce3f279580fe",
           "postDate": "2026-12-16T01:01:16.712Z"
+        }
+      ],
+      "ENVE 3434": [
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 3,
+          "rating": "I have super mixed opinion on Isaacson and I honestly think its all pretty subject to change but wow this was a frustrating class. Isaacson is genuinely a great guy, he's super friendly and helpful in office hours and he does truly wish the best for his students and want them to succeed, but his lectures are absurdly scattered, unorganized, and hard to follow. A solid chunk of the material covered in this class is a review of what used to be CHEM 125 and 126, and even though I solidly understood the material as a freshman in those chem classes I found myself confused in this class. He would very consistently make mistakes on the slides or in his lectures so you never knew if your notes were a valid study reference when looking back before midterms/ the final. Even on the practice midterm answer keys/ provided equation sheets there would be mistakes/ inconsistencies. I'll give some leeway for the lab this semester since it is the first time this class has been taught so there was a lot to figure out and I think he was doing his best. I hope that this class gets better with time, and I honestly think it will, so don't be too discouraged. He's very accommodating and was understanding with us as he knew we were also adjusting to the new curriculum. Overall, Isaacson is a new professor and I can empathize with him as he had to rewrite entire classes so early in his time at Poly bc of the semester switch, unfortunately this did bleed into the way this course was taught as lectures often felt rushed, disorganized, or unprepared.",
+          "tags": [
+            "Fast Response Time",
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "1fb0e98252e5e8e3",
+          "id": "991390c1-a7d4-44cc-b87f-e4621d1301c2",
+          "professor": "f96d9470-2f04-4a5c-863c-ce3f279580fe",
+          "postDate": "2026-12-23T01:39:18.342Z"
         }
       ]
     }
@@ -932260,7 +933088,7 @@
     "department": "MATH",
     "firstName": "Bryce",
     "lastName": "Jenkin",
-    "numEvals": 247,
+    "numEvals": 248,
     "overallRating": 3.33,
     "materialClear": 3.36,
     "studentDifficulties": 3.25,
@@ -932291,7 +933119,7 @@
       "Uploads Slides": 5,
       "Recorded Lectures": 5,
       "Flexible Grading Policy": 1,
-      "No Breaks During Lecture": 5,
+      "No Breaks During Lecture": 6,
       "Flexible Attendance Policy": 7,
       "Pop Quizzes": 1
     },
@@ -935429,6 +936257,22 @@
           "id": "9990cbce-edf9-49a3-92c3-96d605bd30b4",
           "professor": "fad73f10-0664-4df9-91f3-d91210f3a26b",
           "postDate": "2026-12-09T06:16:12.252Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "JENKINS IS SO FUNNY, his class is genuinely so enjoyable and he teaches through jokes. He tries to come up with funny analogies for the lessons that make it more relatable and easier to remember. That being said, this class is a COMMITMENT. Even with attending the workshop and office hours every week, this class was rough. I was used to getting straight A\u2019s, but I\u2019m so proud of this B. Almost everyone failed the first midterm\u2014 as long as you take his recommendations seriously and lock in hard, you can make up for it. There is a quiz every Friday that is the same difficulty as the homework, so DO THE HOMEWORK, but the lowest quiz grade is dropped which helps. The 3 exams are each only about 6 questions, usually with multiple parts, and he is good with giving partial credit, but many students struggled with running out of time. My recommendation is to GO TO OFFICE HOURS; this class is so much better when he knows who you are and he may even make fun of you in class to show his love. He\u2019s really a chill guy who knows what he\u2019s talking about and is trying to help you as much as he can, you just have to talk to him. Reach out to him if you are struggling. He truly cares about his students and wants to get to know you, so office hours are a fun hangout even if you don\u2019t need the extra help.",
+          "tags": [
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "a530b79eaedc47a7",
+          "id": "25007aad-13d3-445f-a580-54f5fcc0be33",
+          "professor": "fad73f10-0664-4df9-91f3-d91210f3a26b",
+          "postDate": "2026-12-23T03:48:41.063Z"
         }
       ]
     }
