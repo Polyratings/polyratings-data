@@ -93024,7 +93024,7 @@
     "department": "ME",
     "firstName": "Ed",
     "lastName": "Louis",
-    "numEvals": 1,
+    "numEvals": 2,
     "overallRating": 4,
     "materialClear": 4,
     "studentDifficulties": 4,
@@ -93056,6 +93056,19 @@
           "id": "719de523-3650-465c-90bc-c22397d35be1",
           "professor": "173ecc68-0f27-4652-b11c-05a28a7ae6fb",
           "postDate": "2026-12-10T22:11:33.784Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Louis was great and he was a good mix up from some other ME professors I've had in the past. He definitely knew the technical aspects behind everything in the Shigley textbook, but I enjoyed how he always knew how to relate it to some real-world examples. His midterms and finals were a little challenging, but he gave a lot of hints beforehand of what to expect. The lab project felt like a piece of cake which makes sense because it was made for a quarter instead of an entire semester. Overall, he's super chill and class was not too bad.",
+          "anonymousIdentifier": "538c1a7939ccb20d",
+          "id": "cc85e77c-4890-4a9c-9f2a-a233934ef2ac",
+          "professor": "173ecc68-0f27-4652-b11c-05a28a7ae6fb",
+          "postDate": "2026-12-25T20:18:58.482Z"
         }
       ]
     }
@@ -149251,10 +149264,10 @@
     "department": "BIO",
     "firstName": "Elizabeth",
     "lastName": "Sharpe",
-    "numEvals": 9,
-    "overallRating": 2.89,
+    "numEvals": 10,
+    "overallRating": 2.9,
     "materialClear": 3,
-    "studentDifficulties": 2.77,
+    "studentDifficulties": 2.79,
     "courses": [
       "BIO 1151",
       "BIO 1161"
@@ -149262,7 +149275,7 @@
     "tags": {
       "Zoom Office Hours": 4,
       "Honor DRC Accommodations": 3,
-      "Uploads Slides": 6,
+      "Uploads Slides": 7,
       "Fast Response Time": 2,
       "Class Handouts": 3,
       "No Breaks During Lecture": 5,
@@ -149422,6 +149435,22 @@
           "id": "c92758e9-8bef-41e4-b45d-ebad809beae7",
           "professor": "273ef58a-8c72-4494-9a0e-c5dcef265517",
           "postDate": "2026-12-24T17:13:11.478Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "I felt like this is a very standard bio lecture and what I would expect out of any uni-level science class. Her canvas is nicely organized and is super helpful with reviewing past and future content. While it can be confusing at times and her exams can be hard, I think they are fair and cover what she talks about in class. That being said, it's super important to go to class and take notes on basically everything she says, because all of it is fair game on the midterms and finals. The notes are what I used for studying and it carried me.",
+          "tags": [
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "7f033f3be32dabab",
+          "id": "44d408d6-7518-4194-ac8d-593c6a6ba591",
+          "professor": "273ef58a-8c72-4494-9a0e-c5dcef265517",
+          "postDate": "2026-12-25T21:28:31.466Z"
         }
       ],
       "BIO 1161": [
@@ -770032,10 +770061,10 @@
     "department": "MATH",
     "firstName": "Robert",
     "lastName": "Lopez",
-    "numEvals": 39,
-    "overallRating": 3.46,
-    "materialClear": 3.47,
-    "studentDifficulties": 3.6,
+    "numEvals": 40,
+    "overallRating": 3.45,
+    "materialClear": 3.43,
+    "studentDifficulties": 3.59,
     "courses": [
       "MATH 143",
       "MATH 244",
@@ -770053,9 +770082,9 @@
       "Uploads Slides": 13,
       "No Breaks During Lecture": 10,
       "Fast Response Time": 8,
-      "Flexible Attendance Policy": 17,
+      "Flexible Attendance Policy": 18,
       "Flexible Grading Policy": 7,
-      "Class Handouts": 1,
+      "Class Handouts": 2,
       "Zoom Office Hours": 2,
       "Inflexible Deadline Policy": 1
     },
@@ -770624,6 +770653,23 @@
           "id": "22fce0cb-8586-4257-ba5b-c04c105f798c",
           "professor": "cdb163d8-97a4-4ad4-a97c-1cc85e8ee7bb",
           "postDate": "2026-10-29T04:54:37.968Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 3,
+          "rating": "This class can be kinda hard depending on how you feel about calc, and if you aren't super confident in the subject doing supplemental practice outside of class helps. I feel like he taught a lot of like how certain theories and laws are derived, and while it's insightful, it didn't help on the homework, weekly quizzes, and midterms. However, the textbook problems were the same difficulty level as the exams. His teaching style is fast paced and a bit confusing, but I think overall it's a chill class.",
+          "tags": [
+            "Class Handouts",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "7f033f3be32dabab",
+          "id": "63a9ff31-92dd-434b-aa4e-fe5bde869af5",
+          "professor": "cdb163d8-97a4-4ad4-a97c-1cc85e8ee7bb",
+          "postDate": "2026-12-25T21:18:12.732Z"
         }
       ],
       "MATH 1265": [
