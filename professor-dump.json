@@ -270493,7 +270493,7 @@
     "department": "COMS",
     "firstName": "Martin",
     "lastName": "Mehl",
-    "numEvals": 304,
+    "numEvals": 305,
     "overallRating": 2.48,
     "materialClear": 2.45,
     "studentDifficulties": 2.54,
@@ -270518,7 +270518,7 @@
       "Inflexible Deadline Policy": 5,
       "Inflexible Grading Policy": 5,
       "Flexible Attendance Policy": 2,
-      "Honor DRC Accommodations": 3,
+      "Honor DRC Accommodations": 4,
       "Recorded Lectures": 5,
       "Fast Response Time": 9,
       "Supplemental Study Material": 3,
@@ -274326,6 +274326,22 @@
           "id": "2487ceab-84b6-48bb-93a9-b447ea3ff223",
           "professor": "4657585a-880a-430a-95b7-91b367520bc7",
           "postDate": "2026-12-23T06:32:40.302Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "He is a really smart guy who is clearly passionate about what he is teaching. However, he tries so hard to be clear, that sometimes he over-explains stuff to the point where you don\u2019t actually understand anything. He definitely wants you to succeed, and will happily answer any questions you have. Workload fluctuates a lot, but overall a pretty chill class. It got cancelled a lot so we could have \u201cwork days.\u201d His lectures were fun and I enjoyed class when we had it. I think what he teaches is actually very applicable to the real world and the class itself was pretty helpful.",
+          "tags": [
+            "Honor DRC Accommodations"
+          ],
+          "anonymousIdentifier": "e008938f24a61c3f",
+          "id": "c549a6e5-33cb-4bed-a9ce-d489cf871e9e",
+          "professor": "4657585a-880a-430a-95b7-91b367520bc7",
+          "postDate": "2026-12-26T19:55:52.388Z"
         }
       ]
     }
@@ -531922,10 +531938,10 @@
     "department": "ENGL",
     "firstName": "Ethan",
     "lastName": "Powers",
-    "numEvals": 36,
-    "overallRating": 4,
-    "materialClear": 3.88,
-    "studentDifficulties": 4,
+    "numEvals": 37,
+    "overallRating": 3.92,
+    "materialClear": 3.83,
+    "studentDifficulties": 3.95,
     "courses": [
       "ENGL 134",
       "ENGL 145",
@@ -531933,11 +531949,11 @@
     ],
     "tags": {
       "Fast Response Time": 10,
-      "Flexible Attendance Policy": 16,
-      "Flexible Deadline Policy": 19,
+      "Flexible Attendance Policy": 17,
+      "Flexible Deadline Policy": 20,
       "Flexible Grading Policy": 12,
       "High In-Person Availability": 7,
-      "Zoom Office Hours": 8,
+      "Zoom Office Hours": 9,
       "Inflexible Attendance Policy": 1,
       "Does Not Use Canvas": 1,
       "Honor DRC Accommodations": 3,
@@ -532551,6 +532567,24 @@
           "id": "917b408a-32bc-4d7d-8a52-ab4054b50807",
           "professor": "88df8ef9-0ce6-4361-9380-3551449fa99e",
           "postDate": "2026-12-10T02:48:02.902Z"
+        },
+        {
+          "grade": "N/A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 1,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 2,
+          "rating": "Pretty chill professor and really easy class but grades very subjectively.",
+          "tags": [
+            "Zoom Office Hours",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "b2f70ea15bc0d6fa",
+          "id": "48a1fc79-5b76-4b48-b7ca-f6cf7107fab4",
+          "professor": "88df8ef9-0ce6-4361-9380-3551449fa99e",
+          "postDate": "2026-12-26T21:22:01.058Z"
         }
       ]
     }
@@ -797474,21 +797508,22 @@
     "department": "POLS",
     "firstName": "Chris",
     "lastName": "Nelson",
-    "numEvals": 7,
-    "overallRating": 3,
-    "materialClear": 2.57,
-    "studentDifficulties": 2.85,
+    "numEvals": 8,
+    "overallRating": 3.13,
+    "materialClear": 2.5,
+    "studentDifficulties": 2.99,
     "courses": [
       "POLS 351",
       "POLS 3351"
     ],
     "tags": {
-      "Uploads Slides": 5,
+      "Uploads Slides": 6,
       "Inflexible Attendance Policy": 2,
       "Inflexible Deadline Policy": 1,
       "No Breaks During Lecture": 3,
       "Flexible Deadline Policy": 1,
-      "Supplemental Study Material": 1
+      "Supplemental Study Material": 1,
+      "Flexible Grading Policy": 1
     },
     "reviews": {
       "POLS 351": [
@@ -797610,6 +797645,23 @@
           "id": "05e95927-4da5-4775-9234-ce028fd86edb",
           "professor": "d6944c40-4f96-4eb4-9c61-b4ae421247c8",
           "postDate": "2026-12-25T01:23:57.725Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 4,
+          "rating": "This was the most boring class ever but also the easiest. Prof. Nelson will have you read his lectures before class and supplemental stories to go along with them. Definitely read the stories because you discuss them in class. There is a group project that you work on sporadically but it comes together easily through your memo assignment. The tests are all free response and he is just looking for understanding so it is easy to get points. The lectures are boring but if you show up for all of them this is a really easy class",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "59051dc10563e68b",
+          "id": "a3f65379-e239-47d9-916f-d8a55b5a57a4",
+          "professor": "d6944c40-4f96-4eb4-9c61-b4ae421247c8",
+          "postDate": "2026-12-26T15:20:35.777Z"
         }
       ]
     }
@@ -806571,10 +806623,10 @@
     "department": "BMED",
     "firstName": "Kristen",
     "lastName": "Cardinal",
-    "numEvals": 25,
-    "overallRating": 3.01,
-    "materialClear": 3.28,
-    "studentDifficulties": 3.02,
+    "numEvals": 26,
+    "overallRating": 3.05,
+    "materialClear": 3.31,
+    "studentDifficulties": 3.06,
     "courses": [
       "BMED 101",
       "BMED 111",
@@ -806586,7 +806638,7 @@
       "BMED 1101"
     ],
     "tags": {
-      "Inflexible Attendance Policy": 2,
+      "Inflexible Attendance Policy": 3,
       "Inflexible Deadline Policy": 3,
       "Inflexible Grading Policy": 3,
       "No Breaks During Lecture": 1,
@@ -806954,6 +807006,22 @@
           "id": "7f693382-ba23-4553-935a-c942280d499a",
           "professor": "d876bc27-4e8b-4ee8-9c01-2b5057688b55",
           "postDate": "2026-12-12T21:53:02.291Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "She\u2019s such an incredible, passionate, and sweet professor. The course was super helpful, everything we did was very purposeful and manageable, and the lectures were super fast-paced and engaging. I would highly recommend going to her office hours and chatting with her, she\u2019s super cool and a great resource.",
+          "tags": [
+            "Inflexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "e008938f24a61c3f",
+          "id": "15039169-b3e9-48d7-b505-e43e9666e5ba",
+          "professor": "d876bc27-4e8b-4ee8-9c01-2b5057688b55",
+          "postDate": "2026-12-26T20:02:01.115Z"
         }
       ]
     }
@@ -830673,7 +830741,7 @@
     "department": "MATH",
     "firstName": "Montserrat",
     "lastName": "Dabkowski",
-    "numEvals": 40,
+    "numEvals": 41,
     "overallRating": 3.83,
     "materialClear": 3.93,
     "studentDifficulties": 3.86,
@@ -830687,16 +830755,16 @@
       "MATH 1262"
     ],
     "tags": {
-      "High In-Person Availability": 14,
-      "Fast Response Time": 16,
-      "Flexible Attendance Policy": 9,
+      "High In-Person Availability": 15,
+      "Fast Response Time": 17,
+      "Flexible Attendance Policy": 10,
       "Flexible Deadline Policy": 4,
       "Supplemental Study Material": 12,
       "Flexible Grading Policy": 4,
-      "Honor DRC Accommodations": 6,
+      "Honor DRC Accommodations": 7,
       "Zoom Office Hours": 1,
       "Inflexible Grading Policy": 1,
-      "Inflexible Deadline Policy": 1
+      "Inflexible Deadline Policy": 2
     },
     "reviews": {
       "MATH 141": [
@@ -831354,6 +831422,26 @@
           "id": "e717bd9a-16b0-4ac7-94b3-ece78ec95e86",
           "professor": "e05a1368-8a4e-4f5d-9592-8e3d17092e63",
           "postDate": "2026-12-11T19:24:16.074Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Best math professor I\u2019ve ever had. She is very organized, clear, and consistent. If you ask questions, she will answer them incredibly well, and can explain things in different ways until you understand them. Even though the homework is worth hardly any points, you have to do it to practice. Some of the problems she assigned were very difficult, but she makes sure that any tests and quizzes are significantly easier. Her office hours are super helpful, and she is also willing to meet outside of them if they don\u2019t work for you. She\u2019s also pretty funny :)",
+          "tags": [
+            "High In-Person Availability",
+            "Fast Response Time",
+            "Honor DRC Accommodations",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "e008938f24a61c3f",
+          "id": "6bc467dd-c14d-400b-b490-2e686ad1364e",
+          "professor": "e05a1368-8a4e-4f5d-9592-8e3d17092e63",
+          "postDate": "2026-12-26T20:00:01.426Z"
         }
       ]
     }
@@ -842218,7 +842306,7 @@
     "department": "PHYS",
     "firstName": "Mark",
     "lastName": "Brazier",
-    "numEvals": 21,
+    "numEvals": 22,
     "overallRating": 3.91,
     "materialClear": 3.94,
     "studentDifficulties": 3.91,
@@ -842227,15 +842315,15 @@
       "PHYS 1141"
     ],
     "tags": {
-      "Flexible Attendance Policy": 13,
+      "Flexible Attendance Policy": 14,
       "Flexible Deadline Policy": 2,
-      "Uploads Slides": 14,
+      "Uploads Slides": 15,
       "High In-Person Availability": 10,
       "Fast Response Time": 11,
       "Flexible Grading Policy": 2,
-      "Class Handouts": 6,
+      "Class Handouts": 7,
       "Inflexible Deadline Policy": 1,
-      "Honor DRC Accommodations": 2
+      "Honor DRC Accommodations": 3
     },
     "reviews": {
       "PHYS 143": [
@@ -842611,6 +842699,25 @@
           "id": "81129702-9833-4380-a803-30dd9887ab8a",
           "professor": "e2cb7660-4480-40ae-a033-d7d74ab164b3",
           "postDate": "2026-12-22T23:34:19.305Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Really great professor. He explains examples very clearly and has an organized class structure. A bit impatient and lazy at times, but overall super funny and smart guy.",
+          "tags": [
+            "Honor DRC Accommodations",
+            "Uploads Slides",
+            "Class Handouts",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "e008938f24a61c3f",
+          "id": "fa53f58d-f700-478f-9035-dd1e63a29868",
+          "professor": "e2cb7660-4480-40ae-a033-d7d74ab164b3",
+          "postDate": "2026-12-26T19:51:09.099Z"
         }
       ]
     }
