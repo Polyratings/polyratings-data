@@ -209028,19 +209028,19 @@
     "department": "ARCH",
     "firstName": "Lira",
     "lastName": "Gomes",
-    "numEvals": 4,
-    "overallRating": 1.75,
-    "materialClear": 2,
-    "studentDifficulties": 1.75,
+    "numEvals": 5,
+    "overallRating": 1.8,
+    "materialClear": 1.8,
+    "studentDifficulties": 2,
     "courses": [
       "ARCH 1101"
     ],
     "tags": {
-      "High In-Person Availability": 3,
+      "High In-Person Availability": 4,
       "Uploads Slides": 4,
       "Inflexible Attendance Policy": 3,
-      "Flexible Deadline Policy": 3,
-      "Inflexible Grading Policy": 1,
+      "Flexible Deadline Policy": 4,
+      "Inflexible Grading Policy": 2,
       "Flexible Attendance Policy": 1,
       "Flexible Grading Policy": 1,
       "Zoom Office Hours": 2,
@@ -209126,6 +209126,24 @@
           "id": "0e066478-e535-4023-b178-cd644dca355c",
           "professor": "3520069b-1f18-462d-8aad-3f55bf63f129",
           "postDate": "2026-12-27T07:53:09.965Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 3,
+          "rating": "I had Lira her first year teaching at slo, so there should be some grace given in that aspect. However, Lira has made architecture, which I went into her class looking at it as a passion, into an unreachable goal that is framed as impossible for most students. Often times she would find multiple students work a laughing matter because of how much she thought it wasn't to par. I am normally someone who is fueled by all feedback even if it is harsh; however, I was only told that my work was blatantly wrong with no clarity on how to do it right. You need to really extract information out of her in order to get straightforward feedback, do not be afraid to pelt her with questions because that is the only way to get somewhat of an idea of what she wants to see. It is clear Lira is a very good architect and is very skilled in this craft, but she still needs work on how to assist kids to get there. I did appreciate how she is flexible with due dates and how she could freely discuss the realities of becoming an architect later on in one's career, but that is just about it. If you know how to joke around and poke back at her, the studio becomes bearable. Just don't get too discouraged, and find people in this studio that you like because you are all in it together.",
+          "tags": [
+            "High In-Person Availability",
+            "Inflexible Grading Policy",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "0b4a4d671d8e33e3",
+          "id": "63f0407e-29c6-4f6d-8ee1-3695a68d42f8",
+          "professor": "3520069b-1f18-462d-8aad-3f55bf63f129",
+          "postDate": "2026-12-27T21:01:28.634Z"
         }
       ]
     }
@@ -236441,10 +236459,10 @@
     "department": "SPAN",
     "firstName": "Marivel",
     "lastName": "Lozano",
-    "numEvals": 6,
-    "overallRating": 2,
-    "materialClear": 1.83,
-    "studentDifficulties": 2.5,
+    "numEvals": 7,
+    "overallRating": 1.71,
+    "materialClear": 1.71,
+    "studentDifficulties": 2.29,
     "courses": [
       "SPAN 103",
       "SPAN 202",
@@ -236452,12 +236470,15 @@
       "SPAN 2202"
     ],
     "tags": {
-      "Inflexible Attendance Policy": 1,
+      "Inflexible Attendance Policy": 2,
       "Flexible Deadline Policy": 2,
       "Flexible Grading Policy": 2,
       "Honor DRC Accommodations": 1,
       "Uploads Slides": 1,
-      "Flexible Attendance Policy": 1
+      "Flexible Attendance Policy": 1,
+      "Inflexible Deadline Policy": 1,
+      "Inflexible Grading Policy": 1,
+      "No Breaks During Lecture": 1
     },
     "reviews": {
       "SPAN 103": [
@@ -236557,6 +236578,25 @@
           "id": "6b628328-8261-4845-9f17-18d77baa5186",
           "professor": "3eb5db9a-6d17-480e-91d7-65b4cf86dac9",
           "postDate": "2026-12-18T09:30:46.137Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Elective",
+          "overallRating": 0,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 1,
+          "rating": "Lozano is a joke of a professor. Anyone who gives her 4 stars is completely missing the point of what a college education is supposed to do. A 4 star rating should mean a good professor, not an easy one. She never showed up to class, but had a really strict attendance policy. She was always 30+ minutes late to class but expected us to be there on time. She taught us nothing, we just popcorn read the textbook all class. I gained nothing in this class. She also does not respond to emails unless you cc the department chair, and I struggled to have my accommodations respected. Her whole class was just bs and will only be a waste of your time. Sure its easy but she should not be a professor given she's getting paid to do a job she simply isn't doing. Oh also, she doesn't grade anything until the last possible day. She should be fired.",
+          "tags": [
+            "Inflexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "9fe7fd3877870478",
+          "id": "d71fdd5b-4e51-4ca2-ac4e-3feafeaeab7f",
+          "professor": "3eb5db9a-6d17-480e-91d7-65b4cf86dac9",
+          "postDate": "2026-12-27T19:21:27.957Z"
         }
       ]
     }
@@ -787267,25 +787307,28 @@
     "department": "GEOG",
     "firstName": "G. Andrew",
     "lastName": "Fricker",
-    "numEvals": 6,
-    "overallRating": 2.67,
-    "materialClear": 3,
-    "studentDifficulties": 3,
+    "numEvals": 7,
+    "overallRating": 2.72,
+    "materialClear": 2.86,
+    "studentDifficulties": 2.86,
     "courses": [
       "GEOG 350",
       "GEOG 218",
       "GEOG 3328",
-      "GEOG 3350"
+      "GEOG 3350",
+      "GEOG 2218"
     ],
     "tags": {
-      "Recorded Lectures": 4,
+      "Recorded Lectures": 5,
       "Fast Response Time": 2,
-      "Flexible Attendance Policy": 2,
+      "Flexible Attendance Policy": 3,
       "No Breaks During Lecture": 1,
-      "Hybrid Option": 2,
+      "Hybrid Option": 3,
       "Zoom Office Hours": 2,
       "Uploads Slides": 1,
-      "Supplemental Study Material": 1
+      "Supplemental Study Material": 1,
+      "Honor DRC Accommodations": 1,
+      "Inflexible Deadline Policy": 1
     },
     "reviews": {
       "GEOG 350": [
@@ -787395,6 +787438,28 @@
           "id": "16067660-5547-48bf-b434-989d76a053ed",
           "professor": "d437fd69-e533-44f5-8be5-bee3dae366f8",
           "postDate": "2026-12-25T11:42:59.492Z"
+        }
+      ],
+      "GEOG 2218": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 2,
+          "rating": "I like Dr. Fricker as a person. We chit chatted a lot during class, however, this is by far the hardest and most time consuming class I've ever taken. The class consists of 12 labs, an individual final project, a group final project, presentations for both of those, a midterm, and a final. The labs take many hours to finish. If you average one a week working on it an hour or two a day then it's okay. I got a good grade in the class, but at the expense of all my other classes. It became 90% of the work I was doing, and I had 5 other classes. This class made the semester a really hard struggle but in the end maybe I'll be able to use gis skills in the future.",
+          "tags": [
+            "Hybrid Option",
+            "Recorded Lectures",
+            "Honor DRC Accommodations",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "9fe7fd3877870478",
+          "id": "9d08baf9-b264-4818-a75b-0c8ff2b17158",
+          "professor": "d437fd69-e533-44f5-8be5-bee3dae366f8",
+          "postDate": "2026-12-27T19:46:04.290Z"
         }
       ]
     }
