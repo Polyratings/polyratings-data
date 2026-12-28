@@ -748217,7 +748217,7 @@
     "department": "ES",
     "firstName": "Gabriel",
     "lastName": "Soldatenko",
-    "numEvals": 43,
+    "numEvals": 44,
     "overallRating": 2.93,
     "materialClear": 2.95,
     "studentDifficulties": 3.12,
@@ -748228,10 +748228,10 @@
       "ES 2255"
     ],
     "tags": {
-      "Pop Quizzes": 14,
-      "No Breaks During Lecture": 19,
-      "Flexible Attendance Policy": 17,
-      "Uploads Slides": 23,
+      "Pop Quizzes": 15,
+      "No Breaks During Lecture": 20,
+      "Flexible Attendance Policy": 18,
+      "Uploads Slides": 24,
       "Fast Response Time": 1,
       "Flexible Grading Policy": 1,
       "Inflexible Deadline Policy": 3,
@@ -748944,6 +748944,25 @@
           "id": "6f7c3c2b-aed6-4326-bc58-7fbfd4adf4cf",
           "professor": "c6fff02e-de89-48d5-8922-d8a512594cb5",
           "postDate": "2026-12-24T07:07:30.634Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "General Ed",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Lectures are ok, and quizzes and exams are fine if you do the reading, but could be sometimes unnecessarily hard, which was kind of annoying since your entire grade is just from tests. Reading is \u201crequired\u201d but not really necessary. Quizzes are \"pop\" quizzes but not really because he tells you the week they are and theyre at the end of class. Just look at the uploaded slides before and youll do fine",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Uploads Slides",
+            "Pop Quizzes",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "4cf1382622a917e0",
+          "id": "7dff8863-e528-4306-9966-b43f4f691ae7",
+          "professor": "c6fff02e-de89-48d5-8922-d8a512594cb5",
+          "postDate": "2026-12-28T16:02:23.623Z"
         }
       ]
     }
@@ -774680,10 +774699,10 @@
     "department": "ENGL",
     "firstName": "Sadie",
     "lastName": "Johann",
-    "numEvals": 51,
-    "overallRating": 3.5,
-    "materialClear": 3.65,
-    "studentDifficulties": 3.65,
+    "numEvals": 52,
+    "overallRating": 3.49,
+    "materialClear": 3.66,
+    "studentDifficulties": 3.66,
     "courses": [
       "ENGL 133",
       "ENGL 134",
@@ -775388,6 +775407,19 @@
           "id": "108b1c9a-f798-4173-8a89-0ff4dddbbfb8",
           "professor": "cf3c33ad-f893-4419-81d8-14e15b811d93",
           "postDate": "2026-12-16T16:29:51.952Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "General Ed",
+          "overallRating": 3,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I wanted to like this class more, but the amount of work i did for a 3 unit class was kind of ridiculous. Assignments were often unnecessarily long and just felt like busy work, and the hybrid async format just did not work for me. At one point we had two \u201cmajor assignments\u201d overlapping that we had to work on at the same time and it got confusing and overwhelming. Due dates were all over the place so i kept forgetting to turn in assignments on time, which was extra annoying bc 0.5 points were taken off for every day an assignemnt was late. I think the class wouldve been more effective if we spent more time on the major assignments that were actually interesting and more technical writing-focused than the busy work which was what i was often stressing more about",
+          "anonymousIdentifier": "4cf1382622a917e0",
+          "id": "7013bcef-8e55-4414-a606-def9ec08557e",
+          "professor": "cf3c33ad-f893-4419-81d8-14e15b811d93",
+          "postDate": "2026-12-28T16:19:29.294Z"
         }
       ]
     }
@@ -878308,26 +878340,27 @@
     "department": "CSC",
     "firstName": "Ka Yaw",
     "lastName": "Teo",
-    "numEvals": 28,
-    "overallRating": 2.61,
-    "materialClear": 2.39,
-    "studentDifficulties": 2.89,
+    "numEvals": 29,
+    "overallRating": 2.59,
+    "materialClear": 2.34,
+    "studentDifficulties": 2.93,
     "courses": [
       "CSC 248",
       "CSC 349",
       "CSC 3449"
     ],
     "tags": {
-      "Flexible Attendance Policy": 8,
+      "Flexible Attendance Policy": 9,
       "Uploads Slides": 6,
       "No Breaks During Lecture": 5,
       "High In-Person Availability": 10,
       "Fast Response Time": 3,
-      "Flexible Grading Policy": 5,
+      "Flexible Grading Policy": 6,
       "Inflexible Deadline Policy": 1,
       "Recorded Lectures": 4,
       "Supplemental Study Material": 2,
-      "Honor DRC Accommodations": 1
+      "Honor DRC Accommodations": 1,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "CSC 248": [
@@ -878780,6 +878813,24 @@
           "id": "c9fb90a3-a0a5-4f9f-beaa-f963a9d40919",
           "professor": "ed20ddc9-60f2-4852-a509-97a410e67413",
           "postDate": "2026-12-22T23:24:23.586Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I'm really not sure what these other reviews are talking about. Thiswas least learn by doing CS class I've taken so far. Yes he was very passionate and cared a lot about us & the class but  i was so confused 90% of the time he was lecturing. His lectures were basically stream of conciousness and had no logical organization to them. I feel bad saying this because he is really nice and does really care about his students, but i understood nothing he explained, even after asking questions or going to office hours i still often left confused. Even his uploaded lecture notes explaining everything were so convoluted. The class was also so much more math focused, and from what ive heard other sections (Siu or Migler) at least had them writing pseudocode. Final grade is basically vibes- your grade isnt calculated in canvas and theres a huge curve at the end that allowed me to not fail the class (average for midterms and final was in the 60s), but i think i wouldve actually LEARNED more in another section",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Flexible Grading Policy",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "4cf1382622a917e0",
+          "id": "02559442-fdb5-47c4-bc6b-f1b6e3dcff5f",
+          "professor": "ed20ddc9-60f2-4852-a509-97a410e67413",
+          "postDate": "2026-12-28T15:37:14.655Z"
         }
       ]
     }
