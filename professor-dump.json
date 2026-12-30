@@ -62416,7 +62416,7 @@
     "department": "BUS",
     "firstName": "Chris",
     "lastName": "Carr",
-    "numEvals": 249,
+    "numEvals": 250,
     "overallRating": 3.49,
     "materialClear": 3.59,
     "studentDifficulties": 3.28,
@@ -65687,6 +65687,19 @@
           "id": "afd1340c-210d-40b4-9b26-48125030f316",
           "professor": "10566fa1-e8c6-419c-967a-68057f2643f8",
           "postDate": "2026-12-26T03:22:29.366Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 3,
+          "rating": "This is THE freshman year teacher for business majors. Despite what people may say about the class itself I will admit it is the only one I have audibly laughed in because of his teaching style, and it works too! I have probably learned more in Carr's class than most classes I have taken in my entire life. Although I won't deny the workload is pretty immense and the midterms require thorough amounts of reading to attain a sufficient-at-least score. If you keep up with it though and study effectively at least a few days before each exam, it's definitely possible to get an A, it does require you to find it at least a little interesting but Carr does a pretty good job keeping you on top of that. The class was difficult to get through, yet as I am done with it, looking back I am more than grateful to have had professor Carr as my professor! He is okay with you skipping class but there are questions on each exam regarding certain lectures so unless you don't really care about your grade as much his classes are quite mandatory.",
+          "anonymousIdentifier": "6e0372f412b9fdb4",
+          "id": "ed204ca0-b958-427f-9dd5-498b09724792",
+          "professor": "10566fa1-e8c6-419c-967a-68057f2643f8",
+          "postDate": "2026-12-30T06:02:45.699Z"
         }
       ]
     }
@@ -507291,9 +507304,9 @@
     "department": "MATH",
     "firstName": "Mike",
     "lastName": "Robertson",
-    "numEvals": 247,
-    "overallRating": 2.62,
-    "materialClear": 2.49,
+    "numEvals": 249,
+    "overallRating": 2.61,
+    "materialClear": 2.48,
     "studentDifficulties": 2.34,
     "courses": [
       "MATH 112",
@@ -507309,21 +507322,22 @@
       "MATH 244",
       "MATH 328",
       "MATH 344",
-      "MATH 1263"
+      "MATH 1263",
+      "MATH 2244"
     ],
     "tags": {
       "Flexible Grading Policy": 6,
       "Inflexible Deadline Policy": 11,
       "Inflexible Grading Policy": 9,
-      "Supplemental Study Material": 12,
+      "Supplemental Study Material": 13,
       "Inflexible Attendance Policy": 2,
       "Does Not Use Canvas": 2,
       "High In-Person Availability": 14,
       "Fast Response Time": 14,
-      "Flexible Attendance Policy": 15,
+      "Flexible Attendance Policy": 16,
       "Class Handouts": 1,
-      "No Breaks During Lecture": 4,
-      "Flexible Deadline Policy": 3
+      "No Breaks During Lecture": 5,
+      "Flexible Deadline Policy": 4
     },
     "reviews": {
       "MATH 112": [
@@ -510529,6 +510543,40 @@
           "id": "92b51697-7373-42e1-a72c-589ede3d5a5d",
           "professor": "82a5be11-a8a4-4790-94ab-90a13231443a",
           "postDate": "2026-12-23T04:38:09.187Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 2,
+          "rating": "SURVIVAL GUIDE AND INSTRUCTIONS TO PASS: Listen to me. I didn't know jack shit about calculus at the start of this course. I had taken AP Calc AB in highschool... TWO YEARS AGO. So when I was thrown into this class, I was struggling. He does not follow his textbook whatsoever, dont even bother getting it or finding a copy online. Here is how you not only pass, but also get atleast an 80: 1.) Jot down his examples/notes in the order he writes them. After class, upload photos of ur notes to ChatGPT and ask it to explain EVERYTHING, and reteach it to you USING HIS METHOD (I learned the hard way that he does not like the strategies to solve stuff on YouTube, and he will take 100% of points off for a question if you didn't use his method) 2.) Have Chat explain step by step what he does, add those to your notes. Then, have it give you practice problems similar to what he showed in class. Thats all you can do. 3.) After you start take quizzes, he'll be uploading the questions in the assingments category plus how he solves it. Those are your golden tickets to studying for tests. 4.) Force feed Chat the quizzes and review material to study, asking it for practice. Overall, if you follow my study guide you should be fine. He was not my favorite, but if you are dilligent with practicing his methods I promise you will get a solid grade. Also, NEVER skip his lecture. If you are sick and on your deathbed, atleast ask someone for the notes as every day of class will show up somewhere on your midterm for that unit.....",
+          "tags": [
+            "Supplemental Study Material",
+            "Flexible Attendance Policy",
+            "No Breaks During Lecture",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "5d4f4d703e1ff195",
+          "id": "0f17f7c2-c3ca-4e8b-9968-b0ae9565031d",
+          "professor": "82a5be11-a8a4-4790-94ab-90a13231443a",
+          "postDate": "2026-12-29T23:59:08.337Z"
+        }
+      ],
+      "MATH 2244": [
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 2,
+          "rating": "I took this class last year; I just wanted to write a review now because I never got around to doing it last year. (I took Linear Analysis, MATH 244. I don't know what the course number is now) I think that people overreact to him being \"mean\" or whatever; sure, sometimes he would say someone's question was dumb, but it's really not that deep, and he would always answer it anyways and keep following up until they understood what he was talking about. This is not to say he is a great person or anything, but he is not the devil some people make him out to be. My main gripe with him is that he is just not at all good at teaching the subject of linear analysis. He does not even attempt to describe what the topic is, how it relates to other fields of math, or even give examples of real-world applications. Nothing conceptual is taught, only how to memorize sequences of steps to complete certain types of problems. This is fine for his class and, honestly, it's not very hard to get a high grade, but I think that this way of teaching is a massive disservice to his students. Looking back, despite getting an A in his class, I could not tell you what an eigenvector is conceptually (honestly, I couldn't tell you much about the topics from his class). What I mean by this is that while I may have learned for a short time how to solve very contrived, specific types of \"linear analysis\" (whatever that means) problems, I know nothing about the topic really, and going forward I will most likely struggle to apply the concepts and will likely need to relearn much of the class. He is a very odd guy, and class is definitely interesting;** overall, I would recommend taking a different teacher if you can, but it's not the end of the world if you get this guy.",
+          "anonymousIdentifier": "b60c95cccd89c715",
+          "id": "cfd6d103-4ae5-4272-b5dc-8e5792d11512",
+          "professor": "82a5be11-a8a4-4790-94ab-90a13231443a",
+          "postDate": "2026-12-29T23:54:29.102Z"
         }
       ]
     }
