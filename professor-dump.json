@@ -102378,10 +102378,10 @@
     "department": "BUS",
     "firstName": "Ziemowit",
     "lastName": "Bednarek",
-    "numEvals": 55,
-    "overallRating": 2.06,
-    "materialClear": 1.85,
-    "studentDifficulties": 2.08,
+    "numEvals": 56,
+    "overallRating": 2.08,
+    "materialClear": 1.87,
+    "studentDifficulties": 2.1,
     "courses": [
       "BUS 342",
       "BUS 431",
@@ -102395,13 +102395,13 @@
       "Recorded Lectures": 8,
       "Inflexible Grading Policy": 6,
       "No Breaks During Lecture": 4,
-      "Inflexible Attendance Policy": 6,
-      "Inflexible Deadline Policy": 6,
+      "Inflexible Attendance Policy": 7,
+      "Inflexible Deadline Policy": 7,
       "Pop Quizzes": 3,
-      "Uploads Slides": 8,
+      "Uploads Slides": 9,
       "Flexible Attendance Policy": 1,
       "High In-Person Availability": 2,
-      "Supplemental Study Material": 3,
+      "Supplemental Study Material": 4,
       "Honor DRC Accommodations": 1,
       "Flexible Grading Policy": 2
     },
@@ -103149,6 +103149,25 @@
           "id": "0094404a-11d6-4c69-b537-222f91525894",
           "professor": "19f36a36-669d-4c41-abfb-abdeccf68ae6",
           "postDate": "2026-12-23T01:33:01.427Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Support)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Your grade in this class really depends on how much you put in. If you attend every lecture, follow along, put some hours into studying, and clarify any questions with him, you'll be fine. He does random attendance for points, 3 online Canvas quizzes that he expects you to spend 4 hrs on each, one problem you record yourself explaining, and two exams. Occasional in-class problems he makes you turn in online. Midterms are very similar to the example he provides. The final is everything we learned but on steroids. 5ams to 1ams in the library for a week straight didn't prepare me. The whole class walked out knowing they failed, but he curves it so as long as you're around the class average throughout the semester, you'll be fine. He cold calls people at the beginning of lecture for financial news of that day. If you show up late, you're guaranteed to get called on.",
+          "tags": [
+            "Uploads Slides",
+            "Supplemental Study Material",
+            "Inflexible Attendance Policy",
+            "Inflexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "61d64b121f2c5717",
+          "id": "76b252a8-f0e5-4008-a3db-836604a141d6",
+          "professor": "19f36a36-669d-4c41-abfb-abdeccf68ae6",
+          "postDate": "2026-12-30T06:39:34.355Z"
         }
       ],
       "BUS 3431": [
@@ -207317,10 +207336,10 @@
     "department": "BUS",
     "firstName": "Stern",
     "lastName": "Neill",
-    "numEvals": 33,
+    "numEvals": 34,
     "overallRating": 3.14,
-    "materialClear": 3.05,
-    "studentDifficulties": 3.02,
+    "materialClear": 3.02,
+    "studentDifficulties": 2.99,
     "courses": [
       "BUS 342",
       "BUS 346",
@@ -207330,14 +207349,15 @@
       "BUS 3346"
     ],
     "tags": {
-      "Uploads Slides": 7,
+      "Uploads Slides": 8,
       "Flexible Attendance Policy": 3,
-      "Inflexible Deadline Policy": 1,
+      "Inflexible Deadline Policy": 2,
       "Fast Response Time": 2,
       "Recorded Lectures": 1,
       "Hybrid Option": 3,
-      "Supplemental Study Material": 1,
-      "Inflexible Grading Policy": 1
+      "Supplemental Study Material": 2,
+      "Inflexible Grading Policy": 2,
+      "Inflexible Attendance Policy": 1
     },
     "reviews": {
       "BUS 342": [
@@ -207792,6 +207812,26 @@
           "id": "551e951a-4068-4db1-92f2-b64bd6c8bb91",
           "professor": "34b4116c-3b60-4c23-823a-33250d98cbe2",
           "postDate": "2026-12-17T23:36:27.915Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Support)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 2,
+          "rating": "Decent expereince in this class. Professor uploads slides, supplmental resources, study guides, and everything you really need to do well on his two exams. Grades are mostly based on research discussion, and a group project you work on throguhout the whole semester with the same group. HIt or miss depending on your group. There's also a refelction essay. Grading was harsh for no reason on weekly discussions and project milestones, but softened up for the final project. No clarity as to why you recieved certain grades. One days lecture, the other day is to work on the project. Not a hard class just the grading is hit or miss. Not much constructive feedback when you also for help, very vague.",
+          "tags": [
+            "Uploads Slides",
+            "Supplemental Study Material",
+            "Inflexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy"
+          ],
+          "anonymousIdentifier": "61d64b121f2c5717",
+          "id": "caf23437-dc3e-4f94-ab94-0ca25f1d8064",
+          "professor": "34b4116c-3b60-4c23-823a-33250d98cbe2",
+          "postDate": "2026-12-30T06:28:38.417Z"
         }
       ]
     }
@@ -370084,19 +370124,22 @@
     "department": "BUS",
     "firstName": "Ericka",
     "lastName": "Scott",
-    "numEvals": 1,
-    "overallRating": 1,
-    "materialClear": 2,
-    "studentDifficulties": 1,
+    "numEvals": 2,
+    "overallRating": 2,
+    "materialClear": 2.5,
+    "studentDifficulties": 2.5,
     "courses": [
       "BUS 3387"
     ],
     "tags": {
       "High In-Person Availability": 1,
-      "Class Handouts": 1,
+      "Class Handouts": 2,
       "Inflexible Attendance Policy": 1,
       "Inflexible Deadline Policy": 1,
-      "Inflexible Grading Policy": 1
+      "Inflexible Grading Policy": 1,
+      "Flexible Attendance Policy": 1,
+      "Flexible Deadline Policy": 1,
+      "Flexible Grading Policy": 1
     },
     "reviews": {
       "BUS 3387": [
@@ -370118,6 +370161,25 @@
           "id": "d7d54a23-0e60-44f9-92d7-18bcb13460d1",
           "professor": "5fc40e8c-e259-4c30-ac5b-0d8f8ca69495",
           "postDate": "2026-12-12T02:31:21.974Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Support)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Not sure what the other review was on about. Overall, she did a decent job for being an adjunct professor. She was much more engaging at the beginning of the semester but as the weeks went on alot of the material was repetitive. She uses AI slides and worksheets, but her quizzes and projects ensure you study and learn the material. No exams, just projects with a group you work with all semester. She's very flexible about students situations regarding quizzes and assignments. She cares about students outside of the classroom and offers professional help, networking, mock interviews, and many other things. She'd even bring us donuts for students birthdays. If she's offered, take her.",
+          "tags": [
+            "Class Handouts",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "61d64b121f2c5717",
+          "id": "a83128ca-0a63-481a-b858-844ae8f55da7",
+          "professor": "5fc40e8c-e259-4c30-ac5b-0d8f8ca69495",
+          "postDate": "2026-12-30T06:23:31.169Z"
         }
       ]
     }
@@ -690841,10 +690903,10 @@
     "department": "MATH",
     "firstName": "Daniel",
     "lastName": "Cruz",
-    "numEvals": 16,
-    "overallRating": 1.69,
+    "numEvals": 17,
+    "overallRating": 1.77,
     "materialClear": 1.94,
-    "studentDifficulties": 2.13,
+    "studentDifficulties": 2.18,
     "courses": [
       "MATH 241",
       "MATH 248",
@@ -690852,8 +690914,8 @@
       "MATH 1262"
     ],
     "tags": {
-      "Flexible Attendance Policy": 9,
-      "Uploads Slides": 9,
+      "Flexible Attendance Policy": 10,
+      "Uploads Slides": 10,
       "Inflexible Attendance Policy": 2,
       "Inflexible Grading Policy": 4,
       "Fast Response Time": 3,
@@ -690861,7 +690923,7 @@
       "No Breaks During Lecture": 1,
       "Inflexible Deadline Policy": 2,
       "Pop Quizzes": 1,
-      "High In-Person Availability": 1
+      "High In-Person Availability": 2
     },
     "reviews": {
       "MATH 241": [
@@ -691137,6 +691199,24 @@
           "id": "165cf702-f53b-488a-bc23-af956f667ddf",
           "professor": "b56f16be-2e8d-47db-aade-f91dd95c6d79",
           "postDate": "2026-12-23T11:19:55.226Z"
+        },
+        {
+          "grade": "B",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Honestly the class isn\u2019t as bad as people say it is. He\u2019s always available to help and asks the class if they understood what he said before moving on. Not as bad of a profesor as some of these reviews say.",
+          "tags": [
+            "High In-Person Availability",
+            "Uploads Slides",
+            "Flexible Attendance Policy"
+          ],
+          "anonymousIdentifier": "e06b58853d2546d9",
+          "id": "ac1efe92-9079-4a8c-b442-eb43031e7720",
+          "professor": "b56f16be-2e8d-47db-aade-f91dd95c6d79",
+          "postDate": "2026-12-30T09:10:49.319Z"
         }
       ]
     }
@@ -712825,10 +712905,10 @@
     "department": "BUS",
     "firstName": "David",
     "lastName": "Wu",
-    "numEvals": 31,
-    "overallRating": 3.13,
-    "materialClear": 3.11,
-    "studentDifficulties": 3.52,
+    "numEvals": 32,
+    "overallRating": 3.16,
+    "materialClear": 3.08,
+    "studentDifficulties": 3.54,
     "courses": [
       "BUS 207",
       "BUS 404",
@@ -712840,14 +712920,15 @@
       "Fast Response Time": 3,
       "Uploads Slides": 19,
       "Inflexible Grading Policy": 6,
-      "Flexible Attendance Policy": 13,
-      "Flexible Deadline Policy": 1,
-      "Flexible Grading Policy": 5,
+      "Flexible Attendance Policy": 14,
+      "Flexible Deadline Policy": 2,
+      "Flexible Grading Policy": 6,
       "Honor DRC Accommodations": 2,
       "Supplemental Study Material": 2,
-      "Does Not Use Canvas": 1,
+      "Does Not Use Canvas": 2,
       "No Breaks During Lecture": 1,
-      "Inflexible Deadline Policy": 1
+      "Inflexible Deadline Policy": 1,
+      "Class Handouts": 1
     },
     "reviews": {
       "BUS 207": [
@@ -713359,6 +713440,26 @@
           "id": "8cb975a2-89db-471c-b108-4bc760ef5e97",
           "professor": "bd5c2f7b-5fa6-44b6-a8e3-14c8ec449c59",
           "postDate": "2026-12-20T06:52:51.875Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Junior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 4,
+          "rating": "I had mix feelings throughout the semester on his class layout. He doesn't use Canvas to post grades, and we only had 5 graded assignments throughout the semester. 2 exams, Simulations, Team Paper, and team presentation. His lectures, exams, and simulations are all made with AI, but he works as a lead counselor for AMD, so it's understandable he doesn't have time to make a whole class outline. He helped find ways to optomize how we use AI, and be more efficient with studying. He does a great job at having us learn things that we'll actually use in a real job, not just memorizing terms and preparing for an exam. His exams are hard, but the second one is a group exam with cheat sheets, he also curves both of them heavily to make sure the class does well. Make sure you get in a good group as your grade relies heavily on them. Overall, he's a great guy who wants his students to succeed professionally. I'm glad he pushes AI and doesn't hate it like other professors as any job we go into will be surrounded with it.",
+          "tags": [
+            "Class Handouts",
+            "Does Not Use Canvas",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy"
+          ],
+          "anonymousIdentifier": "61d64b121f2c5717",
+          "id": "b0889b54-32e1-41da-ad85-98ebaa14d658",
+          "professor": "bd5c2f7b-5fa6-44b6-a8e3-14c8ec449c59",
+          "postDate": "2026-12-30T06:59:18.460Z"
         }
       ]
     }
