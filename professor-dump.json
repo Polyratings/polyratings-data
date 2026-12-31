@@ -87638,13 +87638,14 @@
     "department": "PHYS",
     "firstName": "Harish",
     "lastName": "Moni Prakash",
-    "numEvals": 20,
-    "overallRating": 3.61,
-    "materialClear": 3.79,
-    "studentDifficulties": 3.51,
+    "numEvals": 21,
+    "overallRating": 3.63,
+    "materialClear": 3.8,
+    "studentDifficulties": 3.53,
     "courses": [
       "PHYS 142",
-      "PHYS 143"
+      "PHYS 143",
+      "PHYS 1121"
     ],
     "tags": {
       "Fast Response Time": 5,
@@ -87983,6 +87984,21 @@
           "id": "c1f69976-db33-4007-8204-e8183038ec76",
           "professor": "1685863d-a88c-49f8-94d6-c1153cac7072",
           "postDate": "Fri Jun 05 2026 21:37:09 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "PHYS 1121": [
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "He's a great physics professor. He really wants you to learn and cares about everyone student in the class. Physics is heavily conceptual, and a conceptual teacher he is. You need to honestly understand concepts to do well on midterms and finals. Just speedrunning a bunch of practice problems without understanding the concept of it isn't going to help you. Not many people can teach concepts well or convey them to a group of people, but he does a great job at it! He uses many examples to explain, he uses demos, he literally tries everything to help the class understand. I mean, physics is just flat out boring but he makes it managable. He's good at keeping the class engaged and always checking our understanding. Great professor. I wish he taught Physics II so I could have him again.",
+          "anonymousIdentifier": "e1d973ead8ab01f2",
+          "id": "bca86b22-351c-4d9b-8192-d60d6ce45193",
+          "professor": "1685863d-a88c-49f8-94d6-c1153cac7072",
+          "postDate": "2026-12-31T18:33:43.324Z"
         }
       ]
     }
@@ -420718,17 +420734,17 @@
     "department": "BIO",
     "firstName": "Alexandra",
     "lastName": "Neitz",
-    "numEvals": 6,
-    "overallRating": 3,
-    "materialClear": 2.67,
-    "studentDifficulties": 2.67,
+    "numEvals": 7,
+    "overallRating": 2.86,
+    "materialClear": 2.57,
+    "studentDifficulties": 2.72,
     "courses": [
       "BIO 3351"
     ],
     "tags": {
       "Fast Response Time": 2,
       "High In-Person Availability": 1,
-      "Uploads Slides": 4,
+      "Uploads Slides": 5,
       "Class Handouts": 4,
       "Supplemental Study Material": 3,
       "Flexible Attendance Policy": 4,
@@ -420849,6 +420865,22 @@
           "id": "eb8ae882-6f55-4b8f-afb2-3707401f176d",
           "professor": "6b53b7a5-00ae-4dbb-a553-51f5e2cb7198",
           "postDate": "2026-12-23T05:59:59.348Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Dr. Neitz, hmm what do I say. Overall, you know she's smart. However, teaching is about can you be smart and have the knowledge, but know how to teach that information to others in a clear way? Her teaching is a little rough. But you can get the overall idea from her, especially if you ask her questions to clarify. Although her teaching is rough, she is very kind. She understands that sometimes she doesn't come across as clear and as a result, she slows the pace of the class down. She's clear about what will be on midterms and final. She won't test you on anything you didn't learn in class, so it's important to show up to class.",
+          "tags": [
+            "Uploads Slides"
+          ],
+          "anonymousIdentifier": "e1d973ead8ab01f2",
+          "id": "6561175d-656f-435f-9e25-e8f51eaf56e5",
+          "professor": "6b53b7a5-00ae-4dbb-a553-51f5e2cb7198",
+          "postDate": "2026-12-31T18:29:45.725Z"
         }
       ]
     }
@@ -863371,9 +863403,9 @@
     "department": "CHEM",
     "firstName": "Kaitlin",
     "lastName": "Hartung",
-    "numEvals": 55,
+    "numEvals": 56,
     "overallRating": 3.05,
-    "materialClear": 3.05,
+    "materialClear": 3.07,
     "studentDifficulties": 3.19,
     "courses": [
       "CHEM 312",
@@ -863387,15 +863419,16 @@
     "tags": {
       "High In-Person Availability": 24,
       "Fast Response Time": 12,
-      "Class Handouts": 4,
-      "Flexible Attendance Policy": 3,
-      "Uploads Slides": 28,
+      "Class Handouts": 5,
+      "Flexible Attendance Policy": 4,
+      "Uploads Slides": 29,
       "Supplemental Study Material": 7,
       "Pop Quizzes": 12,
       "Inflexible Grading Policy": 6,
       "Inflexible Deadline Policy": 2,
       "No Breaks During Lecture": 4,
-      "Inflexible Attendance Policy": 1
+      "Inflexible Attendance Policy": 1,
+      "Flexible Deadline Policy": 1
     },
     "reviews": {
       "CHEM 312": [
@@ -864280,6 +864313,25 @@
           "id": "3fd14648-a040-4fc1-9ec4-48b701b84263",
           "professor": "e90ebd1f-347b-4f25-a76d-ae017445cfbc",
           "postDate": "2026-12-21T13:27:02.195Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "Major (Support)",
+          "overallRating": 3,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 3,
+          "rating": "Dr. Hartung is a good professor. I'm someone who prefers when teachers write on the board and draw what's happening vs. when they teach instead of teaching from slides but that's just my personal preference. Either way I can learn, it's just more enjoyable to see someone write it on the board, rather than just looking at a screen watching them write notes the whole time. Something about writing on the board is just more dynamic. Anyways, that's just my personal preference. She's good.",
+          "tags": [
+            "Uploads Slides",
+            "Class Handouts",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy"
+          ],
+          "anonymousIdentifier": "e1d973ead8ab01f2",
+          "id": "31daf73c-a341-48d6-9b03-4a20b380da9d",
+          "professor": "e90ebd1f-347b-4f25-a76d-ae017445cfbc",
+          "postDate": "2026-12-31T18:25:18.557Z"
         }
       ],
       "CHEM 2161": [
@@ -865581,7 +865633,7 @@
     "department": "ES",
     "firstName": "Damien",
     "lastName": "Montano",
-    "numEvals": 28,
+    "numEvals": 29,
     "overallRating": 4,
     "materialClear": 4,
     "studentDifficulties": 3.86,
@@ -866067,6 +866119,19 @@
           "id": "96f25624-7604-4005-bd14-0b270e26f808",
           "professor": "e9757729-d0fd-4677-857e-521e0c1c614a",
           "postDate": "2026-12-19T04:59:48.271Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Sophomore",
+          "courseType": "General Ed",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Fire teacher. I love him.",
+          "anonymousIdentifier": "e1d973ead8ab01f2",
+          "id": "0d82f773-7e1f-4a36-b3f3-92c20eaab121",
+          "professor": "e9757729-d0fd-4677-857e-521e0c1c614a",
+          "postDate": "2026-12-31T18:36:31.336Z"
         }
       ]
     }
