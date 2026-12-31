@@ -84861,23 +84861,25 @@
     "department": "ART",
     "firstName": "Marco Polo",
     "lastName": "Juarez Cruz",
-    "numEvals": 10,
-    "overallRating": 3.89,
-    "materialClear": 3.69,
-    "studentDifficulties": 3.89,
+    "numEvals": 12,
+    "overallRating": 3.41,
+    "materialClear": 3.33,
+    "studentDifficulties": 3.41,
     "courses": [
       "ART 111",
       "ART 1111"
     ],
     "tags": {
-      "Class Handouts": 6,
+      "Class Handouts": 7,
       "Supplemental Study Material": 1,
-      "Inflexible Attendance Policy": 4,
+      "Inflexible Attendance Policy": 5,
       "Flexible Grading Policy": 3,
-      "No Breaks During Lecture": 3,
+      "No Breaks During Lecture": 4,
       "High In-Person Availability": 1,
       "Flexible Deadline Policy": 4,
-      "Zoom Office Hours": 1
+      "Zoom Office Hours": 1,
+      "Inflexible Deadline Policy": 1,
+      "Inflexible Grading Policy": 1
     },
     "reviews": {
       "ART 111": [
@@ -85048,6 +85050,39 @@
           "id": "7664956d-f200-49b8-bd9e-a199c2b9e1bb",
           "professor": "15aa6152-e495-4ed3-857f-cf524c9dc9e3",
           "postDate": "2026-12-28T02:49:59.480Z"
+        },
+        {
+          "grade": "N/A",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 1,
+          "presentsMaterialClearly": 2,
+          "recognizesStudentDifficulties": 1,
+          "rating": "actually hate this guy, makes you participate even tho its a GE that nobody wants to be there for.",
+          "anonymousIdentifier": "bc2dc80cbbe9ac0c",
+          "id": "86f49184-5078-409e-a0f7-4b6c60af59a8",
+          "professor": "15aa6152-e495-4ed3-857f-cf524c9dc9e3",
+          "postDate": "2026-12-31T04:39:28.842Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Freshman",
+          "courseType": "General Ed",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 1,
+          "rating": "very very boring class. was probably asleep half the time and loves to dock points if he just doesnt like you for some reason",
+          "tags": [
+            "Class Handouts",
+            "Inflexible Deadline Policy",
+            "Inflexible Attendance Policy",
+            "Inflexible Grading Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "bc2dc80cbbe9ac0c",
+          "id": "5d7c9076-727e-4e00-9387-776285670448",
+          "professor": "15aa6152-e495-4ed3-857f-cf524c9dc9e3",
+          "postDate": "2026-12-31T04:43:15.353Z"
         }
       ]
     }
