@@ -595,10 +595,10 @@
     "department": "EE",
     "firstName": "Himadri",
     "lastName": "Basu",
-    "numEvals": 9,
-    "overallRating": 0.89,
-    "materialClear": 0.34,
-    "studentDifficulties": 1.45,
+    "numEvals": 10,
+    "overallRating": 1,
+    "materialClear": 0.41,
+    "studentDifficulties": 1.51,
     "courses": [
       "EE 2328",
       "EE 1111"
@@ -606,17 +606,17 @@
     "tags": {
       "Inflexible Deadline Policy": 2,
       "Inflexible Grading Policy": 2,
-      "No Breaks During Lecture": 2,
-      "Flexible Deadline Policy": 3,
+      "No Breaks During Lecture": 3,
+      "Flexible Deadline Policy": 4,
       "Supplemental Study Material": 1,
-      "Uploads Slides": 3,
+      "Uploads Slides": 4,
       "Hybrid Option": 0,
       "Zoom Office Hours": 0,
       "Fast Response Time": 1,
       "Honor DRC Accommodations": 0,
       "High In-Person Availability": 1,
-      "Flexible Attendance Policy": 2,
-      "Flexible Grading Policy": 1,
+      "Flexible Attendance Policy": 3,
+      "Flexible Grading Policy": 2,
       "Class Handouts": 1
     },
     "reviews": {
@@ -771,6 +771,26 @@
           "id": "02631719-f7e6-4680-9d81-e7d2c039ca43",
           "professor": "00492d42-dbcb-4f63-be30-226ebc0af9e5",
           "postDate": "2026-12-16T20:31:15.704Z"
+        },
+        {
+          "grade": "A",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Required)",
+          "overallRating": 2,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 2,
+          "rating": "I mean he's alright, there's not much I would like to say about him honestly just wanted give my stars. Not very patient, smelly pits, bad at explaining, and you really have to force yourself to like him.",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "Flexible Deadline Policy",
+            "Flexible Grading Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "919bca5412225104",
+          "id": "8f87ae75-f444-41af-aaba-1290d3445cbb",
+          "professor": "00492d42-dbcb-4f63-be30-226ebc0af9e5",
+          "postDate": "2027-01-01T18:56:05.578Z"
         }
       ]
     }
@@ -281804,20 +281824,23 @@
     "department": "BUS",
     "firstName": "Jim",
     "lastName": "Burleson",
-    "numEvals": 29,
-    "overallRating": 3.18,
-    "materialClear": 3.39,
-    "studentDifficulties": 2.77,
+    "numEvals": 30,
+    "overallRating": 3.11,
+    "materialClear": 3.31,
+    "studentDifficulties": 2.71,
     "courses": [
       "BUS 291",
       "BUS 391",
-      "BUS 394"
+      "BUS 394",
+      "BUS 3394"
     ],
     "tags": {
-      "Inflexible Grading Policy": 1,
+      "Inflexible Grading Policy": 2,
       "High In-Person Availability": 1,
-      "Fast Response Time": 1,
-      "Uploads Slides": 1
+      "Fast Response Time": 2,
+      "Uploads Slides": 2,
+      "Flexible Attendance Policy": 1,
+      "Inflexible Deadline Policy": 1
     },
     "reviews": {
       "BUS 291": [
@@ -282184,6 +282207,28 @@
           "id": "f277883d-329f-4227-8295-4631e0f647c4",
           "professor": "47dbf43d-97ca-4d62-baf8-3696b3a9f4ab",
           "postDate": "Wed Jun 17 2026 23:17:33 GMT+0000 (Coordinated Universal Time)"
+        }
+      ],
+      "BUS 3394": [
+        {
+          "grade": "A",
+          "gradeLevel": "Senior",
+          "courseType": "Major (Support)",
+          "overallRating": 1,
+          "presentsMaterialClearly": 1,
+          "recognizesStudentDifficulties": 1,
+          "rating": "Professor Burleson, where do I begin? BUS 3394 was a complete waste of time; the material was nondescript nonsense with each new module providing no useful context or engaging activity. While I think this class could be interesting in nature, the actual delivery of the class material was lackluster on a good day and practically mind numbing on a bad one. I don't think Prof. Burleson is a bad person, nor do I think he is an entirely incapable teacher, he simply relies to heavily on AI to \"aid\" this class. The structure is quite simple with the midterm and final being worth enough to break your grade but not enough to help it. The group work is the real kicker: a term project and a quiz both able to completely kick your grade into the gutter. Without providing real numbers, my exam grades and solo quiz were all A+ work; however my group projects were definitely not (sub A level). I cannot begin to state how close I rode the line of A and B. For scoring solo work with an A+ level, one's grade should not almost be a full notch below based on work not up to Claude's standard. This grading distribution is not where my issues end. It is the grading and class management itself. Everything is done through Claude; all deliverables that weren't physical assignments were graded through Claude and as if we're professionals in the field with 5+ years of experience. It truly feels as though I paid for a class AI taught, not that AI could have taught, but one that it had the driving force in. The emails sent to us - Claude, the grades on non-physical assignments - Claude, the feedback form for group work - Claude (website built through Claude as well). I won't hash on parts of the class others have (like the non-graded homework as an example), but there are glaring issues with how this class is allowed to operate. For me and other students across the multiple sections of 3394, the class was a waste of time where a $20 subscription to an Anthropic product could have achieved the same grade as a student trying to learn the material. While this class offers potentially interesting topics, I think Prof. Burleson fails in his duty to provide a reasonable learning environment worthy of a legitimate time investment on the student's part.",
+          "tags": [
+            "Uploads Slides",
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Inflexible Grading Policy",
+            "Fast Response Time"
+          ],
+          "anonymousIdentifier": "46de3451b5a26e88",
+          "id": "cafa7d0d-98b5-4f82-b641-9c0b8023cf5e",
+          "professor": "47dbf43d-97ca-4d62-baf8-3696b3a9f4ab",
+          "postDate": "2027-01-01T07:38:36.555Z"
         }
       ]
     }
@@ -938263,7 +938308,7 @@
     "department": "MATH",
     "firstName": "Bryce",
     "lastName": "Jenkin",
-    "numEvals": 250,
+    "numEvals": 251,
     "overallRating": 3.33,
     "materialClear": 3.35,
     "studentDifficulties": 3.25,
@@ -938289,13 +938334,13 @@
       "Class Handouts": 2,
       "High In-Person Availability": 11,
       "Fast Response Time": 3,
-      "Inflexible Deadline Policy": 5,
+      "Inflexible Deadline Policy": 6,
       "Supplemental Study Material": 9,
       "Uploads Slides": 5,
       "Recorded Lectures": 5,
-      "Flexible Grading Policy": 1,
-      "No Breaks During Lecture": 7,
-      "Flexible Attendance Policy": 8,
+      "Flexible Grading Policy": 2,
+      "No Breaks During Lecture": 8,
+      "Flexible Attendance Policy": 9,
       "Pop Quizzes": 2
     },
     "reviews": {
@@ -941485,6 +941530,25 @@
           "id": "852ed3f8-8515-413e-8e31-8eae38e826b0",
           "professor": "fad73f10-0664-4df9-91f3-d91210f3a26b",
           "postDate": "2026-12-26T08:22:52.214Z"
+        },
+        {
+          "grade": "C",
+          "gradeLevel": "Freshman",
+          "courseType": "Major (Support)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 3,
+          "recognizesStudentDifficulties": 4,
+          "rating": "Jenkins is the GOAT, this man is very good at telling jokes but he is a decent teacher as well. His quizzes are just like the HW and he is always happy to have you at his office hours. He makes the exams impossible if you don't keep up with the HW and if you have already taken Calc 2 in high school and expect an easy A then choose a different professor. He drops your lowest quiz and they are just like the HW, he usually just pulls it from there. He also gives chance for extra credit with exams and is lenient on the final and passing grade. This class is not easy but Jenkins is very willing to help, do your HW everyday, have a small group you can study with, and GO TO OFFICE HOURS and do HW EVERYDAY.",
+          "tags": [
+            "Flexible Attendance Policy",
+            "Inflexible Deadline Policy",
+            "Flexible Grading Policy",
+            "No Breaks During Lecture"
+          ],
+          "anonymousIdentifier": "919bca5412225104",
+          "id": "9ca467ca-d4f2-40ab-926e-0f37aff843ff",
+          "professor": "fad73f10-0664-4df9-91f3-d91210f3a26b",
+          "postDate": "2027-01-01T19:15:40.984Z"
         }
       ]
     }
