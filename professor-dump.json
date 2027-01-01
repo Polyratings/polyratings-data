@@ -420308,9 +420308,9 @@
     "department": "BMED",
     "firstName": "Luke",
     "lastName": "Perreault",
-    "numEvals": 4,
-    "overallRating": 3.75,
-    "materialClear": 3.75,
+    "numEvals": 5,
+    "overallRating": 3.8,
+    "materialClear": 3.8,
     "studentDifficulties": 4,
     "courses": [
       "BMED 212",
@@ -420397,6 +420397,19 @@
           "id": "7d671d64-8fd7-4a50-bd15-b648c7b74178",
           "professor": "6b20d53d-26a3-40e7-ba9f-a05d29ec7eb4",
           "postDate": "2026-12-09T22:43:53.712Z"
+        },
+        {
+          "grade": "N/A",
+          "gradeLevel": "Senior",
+          "courseType": "Major (Required)",
+          "overallRating": 4,
+          "presentsMaterialClearly": 4,
+          "recognizesStudentDifficulties": 4,
+          "rating": "GOAT enough said.....",
+          "anonymousIdentifier": "13d459da4250ecff",
+          "id": "655234ce-5433-45f4-aa34-df3f35337aaf",
+          "professor": "6b20d53d-26a3-40e7-ba9f-a05d29ec7eb4",
+          "postDate": "2027-01-01T03:26:45.746Z"
         }
       ]
     }
